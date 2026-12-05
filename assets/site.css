@@ -192,3 +192,11 @@ details.lab-fold:not([open]) > .lab-fold-b{display:none}
 .lab-clamp > .lab-clamp-btn{margin-top:4px}
 .lab-clamp > [hidden],[data-lab-more-hid][hidden]{display:none!important}
 /* [/ui-length] */
+
+/* [coupang] 추천 교재 배너 (쿠팡 파트너스): 넓은 화면 728x90, 좁은 화면 320x100 */
+.lab-cp{max-width:var(--lab-max);margin:24px auto;padding-inline:16px;text-align:center;box-sizing:border-box}
+.lab-cp-h{font-size:.8rem;color:var(--lab-muted,#666);margin-bottom:6px}.lab-cp-h span{border:1px solid currentColor;border-radius:3px;padding:0 4px;margin-left:4px;font-size:.7rem}
+.lab-cp a{display:inline-block;max-width:100%}.lab-cp img{max-width:100%;height:auto;display:block}
+.lab-cp-mobile{display:none}
+@media (max-width:760px){.lab-cp-pc{display:none}.lab-cp-mobile{display:inline-block}}
+.lab-cp-note{font-size:.72rem;color:var(--lab-muted,#666);margin:6px 0 0;line-height:1.4}
