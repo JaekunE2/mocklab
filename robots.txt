@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jaekune2.github.io/mocklab/sitemap.xml

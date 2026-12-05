@@ -1,0 +1,734 @@
+{
+ "subject": "teps",
+ "lectures": [
+  {
+   "id": "g-adv-invert",
+   "subject": "teps",
+   "title": "심화 문법: 고난도 도치·생략·강조",
+   "sec": "G",
+   "order": 40,
+   "level": "심화",
+   "lesson_id": "g-adv-invert",
+   "lesson_ids": [
+    "g-adv-invert",
+    "g-adv-mood-voice"
+   ],
+   "summary": "Only after ~ did, So + 부사 + did, 장소 부사구 도치와 대명사 예외, 주어+be 생략, 강조구문, Had it not been for까지.",
+   "duration": 258.0,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "map",
+     "title": "도치가 일어나는 자리"
+    },
+    {
+     "id": "only",
+     "title": "Only after: 주절만 도치"
+    },
+    {
+     "id": "so",
+     "title": "So + 부사: did를 잊지 말 것"
+    },
+    {
+     "id": "try1",
+     "title": "직접 풀어 보기 ①"
+    },
+    {
+     "id": "place",
+     "title": "장소 도치와 대명사 예외"
+    },
+    {
+     "id": "hardly",
+     "title": "Hardly · No sooner 짝"
+    },
+    {
+     "id": "ellipsis",
+     "title": "생략: 주어 + be"
+    },
+    {
+     "id": "emph",
+     "title": "강조구문"
+    },
+    {
+     "id": "ifomit",
+     "title": "Had it not been for"
+    },
+    {
+     "id": "try2",
+     "title": "직접 풀어 보기 ②"
+    },
+    {
+     "id": "wrap",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "g-agree-tense",
+   "subject": "teps",
+   "title": "문법 빈출: 수 일치와 시제",
+   "sec": "G",
+   "order": 10,
+   "level": "기초",
+   "lesson_id": "g-agree-tense",
+   "summary": "주어와 동사 사이 꾸밈말을 걷어 내고 진짜 주어 찾기, 시간 단서로 시제 고르기, 시간·조건 부사절은 현재 시제.",
+   "duration": 252.5,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "subject",
+     "title": "진짜 주어 찾기"
+    },
+    {
+     "id": "signals",
+     "title": "단수·복수 신호"
+    },
+    {
+     "id": "relcl",
+     "title": "관계절 속 동사"
+    },
+    {
+     "id": "tense",
+     "title": "시제는 시간 단서로"
+    },
+    {
+     "id": "adverbial",
+     "title": "부사절은 현재"
+    },
+    {
+     "id": "try",
+     "title": "직접 풀어 보기"
+    },
+    {
+     "id": "try2",
+     "title": "풀어 보기 ②"
+    },
+    {
+     "id": "wrap",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "g-mood-inv",
+   "subject": "teps",
+   "title": "문법 빈출: 가정법과 도치",
+   "sec": "G",
+   "order": 20,
+   "level": "중급",
+   "lesson_id": "g-mood-inv",
+   "summary": "가정법은 시제 짝, if를 지우면 도치, 당위의 that절은 동사원형, 부정어가 앞에 오면 의문문 어순.",
+   "duration": 271.2,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "pairs",
+     "title": "가정법은 시제 짝"
+    },
+    {
+     "id": "mixed",
+     "title": "혼합 가정법 신호: now"
+    },
+    {
+     "id": "omit",
+     "title": "if를 지우면 도치"
+    },
+    {
+     "id": "try",
+     "title": "직접 풀어 보기"
+    },
+    {
+     "id": "subj",
+     "title": "당위의 that절"
+    },
+    {
+     "id": "neg",
+     "title": "부정어 도치"
+    },
+    {
+     "id": "so-neither",
+     "title": "So · Neither 도치"
+    },
+    {
+     "id": "wrap",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "g-part-rel",
+   "subject": "teps",
+   "title": "문법 빈출: 분사구문과 관계사",
+   "sec": "G",
+   "order": 30,
+   "level": "중급",
+   "lesson_id": "g-part-rel",
+   "summary": "꾸밈받는 말이 하면 -ing, 당하면 -ed. 분사구문의 숨은 주어는 주절 주어. 관계사는 선행사와 뒤 문장이 완전한지로 고른다.",
+   "duration": 249.5,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "part",
+     "title": "-ing와 -ed"
+    },
+    {
+     "id": "dangling",
+     "title": "분사구문의 숨은 주어"
+    },
+    {
+     "id": "more",
+     "title": "Having p.p.와 with"
+    },
+    {
+     "id": "rel",
+     "title": "관계사: 뒤 문장을 본다"
+    },
+    {
+     "id": "try",
+     "title": "직접 풀어 보기"
+    },
+    {
+     "id": "comma",
+     "title": "콤마 뒤 that · what"
+    },
+    {
+     "id": "try2",
+     "title": "풀어 보기 ②"
+    },
+    {
+     "id": "wrap",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "l-adv-indirect",
+   "subject": "teps",
+   "title": "심화 청해: 간접 응답과 속뜻 읽기",
+   "sec": "L",
+   "order": 40,
+   "level": "심화",
+   "lesson_id": "l-adv-intent",
+   "lesson_ids": [
+    "l-adv-intent",
+    "l-adv-idiom"
+   ],
+   "summary": "Yes·No 없는 정답, 화자의 태도, 말 그대로 들으면 틀리는 구어 관용 표현까지. 다 들었는데 틀리는 문제를 줄여요.",
+   "duration": 252.6,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "need",
+     "title": "정답은 '필요'에 답한다"
+    },
+    {
+     "id": "shapes",
+     "title": "간접 응답의 네 모양"
+    },
+    {
+     "id": "dissect",
+     "title": "선택지 해부"
+    },
+    {
+     "id": "try1",
+     "title": "직접 풀어 보기 ①"
+    },
+    {
+     "id": "attitude",
+     "title": "태도 문항"
+    },
+    {
+     "id": "idioms",
+     "title": "말 그대로 들으면 틀리는 표현"
+    },
+    {
+     "id": "try2",
+     "title": "직접 풀어 보기 ②"
+    },
+    {
+     "id": "wrap",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "l-p3",
+   "subject": "teps",
+   "title": "청해 Part 3: 상황 안내로 시작해 한 번에 잡기",
+   "sec": "L",
+   "order": 20,
+   "level": "중급",
+   "lesson_id": "l-p3",
+   "summary": "질문을 모른 채 긴 대화를 한 번만 들어요. 상황 안내로 관계와 화제를 예측하고, 남/여 두 칸 메모로 사람 바꾸기 함정을 걸러요.",
+   "duration": 275.8,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "where",
+     "title": "40문항 중 어디쯤"
+    },
+    {
+     "id": "flow",
+     "title": "진행 순서"
+    },
+    {
+     "id": "guide",
+     "title": "상황 안내 한 줄"
+    },
+    {
+     "id": "types",
+     "title": "질문은 세 종류"
+    },
+    {
+     "id": "try",
+     "title": "두 칸 메모로 풀기"
+    },
+    {
+     "id": "review",
+     "title": "오답의 모양"
+    },
+    {
+     "id": "infer",
+     "title": "추론은 한 걸음만"
+    },
+    {
+     "id": "wrap",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "l-p45",
+   "subject": "teps",
+   "title": "청해 Part 4–5: 두 번 듣기를 제대로 쓰기",
+   "sec": "L",
+   "order": 30,
+   "level": "중급",
+   "lesson_id": "l-p45",
+   "summary": "담화와 질문은 두 번, 선택지는 한 번. 첫 번째는 종류와 요지, 두 번째는 질문의 근거를 노려 들어요. However 뒤를 놓치지 않기.",
+   "duration": 292.4,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "format",
+     "title": "형식"
+    },
+    {
+     "id": "flow",
+     "title": "두 번의 역할"
+    },
+    {
+     "id": "skeleton",
+     "title": "담화 유형별 뼈대"
+    },
+    {
+     "id": "try",
+     "title": "두 번 듣고 풀기"
+    },
+    {
+     "id": "review",
+     "title": "근거와 오답"
+    },
+    {
+     "id": "p5",
+     "title": "Part 5는 질문이 둘"
+    },
+    {
+     "id": "wrap",
+     "title": "정리와 연습법"
+    }
+   ]
+  },
+  {
+   "id": "l-traps",
+   "subject": "teps",
+   "title": "청해 Part 1–2 오답 함정 5가지",
+   "sec": "L",
+   "order": 10,
+   "level": "기초",
+   "lesson_id": "l-traps",
+   "summary": "같은 소리, 연상 어휘, 시제, 화자 뒤바뀜, 앞뒤 모순. 오답의 모양을 알면 정답을 찾기 전에 지울 수 있어요.",
+   "duration": 281.0,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "format",
+     "title": "선택지는 한 번, 소리로만"
+    },
+    {
+     "id": "trap1",
+     "title": "함정 ① 같은·비슷한 소리"
+    },
+    {
+     "id": "trap2",
+     "title": "함정 ② 연상 어휘"
+    },
+    {
+     "id": "trap3",
+     "title": "함정 ③ 시제 어긋남"
+    },
+    {
+     "id": "trap4",
+     "title": "함정 ④ 화자 뒤바뀜"
+    },
+    {
+     "id": "trap5",
+     "title": "함정 ⑤ 앞뒤 모순"
+    },
+    {
+     "id": "try",
+     "title": "직접 풀어 보기"
+    },
+    {
+     "id": "memo",
+     "title": "소거 메모법"
+    },
+    {
+     "id": "wrap",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "r-adv-infer",
+   "subject": "teps",
+   "title": "심화 독해: 추론 문제 오답 유형",
+   "sec": "R",
+   "order": 30,
+   "level": "심화",
+   "lesson_id": "r-adv-infer",
+   "lesson_ids": [
+    "r-adv-infer"
+   ],
+   "summary": "추론의 정답은 지문에서 한 걸음. 과도한 일반화·부분 일치·지문 밖 상식·확신 과장 네 가지 오답을 실제 지문에서 지워 봐요.",
+   "duration": 248.5,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "step",
+     "title": "추론은 한 걸음"
+    },
+    {
+     "id": "passage",
+     "title": "지문에서 지워 보기"
+    },
+    {
+     "id": "types",
+     "title": "오답 네 가지"
+    },
+    {
+     "id": "scale",
+     "title": "확신의 눈금"
+    },
+    {
+     "id": "try1",
+     "title": "직접 풀어 보기 ①"
+    },
+    {
+     "id": "try2",
+     "title": "직접 풀어 보기 ②"
+    },
+    {
+     "id": "author",
+     "title": "필자가 동의할 것"
+    },
+    {
+     "id": "routine",
+     "title": "선택지 점검 순서"
+    },
+    {
+     "id": "wrap",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "r-blank-flow",
+   "subject": "teps",
+   "title": "독해 Part 1–2: 빈칸(요지·연결어)과 흐름에 어긋난 문장",
+   "sec": "R",
+   "order": 10,
+   "level": "중급",
+   "lesson_id": "r-p1",
+   "lesson_ids": [
+    "r-p1",
+    "r-p2"
+   ],
+   "summary": "내용 빈칸은 지문의 요지를 바꿔 말한 선택지, 연결어 빈칸은 앞뒤 관계, 흐름 문제는 소재는 같고 초점이 비켜 간 문장을 찾아요.",
+   "duration": 250.3,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "format",
+     "title": "1–12번 구성"
+    },
+    {
+     "id": "pos",
+     "title": "빈칸 위치가 힌트"
+    },
+    {
+     "id": "content",
+     "title": "내용 빈칸: 요지"
+    },
+    {
+     "id": "connector",
+     "title": "연결어: 관계만"
+    },
+    {
+     "id": "q1",
+     "title": "풀어 보기 ①"
+    },
+    {
+     "id": "flow",
+     "title": "Part 2: 흐름"
+    },
+    {
+     "id": "q2",
+     "title": "풀어 보기 ②"
+    },
+    {
+     "id": "wrap",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "r-p34",
+   "subject": "teps",
+   "title": "독해 Part 3–4: 주제·세부·추론",
+   "sec": "R",
+   "order": 20,
+   "level": "중급",
+   "lesson_id": "r-p34",
+   "summary": "질문을 먼저 보고 읽기. 맞는 것 고르기는 바꿔 쓴 표현을 찾고 범위 과장·시점 바꾸기를 지우며, 추론은 근거 있는 한 걸음만.",
+   "duration": 249.9,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "format",
+     "title": "형식과 시간"
+    },
+    {
+     "id": "read",
+     "title": "맞는 것 고르기"
+    },
+    {
+     "id": "purpose",
+     "title": "주제·목적"
+    },
+    {
+     "id": "traps",
+     "title": "오답의 네 모양"
+    },
+    {
+     "id": "try",
+     "title": "추론 풀어 보기"
+    },
+    {
+     "id": "p4",
+     "title": "Part 4: 질문 두 개 먼저"
+    },
+    {
+     "id": "wrap",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "time-65",
+   "subject": "teps",
+   "title": "통합 65분, 이렇게 나눠 쓰기",
+   "sec": "ALL",
+   "order": 10,
+   "level": "기초",
+   "lesson_id": "time-65",
+   "summary": "어휘·문법·독해 95문항을 65분에. 독해 40분을 먼저 떼어 두고, 체크포인트 시각으로 속도를 점검해요.",
+   "duration": 255.9,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "format",
+     "title": "2026 TEPS 구성"
+    },
+    {
+     "id": "reading40",
+     "title": "독해 40분부터 떼어 두기"
+    },
+    {
+     "id": "pace",
+     "title": "문항당 시간"
+    },
+    {
+     "id": "checkpoints",
+     "title": "체크포인트 시각"
+    },
+    {
+     "id": "try",
+     "title": "직접 계산해 보기"
+    },
+    {
+     "id": "order",
+     "title": "순서는 내 강점에 맞춰"
+    },
+    {
+     "id": "leak",
+     "title": "시간이 새는 패턴"
+    },
+    {
+     "id": "wrap",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "v-adv-nuance",
+   "subject": "teps",
+   "title": "심화 어휘: 비슷한 뜻, 다른 쓰임",
+   "sec": "V",
+   "order": 20,
+   "level": "심화",
+   "lesson_id": "v-adv-nuance",
+   "lesson_ids": [
+    "v-adv-nuance",
+    "v-adv-form"
+   ],
+   "summary": "exacerbate와 aggravate, impede와 preclude, ambiguous와 ambivalent, 그리고 considerable·considerate 같은 형태 혼동어까지. 한국어 뜻이 같아 보일 때 고르는 기준.",
+   "duration": 240.7,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "criteria",
+     "title": "고르는 기준 셋"
+    },
+    {
+     "id": "exa",
+     "title": "exacerbate · aggravate"
+    },
+    {
+     "id": "impede",
+     "title": "impede · preclude"
+    },
+    {
+     "id": "try1",
+     "title": "직접 풀어 보기 ①"
+    },
+    {
+     "id": "amb",
+     "title": "ambiguous · ambivalent"
+    },
+    {
+     "id": "more",
+     "title": "짝 더 보기"
+    },
+    {
+     "id": "forms",
+     "title": "혼동 형태어"
+    },
+    {
+     "id": "try2",
+     "title": "직접 풀어 보기 ②"
+    },
+    {
+     "id": "wrap",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "v-colloc",
+   "subject": "teps",
+   "title": "어휘 Part 1–2: 구어 표현·연어와 문맥으로 고르기",
+   "sec": "V",
+   "order": 10,
+   "level": "기초",
+   "lesson_id": "v-p1",
+   "lesson_ids": [
+    "v-p1",
+    "v-p2"
+   ],
+   "summary": "Part 1은 대화 속 구어 표현을 상황째로, Part 2는 빈칸 옆 단어와 짝이 맞는 연어로. 뜻이 비슷한 선택지 사이에서 고르는 법.",
+   "duration": 261.1,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "format",
+     "title": "30문항, 두 모양"
+    },
+    {
+     "id": "p1",
+     "title": "Part 1: 덩어리로"
+    },
+    {
+     "id": "groups",
+     "title": "상황별로 묶기"
+    },
+    {
+     "id": "q1",
+     "title": "풀어 보기 ①"
+    },
+    {
+     "id": "p2",
+     "title": "Part 2: 연어"
+    },
+    {
+     "id": "steps",
+     "title": "두 단계로 풀기"
+    },
+    {
+     "id": "q2",
+     "title": "풀어 보기 ②"
+    },
+    {
+     "id": "lookalike",
+     "title": "철자가 닮은 단어"
+    },
+    {
+     "id": "wrap",
+     "title": "정리"
+    }
+   ]
+  }
+ ]
+}

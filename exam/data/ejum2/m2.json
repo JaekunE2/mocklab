@@ -1,0 +1,373 @@
+{
+ "schema": "mocklab-exam/1",
+ "id": "m2",
+ "exam": "ejum2",
+ "exam_name": "EJU 数学 コース2",
+ "title": "EJU 数学 コース2 모의고사 제2회",
+ "lang": "ja",
+ "letters": "1234",
+ "timing": {
+  "mode": "total",
+  "minutes": 80
+ },
+ "scoring": {
+  "type": "estimate-eju",
+  "scaled": [
+   {
+    "sec": "M",
+    "max": 200,
+    "name": "数学"
+   }
+  ],
+  "range": "0–200"
+ },
+ "notice": "解答記号 A, B, C …의 기호 하나에 ㊀(−)·⓪–⑨ 중 하나를 마킹해요. 분수는 기약분수로 부호는 분자에, 근호 안은 가장 작은 자연수로, 분모는 유리화해서 답해요(2018년 문제지 규칙). 같은 기호가 다시 나오면 같은 답이에요. 실제 시험에서는 답안지의 「解答コース」에 コース2를 마킹하지 않으면 채점되지 않아요.",
+ "result_note": "점수는 묶음(함께 맞아야 하는 칸)별 배점의 합이에요(100점 만점, 모의고사랩 배점). 추정 환산은 정답률을 0–200에 비례로 옮긴 비공식 참고값이에요. 구성 I(問1·問2)·II(問1·問2)·III·IV는 2018년 제1회 コース2의 예를 따랐어요.",
+ "sections": [
+  {
+   "id": "M",
+   "name": "数学 コース2",
+   "en": "",
+   "color": "g",
+   "minutes": 80,
+   "desc": "I·II(各 問1·問2) · III · IV · 微分・積分 포함",
+   "parts": [
+    {
+     "label": "I",
+     "directions": "",
+     "items": [
+      {
+       "n": 1,
+       "no": "I-1",
+       "label": "問1",
+       "type": "digits",
+       "tag": "三角関数",
+       "level": 2,
+       "body": "$0 \\leqq \\theta < 2\\pi$ とし，$\\theta$ の関数\n$$f(\\theta) = \\sin 2\\theta + 2\\sin\\theta + 2\\cos\\theta - 1$$\nを考える。\n\n(1) $t = \\sin\\theta + \\cos\\theta$ とおくと，\n$$t = \\sqrt{\\bx{A}}\\,\\sin\\left(\\theta + \\frac{\\pi}{\\bx{B}}\\right)$$\nであるから，$t$ のとり得る値の範囲は $-\\sqrt{\\bx{A}} \\leqq t \\leqq \\sqrt{\\bx{A}}$ である。\nまた，$f(\\theta)$ を $t$ で表すと\n$$f(\\theta) = t^2 + \\bx{C}\\,t - \\bx{D}$$\nとなる。\n\n(2) $f(\\theta)$ は $t = \\bx{EF}$ のとき最小値 $\\bx{GH}$ をとる。最小値をとるときの $\\theta$ の値は\n$$\\theta = \\pi,\\ \\frac{\\bx{I}}{\\bx{J}}\\pi$$\nである。また，$f(\\theta)$ の最大値は $\\bx{K}\\sqrt{\\bx{L}}$ であり，そのときの $\\theta$ の値は $\\theta = \\dfrac{\\pi}{\\bx{M}}$ である。\n\n(3) $a$ を実数の定数とする。$\\theta$ についての方程式 $f(\\theta) = a$ が $0 \\leqq \\theta < 2\\pi$ の範囲にちょうど 4 個の解をもつような $a$ の値の範囲は [N] である。[N] に当てはまるものを，次の ⓪～⑤ の中から一つ選びなさい。\n\n⓪ $-3 < a < 2\\sqrt2$　① $-3 \\leqq a < -2\\sqrt2$　② $-3 < a < -2\\sqrt2$　③ $-2\\sqrt2 < a < 2\\sqrt2$　④ $-3 < a \\leqq -2\\sqrt2$　⑤ $-2\\sqrt2 \\leqq a < 2\\sqrt2$",
+       "blanks": {
+        "A": "2",
+        "B": "4",
+        "C": "2",
+        "D": "2",
+        "E": "-",
+        "F": "1",
+        "G": "-",
+        "H": "3",
+        "I": "3",
+        "J": "2",
+        "K": "2",
+        "L": "2",
+        "M": "4",
+        "N": "2"
+       },
+       "groups": [
+        [
+         "AB",
+         2
+        ],
+        [
+         "CD",
+         2
+        ],
+        [
+         "EFGH",
+         2
+        ],
+        [
+         "IJKLM",
+         2
+        ],
+        [
+         "N",
+         2
+        ]
+       ],
+       "pts": 10,
+       "e": "(1) 합성(三角関数の合成): $\\sin\\theta+\\cos\\theta=\\sqrt2\\sin\\left(\\theta+\\dfrac{\\pi}{4}\\right)$ → A=2, B=4. 따라서 $-\\sqrt2\\leqq t\\leqq\\sqrt2$.\n$t^2 = 1 + 2\\sin\\theta\\cos\\theta = 1+\\sin2\\theta$ 이므로 $\\sin2\\theta = t^2-1$.\n$f = (t^2-1) + 2t - 1 = t^2+2t-2$ → C=2, D=2.\n\n(2) $f = (t+1)^2-3$. $t=-1$ 은 $-\\sqrt2\\leqq t\\leqq\\sqrt2$ 안 → $t=-1$ 일 때 최솟값 $-3$ → EF=−1, GH=−3.\n$\\sqrt2\\sin\\left(\\theta+\\frac{\\pi}{4}\\right)=-1$, 즉 $\\sin\\left(\\theta+\\frac{\\pi}{4}\\right)=-\\dfrac{1}{\\sqrt2}$. $\\dfrac{\\pi}{4}\\leqq\\theta+\\dfrac{\\pi}{4}<\\dfrac{9\\pi}{4}$ 에서 $\\theta+\\dfrac{\\pi}{4}=\\dfrac{5\\pi}{4},\\ \\dfrac{7\\pi}{4}$ → $\\theta=\\pi,\\ \\dfrac{3}{2}\\pi$ → I=3, J=2.\n최댓값: 축 $t=-1$ 에서 가장 먼 끝 $t=\\sqrt2$ → $2+2\\sqrt2-2=2\\sqrt2$ → K=2, L=2. $\\sin\\left(\\theta+\\frac{\\pi}{4}\\right)=1$ → $\\theta=\\dfrac{\\pi}{4}$ → M=4.\n\n(3) $t$ 하나에 대응하는 $\\theta$ 의 개수: $-\\sqrt2<t<\\sqrt2$ 이면 2개, $t=\\pm\\sqrt2$ 이면 1개.\n$(t+1)^2-3=a$ 의 해 $t=-1\\pm\\sqrt{a+3}$ ($a>-3$). 해가 4개이려면 두 $t$ 가 모두 $-\\sqrt2<t<\\sqrt2$ 안에 있어야 한다.\n$t=-1+\\sqrt{a+3}<\\sqrt2$ 는 아래 조건에서 자동으로 성립. $-1-\\sqrt{a+3}>-\\sqrt2 \\iff \\sqrt{a+3}<\\sqrt2-1 \\iff a<(\\sqrt2-1)^2-3=-2\\sqrt2$.\n$a=-3$ 이면 $t=-1$ 하나뿐(2개), $a=-2\\sqrt2$ 이면 $t=-\\sqrt2$(1개)와 $t=-2+\\sqrt2$(2개)로 3개.\n따라서 $-3<a<-2\\sqrt2$ → N=②.\n(⓪·③·⑤ 는 $t$ 가 하나만 범위에 드는 경우(해 2개)를 포함, ① 은 $a=-3$(해 2개), ④ 는 $a=-2\\sqrt2$(해 3개)를 포함.)"
+      },
+      {
+       "n": 2,
+       "no": "I-2",
+       "label": "問2",
+       "type": "digits",
+       "tag": "数列",
+       "level": 2,
+       "body": "数列 $\\{a_n\\}$ を\n$$a_1 = 3,\\qquad a_{n+1} = 3a_n - 2n + 3 \\quad (n = 1,\\ 2,\\ 3,\\ \\cdots)$$\nによって定める。\n\n(1) 定数 $p,\\ q$ を用いて $b_n = a_n - (pn + q)$ とおく。数列 $\\{b_n\\}$ が公比 $3$ の等比数列となるように $p,\\ q$ を定めると，$p = \\bx{O}$，$q = \\bx{PQ}$ である。\nこのとき $b_n = \\bx{R}^{\\,n}$ であるから，$a_n = \\bx{R}^{\\,n} + n - 1$ であり，$a_5 = \\bx{STU}$ である。\n\n(2) $S_n = \\displaystyle\\sum_{k=1}^{n} a_k$ とすると\n$$S_n = \\frac{3^{\\,n+\\bx{V}} + n^2 - n - \\bx{W}}{\\bx{X}}$$\nである。$S_n > 10000$ を満たす最小の自然数 $n$ は $n = \\bx{Y}$ である。",
+       "blanks": {
+        "O": "1",
+        "P": "-",
+        "Q": "1",
+        "R": "3",
+        "S": "2",
+        "T": "4",
+        "U": "7",
+        "V": "1",
+        "W": "3",
+        "X": "2",
+        "Y": "9"
+       },
+       "groups": [
+        [
+         "OPQ",
+         2
+        ],
+        [
+         "R",
+         2
+        ],
+        [
+         "STU",
+         2
+        ],
+        [
+         "VWX",
+         2
+        ],
+        [
+         "Y",
+         2
+        ]
+       ],
+       "pts": 10,
+       "e": "(1) $b_{n+1}=3b_n$ 이 되려면 $a_{n+1}-p(n+1)-q = 3(a_n-pn-q)$.\n좌변에 $a_{n+1}=3a_n-2n+3$ 을 넣으면 $3a_n-2n+3-pn-p-q = 3a_n-3pn-3q$.\n$n$ 의 계수: $-2-p=-3p$ → $p=1$. 상수항: $3-p-q=-3q$ → $q=-1$ → O=1, PQ=−1.\n$b_1=a_1-(1-1)=3$ 이므로 $b_n=3\\cdot3^{n-1}=3^n$ → R=3. 따라서 $a_n=3^n+n-1$, $a_5=243+4=247$ → STU=247.\n\n(2) $\\displaystyle\\sum_{k=1}^{n}3^k=\\frac{3(3^n-1)}{2}=\\frac{3^{n+1}-3}{2}$, $\\displaystyle\\sum_{k=1}^{n}(k-1)=\\frac{n(n-1)}{2}$.\n$S_n=\\dfrac{3^{n+1}+n^2-n-3}{2}$ → V=1, W=3, X=2.\n$S_n$ 은 증가. $S_8=\\dfrac{19683+56-3}{2}=9868\\leqq10000$, $S_9=\\dfrac{59049+72-3}{2}=29559>10000$ → Y=9."
+      }
+     ]
+    },
+    {
+     "label": "II",
+     "directions": "",
+     "items": [
+      {
+       "n": 3,
+       "no": "II-1",
+       "label": "問1",
+       "type": "digits",
+       "tag": "平面ベクトル",
+       "level": 2,
+       "body": "三角形 $OAB$ において，$OA = 5$，$OB = 6$，$AB = 5$ とし，$\\vec{a} = \\overrightarrow{OA}$，$\\vec{b} = \\overrightarrow{OB}$ とする。\n\n(1) $\\vec{a}\\cdot\\vec{b} = \\bx{AB}$ であり，三角形 $OAB$ の面積は $\\bx{CD}$ である。\n\n(2) $\\angle AOB$ の二等分線と辺 $AB$ の交点を $D$ とすると\n$$\\overrightarrow{OD} = \\frac{\\bx{E}\\,\\vec{a} + \\bx{F}\\,\\vec{b}}{\\bx{GH}}$$\nである。\n\n(3) 三角形 $OAB$ の内心を $I$ とすると\n$$\\overrightarrow{OI} = \\frac{\\bx{E}\\,\\vec{a} + \\bx{F}\\,\\vec{b}}{\\bx{IJ}}$$\nであり，三角形 $OAB$ の内接円の半径は $\\dfrac{\\bx{K}}{\\bx{L}}$ である。\n\n(4) 内積 $\\overrightarrow{IA}\\cdot\\overrightarrow{IB}$ の値は $\\dfrac{\\bx{MNO}}{\\bx{P}}$ である。",
+       "blanks": {
+        "A": "1",
+        "B": "8",
+        "C": "1",
+        "D": "2",
+        "E": "6",
+        "F": "5",
+        "G": "1",
+        "H": "1",
+        "I": "1",
+        "J": "6",
+        "K": "3",
+        "L": "2",
+        "M": "-",
+        "N": "1",
+        "O": "5",
+        "P": "4"
+       },
+       "groups": [
+        [
+         "AB",
+         2
+        ],
+        [
+         "CD",
+         2
+        ],
+        [
+         "EFGH",
+         2
+        ],
+        [
+         "IJKL",
+         2
+        ],
+        [
+         "MNOP",
+         2
+        ]
+       ],
+       "pts": 10,
+       "e": "(1) $|\\vec b-\\vec a|^2=|\\vec a|^2-2\\vec a\\cdot\\vec b+|\\vec b|^2$ 에서 $25=25-2\\vec a\\cdot\\vec b+36$ → $\\vec a\\cdot\\vec b=18$ → AB=18.\n넓이 $=\\dfrac12\\sqrt{|\\vec a|^2|\\vec b|^2-(\\vec a\\cdot\\vec b)^2}=\\dfrac12\\sqrt{900-324}=\\dfrac12\\cdot24=12$ → CD=12.\n\n(2) 각의 이등분선의 성질: $AD:DB=OA:OB=5:6$. 따라서 $\\overrightarrow{OD}=\\dfrac{6\\vec a+5\\vec b}{11}$ → E=6, F=5, GH=11.\n\n(3) 내심 $I$ 는 선분 $OD$ 위에 있고, $\\angle OAB$ 의 이등분선이 $OD$ 를 $OI:ID=AO:AD$ 로 나눈다. $AD=5\\cdot\\dfrac{5}{11}=\\dfrac{25}{11}$ 이므로 $OI:ID=5:\\dfrac{25}{11}=11:5$.\n$\\overrightarrow{OI}=\\dfrac{11}{16}\\overrightarrow{OD}=\\dfrac{6\\vec a+5\\vec b}{16}$ → IJ=16.\n(공식: 각 꼭짓점의 위치벡터에 대변의 길이를 가중치로 → $\\dfrac{5\\cdot\\vec0+6\\vec a+5\\vec b}{5+6+5}$.)\n내접원의 반지름 $r$: 넓이 $=\\dfrac12r(5+6+5)=8r=12$ → $r=\\dfrac32$ → K=3, L=2.\n\n(4) $\\overrightarrow{IA}=\\vec a-\\overrightarrow{OI}=\\dfrac{10\\vec a-5\\vec b}{16}$, $\\overrightarrow{IB}=\\dfrac{-6\\vec a+11\\vec b}{16}$.\n$\\overrightarrow{IA}\\cdot\\overrightarrow{IB}=\\dfrac{-60|\\vec a|^2+(110+30)\\vec a\\cdot\\vec b-55|\\vec b|^2}{256}=\\dfrac{-1500+2520-1980}{256}=\\dfrac{-960}{256}=-\\dfrac{15}{4}$ → MNO=−15, P=4.\n($\\angle AIB=90^\\circ+\\dfrac12\\angle AOB$ 는 둔각이므로 내적이 음수인 것과 맞는다.)"
+      },
+      {
+       "n": 4,
+       "no": "II-2",
+       "label": "問2",
+       "type": "digits",
+       "tag": "確率分布",
+       "level": 2,
+       "body": "1 枚の硬貨を 2 回投げて表が出た回数を $X$ とし，1 個のさいころを 1 回投げて出た目を $Y$ とする。$X$ と $Y$ は互いに独立である。\n\n(1) $X$ の期待値は $1$，分散は $\\dfrac12$ である。\n確率変数 $W = 3X - 4$ の期待値は $E(W) = \\bx{QR}$，分散は $V(W) = \\dfrac{\\bx{S}}{\\bx{T}}$ である。\n\n(2) $Y$ の分散は $\\dfrac{35}{12}$ である。\n確率変数 $X + Y$ の分散は $V(X + Y) = \\dfrac{\\bx{UV}}{\\bx{WX}}$ である。\n\n(3) 積 $XY$ の期待値は $E(XY) = \\dfrac{\\bx{Y}}{\\bx{Z}}$ である。",
+       "blanks": {
+        "Q": "-",
+        "R": "1",
+        "S": "9",
+        "T": "2",
+        "U": "4",
+        "V": "1",
+        "W": "1",
+        "X": "2",
+        "Y": "7",
+        "Z": "2"
+       },
+       "groups": [
+        [
+         "QR",
+         2
+        ],
+        [
+         "ST",
+         2
+        ],
+        [
+         "UVWX",
+         3
+        ],
+        [
+         "YZ",
+         3
+        ]
+       ],
+       "pts": 10,
+       "e": "$X$ 의 분포: $P(X=0)=\\dfrac14,\\ P(X=1)=\\dfrac12,\\ P(X=2)=\\dfrac14$ → $E(X)=1$, $E(X^2)=\\dfrac32$, $V(X)=\\dfrac32-1=\\dfrac12$.\n\n(1) 확률변수의 변환: $E(aX+b)=aE(X)+b$, $V(aX+b)=a^2V(X)$.\n$E(W)=3\\cdot1-4=-1$ → QR=−1. $V(W)=9\\cdot\\dfrac12=\\dfrac92$ → S=9, T=2.\n\n(2) $X,\\ Y$ 가 독립이므로 $V(X+Y)=V(X)+V(Y)=\\dfrac12+\\dfrac{35}{12}=\\dfrac{41}{12}$ → UV=41, WX=12.\n($V(Y)=E(Y^2)-\\{E(Y)\\}^2=\\dfrac{91}{6}-\\dfrac{49}{4}=\\dfrac{35}{12}$.)\n\n(3) 독립이므로 $E(XY)=E(X)E(Y)=1\\cdot\\dfrac72=\\dfrac72$ → Y=7, Z=2."
+      }
+     ]
+    },
+    {
+     "label": "III",
+     "directions": "",
+     "items": [
+      {
+       "n": 5,
+       "no": "III",
+       "label": "III",
+       "type": "digits",
+       "tag": "極限・微分法",
+       "level": 3,
+       "body": "関数\n$$f(x) = \\frac{x - 1}{x^2 + 3}$$\nを考え，曲線 $y = f(x)$ を $C$ とする。\n\n(1) $\\displaystyle\\lim_{x \\to \\infty} x f(x) = \\bx{A}$ である。\n\n(2) $f(x)$ の導関数は\n$$f'(x) = \\frac{-x^2 + \\bx{B}\\,x + \\bx{C}}{(x^2 + 3)^2}$$\nである。よって，$f(x)$ は $x = \\bx{DE}$ で極小値 $\\dfrac{\\bx{FG}}{\\bx{H}}$ をとり，$x = \\bx{I}$ で極大値 $\\dfrac{\\bx{J}}{\\bx{K}}$ をとる。\n\n(3) 曲線 $C$ 上の点 $\\left(0,\\ -\\dfrac13\\right)$ における $C$ の接線は\n$$y = \\frac{1}{\\bx{L}}\\,x - \\frac{1}{\\bx{L}}$$\nであり，この接線と $C$ の共有点のうち，接点以外の点の $x$ 座標は $\\bx{M}$ である。\n\n(4) $k$ を実数の定数とする。$x$ についての方程式 $f(x) = k$ が異なる二つの実数解をもつような $k$ の値の範囲は [N] である。[N] に当てはまるものを，次の ⓪～⑤ の中から一つ選びなさい。\n\n⓪ $-\\dfrac12 < k < \\dfrac16$　① $-\\dfrac12 < k < 0,\\ 0 < k < \\dfrac16$　② $0 < k < \\dfrac16$　③ $-\\dfrac12 \\leqq k \\leqq \\dfrac16$　④ $-\\dfrac12 < k < 0$　⑤ $k < -\\dfrac12,\\ \\dfrac16 < k$\n\n(5) $\\displaystyle\\lim_{x \\to \\infty} x\\{x f(x) - 1\\} = \\bx{OP}$ である。",
+       "blanks": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "-",
+        "E": "1",
+        "F": "-",
+        "G": "1",
+        "H": "2",
+        "I": "3",
+        "J": "1",
+        "K": "6",
+        "L": "3",
+        "M": "1",
+        "N": "1",
+        "O": "-",
+        "P": "1"
+       },
+       "groups": [
+        [
+         "A",
+         3
+        ],
+        [
+         "BC",
+         4
+        ],
+        [
+         "DEFGH",
+         4
+        ],
+        [
+         "IJK",
+         4
+        ],
+        [
+         "L",
+         3
+        ],
+        [
+         "M",
+         4
+        ],
+        [
+         "N",
+         4
+        ],
+        [
+         "OP",
+         4
+        ]
+       ],
+       "pts": 30,
+       "e": "(1) $xf(x)=\\dfrac{x^2-x}{x^2+3}=\\dfrac{1-\\frac1x}{1+\\frac{3}{x^2}}\\to1$ → A=1.\n\n(2) 몫의 미분: $f'(x)=\\dfrac{(x^2+3)-(x-1)\\cdot2x}{(x^2+3)^2}=\\dfrac{-x^2+2x+3}{(x^2+3)^2}=\\dfrac{-(x+1)(x-3)}{(x^2+3)^2}$ → B=2, C=3.\n$x<-1$ 에서 $f'<0$, $-1<x<3$ 에서 $f'>0$, $x>3$ 에서 $f'<0$.\n극소: $x=-1$, $f(-1)=\\dfrac{-2}{4}=-\\dfrac12$ → DE=−1, FGH=−1/2. 극대: $x=3$, $f(3)=\\dfrac{2}{12}=\\dfrac16$ → I=3, JK=1/6.\n\n(3) $f(0)=-\\dfrac13$, $f'(0)=\\dfrac{3}{9}=\\dfrac13$ → 접선 $y=\\dfrac13x-\\dfrac13$ → L=3.\n$\\dfrac{x-1}{x^2+3}=\\dfrac{x-1}{3}$ → $(x-1)\\{3-(x^2+3)\\}=0$ → $(x-1)x^2=0$. $x=0$ 은 중근(접점), 다른 공유점은 $x=1$ → M=1.\n\n(4) 증감표와 $\\displaystyle\\lim_{x\\to\\pm\\infty}f(x)=0$ 에서:\n$x<1$ 이면 $f(x)<0$, $x>1$ 이면 $f(x)>0$. $f$ 는 $(-\\infty,-1]$ 에서 $0^-$ 부터 $-\\dfrac12$ 까지 감소, $[-1,3]$ 에서 $-\\dfrac12$ 부터 $\\dfrac16$ 까지 증가, $[3,\\infty)$ 에서 $\\dfrac16$ 부터 $0^+$ 로 감소.\n- $-\\dfrac12<k<0$: $x<-1$ 에 1개, $-1<x<1$ 에 1개 → 2개.\n- $k=0$: $x=1$ 뿐 → 1개.\n- $0<k<\\dfrac16$: $1<x<3$ 에 1개, $x>3$ 에 1개 → 2개.\n- $k=-\\dfrac12$ 또는 $\\dfrac16$: 1개. 그 밖: 0개.\n→ N=①. (⓪ 은 $k=0$(1개)을 포함, ②·④ 는 절반만, ③ 은 해가 1개·0개인 값을 포함, ⑤ 는 해가 없는 범위.)\n\n(5) $xf(x)-1=\\dfrac{x^2-x-x^2-3}{x^2+3}=\\dfrac{-x-3}{x^2+3}$ 이므로 $x\\{xf(x)-1\\}=\\dfrac{-x^2-3x}{x^2+3}\\to-1$ → OP=−1."
+      }
+     ]
+    },
+    {
+     "label": "IV",
+     "directions": "",
+     "items": [
+      {
+       "n": 6,
+       "no": "IV",
+       "label": "IV",
+       "type": "digits",
+       "tag": "積分法",
+       "level": 3,
+       "body": "$\\log x$ は $x$ の自然対数，$e$ は自然対数の底とする。曲線 $C:\\ y = \\log x\\ (x > 0)$ を考える。\n\n(1) 原点 $O$ から曲線 $C$ に引いた接線を $\\ell$ とする。$\\ell$ と $C$ の接点の座標は $(e,\\ \\bx{A})$ であり，$\\ell$ の方程式は [B] である。[B] に当てはまるものを，次の ⓪～⑤ の中から一つ選びなさい。\n\n⓪ $y = ex$　① $y = x - 1$　② $y = \\dfrac{x}{e} + 1$　③ $y = \\dfrac{x}{e}$　④ $y = x - e + 1$　⑤ $y = \\dfrac{x}{e} - 1$\n\n(2) $a > 0$ に対して $J(a) = \\displaystyle\\int_1^a (\\log x)^2\\,dx$ とおく。部分積分法により\n$$J(a) = a(\\log a)^2 - \\bx{C}\\,a\\log a + \\bx{D}(a - 1)$$\nである。したがって $J(e) = e - \\bx{E}$ である。また，$\\displaystyle\\lim_{a \\to +0} J(a) = \\bx{FG}$ である。\n\n(3) 曲線 $C$，接線 $\\ell$ および $x$ 軸で囲まれた図形を $D$ とする。$D$ の面積は $\\dfrac{e}{\\bx{H}} - \\bx{I}$ である。\n\n(4) $D$ を $x$ 軸のまわりに 1 回転してできる立体の体積は\n$$\\frac{\\bx{J}}{\\bx{K}}\\pi\\,(\\bx{L} - e)$$\nである。\n\n(5) $D$ を $y$ 軸のまわりに 1 回転してできる立体の体積は\n$$\\frac{\\pi}{\\bx{M}}\\left(e^2 - \\bx{N}\\right)$$\nである。",
+       "blanks": {
+        "A": "1",
+        "B": "3",
+        "C": "2",
+        "D": "2",
+        "E": "2",
+        "F": "-",
+        "G": "2",
+        "H": "2",
+        "I": "1",
+        "J": "2",
+        "K": "3",
+        "L": "3",
+        "M": "6",
+        "N": "3"
+       },
+       "groups": [
+        [
+         "A",
+         3
+        ],
+        [
+         "B",
+         4
+        ],
+        [
+         "CD",
+         4
+        ],
+        [
+         "E",
+         3
+        ],
+        [
+         "FG",
+         4
+        ],
+        [
+         "HI",
+         4
+        ],
+        [
+         "JKL",
+         4
+        ],
+        [
+         "MN",
+         4
+        ]
+       ],
+       "pts": 30,
+       "e": "(1) 접점을 $(t,\\ \\log t)$ 라 하면 접선은 $y=\\dfrac1t(x-t)+\\log t$. 원점을 지나므로 $0=-1+\\log t$ → $t=e$, 접점 $(e,1)$ → A=1. 접선 $y=\\dfrac{x}{e}$ → B=③.\n(⓪ 기울기를 $e$ 로 착각, ① $x=1$ 에서의 접선, ②·⑤ 원점을 지나지 않음, ④ 기울기 1 은 $x=1$ 에서의 값.)\n\n(2) $\\displaystyle\\int(\\log x)^2dx = x(\\log x)^2-\\int x\\cdot\\frac{2\\log x}{x}dx = x(\\log x)^2-2(x\\log x-x)$.\n$J(a)=\\Big[x(\\log x)^2-2x\\log x+2x\\Big]_1^a=a(\\log a)^2-2a\\log a+2a-2$ → C=2, D=2.\n$J(e)=e-2e+2e-2=e-2$ → E=2.\n$a\\to+0$ 일 때 $a(\\log a)^2\\to0$, $a\\log a\\to0$ 이므로 $J(a)\\to-2$ → FG=−2. (즉 $\\displaystyle\\int_0^1(\\log x)^2dx=2$.)\n\n(3) $D$ 는 $0\\leqq x\\leqq1$ 에서 $0\\leqq y\\leqq\\dfrac{x}{e}$, $1\\leqq x\\leqq e$ 에서 $\\log x\\leqq y\\leqq\\dfrac{x}{e}$ 인 부분.\n넓이 $=\\displaystyle\\int_0^e\\frac{x}{e}dx-\\int_1^e\\log x\\,dx=\\frac e2-\\Big[x\\log x-x\\Big]_1^e=\\frac e2-1$ → H=2, I=1.\n\n(4) 직선 아래 삼각형을 돌린 원뿔(반지름 1, 높이 $e$)에서 $1\\leqq x\\leqq e$ 의 곡선 아래 부분을 돌린 것을 뺀다.\n$V_x=\\dfrac13\\pi\\cdot1^2\\cdot e-\\pi\\displaystyle\\int_1^e(\\log x)^2dx=\\frac{\\pi e}{3}-\\pi(e-2)=\\frac{2}{3}\\pi(3-e)$ → J=2, K=3, L=3.\n\n(5) $y$ 로 보면 $0\\leqq y\\leqq1$ 에서 $ey\\leqq x\\leqq e^y$ (직선 $x=ey$, 곡선 $x=e^y$).\n$V_y=\\pi\\displaystyle\\int_0^1\\left(e^{2y}-e^2y^2\\right)dy=\\pi\\left(\\frac{e^2-1}{2}-\\frac{e^2}{3}\\right)=\\frac{\\pi}{6}(e^2-3)$ → M=6, N=3."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

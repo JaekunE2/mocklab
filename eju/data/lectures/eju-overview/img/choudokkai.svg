@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" width="480" height="340" font-family="'Hiragino Sans','Yu Gothic','YuGothic','Noto Sans JP','Meiryo',sans-serif" lang="ja">
+<rect x="6" y="6" width="468" height="328" rx="10" fill="#fbfaf6" stroke="#c9c4b8" stroke-width="2"/><rect x="6" y="6" width="468" height="44" rx="10" fill="#efece4"/><rect x="6" y="40" width="468" height="10" fill="#efece4"/>
+<text x="24" y="35" font-size="18" font-weight="700" fill="#2b2b2b">聴読解</text>
+<text x="456" y="35" font-size="13" text-anchor="end" fill="#6b6b6b">問題冊子</text>
+<text x="70" y="78" font-size="14" fill="#2b2b2b" font-weight="700">学生の通学手段</text>
+<line x1="80" y1="214" x2="336" y2="214" stroke="#2b2b2b" stroke-width="1.6"/>
+<line x1="80" y1="64" x2="80" y2="214" stroke="#2b2b2b" stroke-width="1.6"/>
+<rect x="92" y="96" width="38" height="118" rx="3" fill="#4b72c2"/><text x="111" y="232" font-size="13" text-anchor="middle" fill="#3a3a3a">電車</text><rect x="154" y="140" width="38" height="74" rx="3" fill="#4b72c2"/><text x="173" y="232" font-size="13" text-anchor="middle" fill="#3a3a3a">バス</text><rect x="216" y="162" width="38" height="52" rx="3" fill="#4b72c2"/><text x="235" y="232" font-size="13" text-anchor="middle" fill="#3a3a3a">自転車</text><rect x="278" y="184" width="38" height="30" rx="3" fill="#4b72c2"/><text x="297" y="232" font-size="13" text-anchor="middle" fill="#3a3a3a">徒歩</text>
+<line x1="340" y1="62" x2="340" y2="300" stroke="#d9d4c8" stroke-width="1.5" stroke-dasharray="4 4"/>
+<g transform="translate(352,88)"><circle cx="12" cy="0" r="12" fill="none" stroke="#2b2b2b" stroke-width="2"/><text x="12" y="5" font-size="14" text-anchor="middle" fill="#2b2b2b" font-weight="700">1</text><text x="32" y="5" font-size="15" fill="#2b2b2b">電車</text></g><g transform="translate(352,134)"><circle cx="12" cy="0" r="12" fill="none" stroke="#2b2b2b" stroke-width="2"/><text x="12" y="5" font-size="14" text-anchor="middle" fill="#2b2b2b" font-weight="700">2</text><text x="32" y="5" font-size="15" fill="#2b2b2b">バス</text></g><g transform="translate(352,180)"><circle cx="12" cy="0" r="12" fill="none" stroke="#2b2b2b" stroke-width="2"/><text x="12" y="5" font-size="14" text-anchor="middle" fill="#2b2b2b" font-weight="700">3</text><text x="32" y="5" font-size="15" fill="#2b2b2b">自転車</text></g><g transform="translate(352,226)"><circle cx="12" cy="0" r="12" fill="none" stroke="#2b2b2b" stroke-width="2"/><text x="12" y="5" font-size="14" text-anchor="middle" fill="#2b2b2b" font-weight="700">4</text><text x="32" y="5" font-size="15" fill="#2b2b2b">徒歩</text></g>
+<g transform="translate(24,262)"><rect width="300" height="52" rx="8" fill="#e8eef9"/>
+<path d="M18 19h8l10-8v30l-10-8h-8z" fill="#4b72c2"/><path d="M42 18q6 8 0 16M48 13q11 13 0 26" fill="none" stroke="#4b72c2" stroke-width="2.4" stroke-linecap="round"/>
+<text x="64" y="32" font-size="14" fill="#25407a" font-weight="700">図を見ながら音声を聞く</text></g>
+</svg>

@@ -1,0 +1,2855 @@
+{
+ "id": "t2",
+ "title": "TEPS 실전 모의고사 제2회",
+ "format": "2026",
+ "sections": {
+  "listening": {
+   "parts": [
+    {
+     "part": 1,
+     "items": [
+      {
+       "n": 1,
+       "accent": "US",
+       "prompt": [
+        {
+         "spk": "W",
+         "text": "Excuse me, is this seat taken?"
+        }
+       ],
+       "responder": "M",
+       "options": [
+        "I took it to the shop.",
+        "No, I'd rather stand, thanks.",
+        "Yes, I sat there yesterday.",
+        "It's all yours. I was just leaving."
+       ],
+       "a": 3,
+       "e": "자리가 비었는지 묻는 말에 '앉아도 된다, 막 일어나려던 참이었다'고 답한 (d)가 정답이다. It's all yours는 '마음껏 써도 된다'는 뜻이다. (a)는 taken을 '가져가다'로 받아 수리점에 맡겼다고 한 소리 함정이고, (c)는 seat과 소리가 비슷한 sat을 썼지만 어제 일이라 질문과 무관하다.",
+       "type": "응답 고르기",
+       "level": 1,
+       "audio": "audio/t2/L01.mp3"
+      },
+      {
+       "n": 2,
+       "accent": "US",
+       "prompt": [
+        {
+         "spk": "M",
+         "text": "Have you seen my reading glasses anywhere?"
+        }
+       ],
+       "responder": "W",
+       "options": [
+        "Are they on top of your head?",
+        "I read that novel last summer.",
+        "Sorry, I haven't seen that new film yet.",
+        "Two glasses of water, please."
+       ],
+       "a": 0,
+       "e": "안경을 못 찾는 사람에게 혹시 머리 위에 올려 둔 것 아니냐고 되묻는 (a)가 자연스럽다. (b)는 reading에서 연상한 read를, (d)는 glasses를 유리잔으로 받은 오답이다. (c)는 seen만 반복해 영화 이야기를 했을 뿐 안경과 관계가 없다.",
+       "type": "응답 고르기",
+       "level": 1,
+       "audio": "audio/t2/L02.mp3"
+      },
+      {
+       "n": 3,
+       "accent": "US",
+       "prompt": [
+        {
+         "spk": "W",
+         "text": "Could you give me a hand moving this desk upstairs?"
+        }
+       ],
+       "responder": "M",
+       "options": [
+        "I gave it back to her yesterday.",
+        "My hands are too cold to write.",
+        "Sure, just let me put my coffee down.",
+        "Upstairs, second door on the left."
+       ],
+       "a": 2,
+       "e": "give me a hand는 '도와주다'라는 뜻이다. 책상을 위층으로 옮기는 걸 도와 달라는 부탁에 커피만 내려놓고 돕겠다고 한 (c)가 정답이다. (b)는 hand를 실제 손으로 받은 오답이고, (d)는 upstairs를 반복해 길 안내로 엉뚱하게 답했다.",
+       "type": "응답 고르기",
+       "level": 1,
+       "audio": "audio/t2/L03.mp3"
+      },
+      {
+       "n": 4,
+       "accent": "UK",
+       "prompt": [
+        {
+         "spk": "M",
+         "text": "The lift's out of order again. Stairs, I'm afraid."
+        }
+       ],
+       "responder": "W",
+       "options": [
+        "The stars are bright tonight.",
+        "Oh no, we're on the ninth floor.",
+        "Could you give me a lift home later?",
+        "I'd like to order the same, please."
+       ],
+       "a": 1,
+       "e": "lift는 영국식으로 '엘리베이터', out of order는 '고장 난'이라는 뜻이다. 엘리베이터가 또 고장 나 계단으로 가야겠다는 말에 하필 9층이라 난감하다고 반응한 (b)가 정답이다. (d)는 order를 '주문'으로, (c)는 lift를 '차로 태워 주기'로 받은 오답이고, (a)는 stairs와 소리가 비슷한 stars를 이용한 함정이다.",
+       "type": "응답 고르기",
+       "level": 2,
+       "audio": "audio/t2/L04.mp3"
+      },
+      {
+       "n": 5,
+       "accent": "US",
+       "prompt": [
+        {
+         "spk": "W",
+         "text": "I think you've given me the wrong change."
+        }
+       ],
+       "responder": "M",
+       "options": [
+        "Yes, I'd like to change my order.",
+        "Sorry, we don't accept credit cards.",
+        "Keep the change. You've earned it.",
+        "Oh, let me count that again for you."
+       ],
+       "a": 3,
+       "e": "거스름돈을 잘못 받은 것 같다는 손님의 말에 점원이 다시 세어 보겠다고 한 (d)가 정답이다. (c)는 잔돈은 그냥 가지라는 손님 쪽 말이라 역할이 뒤바뀌었고, (a)는 change를 '바꾸다'로 받은 오답이다. (b)는 결제 수단 이야기라 거스름돈 문제와 무관하다.",
+       "type": "응답 고르기",
+       "level": 2,
+       "audio": "audio/t2/L05.mp3"
+      },
+      {
+       "n": 6,
+       "accent": "US",
+       "prompt": [
+        {
+         "spk": "M",
+         "text": "Daniel's quitting to start his own bakery."
+        }
+       ],
+       "responder": "W",
+       "options": [
+        "I quit eating bread last year.",
+        "Great, I'll buy all my bread there today.",
+        "Good for him. He's always wanted that.",
+        "Sure, I'll start the oven now."
+       ],
+       "a": 2,
+       "e": "다니엘이 회사를 그만두고 빵집을 차린다는 소식에 '잘됐다, 늘 원하던 일이었다'고 반긴 (c)가 정답이다. Good for him은 남의 좋은 소식에 '잘됐네'라고 하는 표현이다. (b)는 아직 차리지도 않은 빵집에서 오늘 빵을 사겠다고 해 시점이 맞지 않고, (a)와 (d)는 quit, start를 반복한 오답이다.",
+       "type": "응답 고르기",
+       "level": 2,
+       "audio": "audio/t2/L06.mp3"
+      },
+      {
+       "n": 7,
+       "accent": "US",
+       "prompt": [
+        {
+         "spk": "W",
+         "text": "I can't make heads or tails of these assembly instructions."
+        }
+       ],
+       "responder": "M",
+       "options": [
+        "Let's flip a coin to decide.",
+        "The assembly starts at nine sharp.",
+        "Let me take a crack at it.",
+        "I'll make it to the meeting on time."
+       ],
+       "a": 2,
+       "e": "can't make heads or tails of는 '도무지 이해가 안 된다'는 뜻이다. 조립 설명서를 이해 못 하겠다는 말에 내가 한번 해 보겠다(take a crack at)고 나선 (c)가 정답이다. (a)는 heads or tails에서 동전 던지기를 연상시킨 함정이고, (b)는 assembly를 '집회, 조회'로 받은 오답이다.",
+       "type": "응답 고르기",
+       "level": 2,
+       "audio": "audio/t2/L07.mp3"
+      },
+      {
+       "n": 8,
+       "accent": "AU",
+       "prompt": [
+        {
+         "spk": "M",
+         "text": "Having a barbie this arvo. Want to come along?"
+        }
+       ],
+       "responder": "W",
+       "options": [
+        "Love to. Should I bring anything?",
+        "Sorry, I came along yesterday.",
+        "I had a doll like that once.",
+        "I think it'll arrive this afternoon."
+       ],
+       "a": 0,
+       "e": "barbie는 호주 구어로 '바비큐', arvo는 '오후'라는 뜻이다. 오후 바비큐 모임에 오라는 초대에 기꺼이 가겠다며 뭘 가져갈지 묻는 (a)가 정답이다. (c)는 barbie를 인형으로 받은 오답이고, (d)는 arvo와 소리가 비슷한 arrive를 이용한 함정이며, (b)는 이미 지난 일로 답해 시제가 맞지 않는다.",
+       "type": "응답 고르기",
+       "level": 3,
+       "audio": "audio/t2/L08.mp3"
+      },
+      {
+       "n": 9,
+       "accent": "US",
+       "prompt": [
+        {
+         "spk": "W",
+         "text": "I think Kevin's new business plan is a long shot."
+        }
+       ],
+       "responder": "M",
+       "options": [
+        "He's a great photographer, isn't he?",
+        "Yes, it took a long time to plan.",
+        "Maybe, but stranger ideas have taken off.",
+        "Then he should aim a little closer."
+       ],
+       "a": 2,
+       "e": "long shot은 '성공 가능성이 낮은 시도'라는 뜻이다. 일부 수긍하면서도 더 이상한 아이디어도 성공한(take off) 적이 있다고 반박한 (c)가 정답이다. (d)는 shot을 '사격'으로 받아 조준 이야기를 했고, (b)는 long을 시간으로 받은 오답이며, (a)는 shot에서 사진 촬영을 연상시킨 함정이다.",
+       "type": "응답 고르기",
+       "level": 3,
+       "audio": "audio/t2/L09.mp3"
+      },
+      {
+       "n": 10,
+       "accent": "US",
+       "prompt": [
+        {
+         "spk": "M",
+         "text": "So much for my plan to finish the project before the holidays."
+        }
+       ],
+       "responder": "W",
+       "options": [
+        "Yes, the holidays are too short.",
+        "I planned the holiday party myself.",
+        "Great, then you can relax over the break.",
+        "What happened? Did the client change something?"
+       ],
+       "a": 3,
+       "e": "So much for ~는 '~는 물 건너갔다'라는 뜻으로 계획이 틀어졌다는 푸념이다. 무슨 일이 있었는지, 고객이 뭔가를 바꿨는지 묻는 (d)가 자연스럽다. (c)는 프로젝트를 다 끝낸 것으로 오해한 반응이고, (b)는 plan과 holiday를 반복했을 뿐이다.",
+       "type": "응답 고르기",
+       "level": 3,
+       "audio": "audio/t2/L10.mp3"
+      }
+     ],
+     "directions": "Part I. Questions one to ten. In this part, you will hear ten individual statements or questions, each followed by four responses. Choose the most appropriate response. You will hear each statement and the responses only once.",
+     "directions_audio": "audio/t2/L_dir_p1.mp3"
+    },
+    {
+     "part": 2,
+     "items": [
+      {
+       "n": 11,
+       "accent": "US",
+       "prompt": [
+        {
+         "spk": "M",
+         "text": "Does this bus go to City Hall?"
+        },
+        {
+         "spk": "W",
+         "text": "No, you need the number twelve."
+        },
+        {
+         "spk": "M",
+         "text": "Oh. Where can I catch it?"
+        }
+       ],
+       "responder": "W",
+       "options": [
+        "I caught a cold last week.",
+        "It leaves every twenty minutes.",
+        "City Hall closes at five.",
+        "Right across the street, by the bank."
+       ],
+       "a": 3,
+       "e": "십이 번 버스를 어디서 타느냐는 물음에 길 건너 은행 옆이라고 위치를 알려 준 (d)가 정답이다. (b)는 장소가 아니라 배차 간격을 답한 오답이고, (a)는 catch를 '감기에 걸리다'로 받은 함정이다.",
+       "type": "대화 완성",
+       "level": 1,
+       "audio": "audio/t2/L11.mp3"
+      },
+      {
+       "n": 12,
+       "accent": "US",
+       "prompt": [
+        {
+         "spk": "W",
+         "text": "Coming to Lisa's farewell lunch tomorrow?"
+        },
+        {
+         "spk": "M",
+         "text": "I'd like to, but I have a dentist appointment."
+        },
+        {
+         "spk": "W",
+         "text": "Can't you reschedule it?"
+        }
+       ],
+       "responder": "M",
+       "options": [
+        "Lunch is on me tomorrow.",
+        "Sure, I'll bring a farewell card.",
+        "I already did that twice.",
+        "My teeth feel fine now."
+       ],
+       "a": 2,
+       "e": "치과 예약을 다시 잡을 수 없느냐는 말에 이미 두 번이나 미뤘다며 더는 어렵다는 뜻을 내비친 (c)가 정답이다. (b)는 송별 오찬에 못 간다는 앞말과 맞지 않고, (d)는 dentist에서 연상한 teeth를 이용한 오답이다. (a)의 be on me는 '내가 사겠다'는 뜻으로 대화와 무관하다.",
+       "type": "대화 완성",
+       "level": 1,
+       "audio": "audio/t2/L12.mp3"
+      },
+      {
+       "n": 13,
+       "accent": "AU",
+       "prompt": [
+        {
+         "spk": "M",
+         "text": "How was your first week at work?"
+        },
+        {
+         "spk": "W",
+         "text": "Pretty good. Everyone's really friendly."
+        },
+        {
+         "spk": "M",
+         "text": "Even your boss? I heard she's tough."
+        }
+       ],
+       "responder": "W",
+       "options": [
+        "She's strict, but fair. I don't mind.",
+        "She's away on holiday next fortnight.",
+        "Yes, I start there next Monday.",
+        "I'd love to meet her as well."
+       ],
+       "a": 0,
+       "e": "상사가 깐깐하다던데 어떠냐는 물음에 엄격하지만 공정해서 괜찮다고 답한 (a)가 정답이다. (c)는 이미 첫 주를 보냈다는 앞말과 시점이 맞지 않고, (b)는 상사 이야기를 이어 가지만 성격에 대한 질문에 답하지 않는다. fortnight는 호주·영국식으로 '2주'다.",
+       "type": "대화 완성",
+       "level": 2,
+       "audio": "audio/t2/L13.mp3"
+      },
+      {
+       "n": 14,
+       "accent": "US",
+       "prompt": [
+        {
+         "spk": "W",
+         "text": "I'm repainting the living room this weekend."
+        },
+        {
+         "spk": "M",
+         "text": "By yourself? That's a big job."
+        },
+        {
+         "spk": "W",
+         "text": "I know, but painters charge a fortune."
+        }
+       ],
+       "responder": "M",
+       "options": [
+        "I'll lend you my ladder next year.",
+        "Want me to come over and help?",
+        "The painting sold for a fortune.",
+        "Yes, it took the painters all week."
+       ],
+       "a": 1,
+       "e": "페인트공이 너무 비싸서 혼자 칠하겠다는 말에 가서 돕겠다고 제안한 (b)가 정답이다. charge a fortune은 '큰돈을 받다'라는 뜻이다. (c)는 painting과 fortune을 반복해 그림이 비싸게 팔렸다는 엉뚱한 말을 했고, (d)는 아직 칠하지도 않았는데 페인트공이 일주일 걸렸다고 해 사실과 시점이 맞지 않는다. (a)는 이번 주말 일인데 내년을 말해 시점이 어긋난다.",
+       "type": "대화 완성",
+       "level": 2,
+       "audio": "audio/t2/L14.mp3"
+      },
+      {
+       "n": 15,
+       "accent": "US",
+       "prompt": [
+        {
+         "spk": "M",
+         "text": "Did you sign up for the October marathon?"
+        },
+        {
+         "spk": "W",
+         "text": "I meant to, but I hurt my knee."
+        },
+        {
+         "spk": "M",
+         "text": "That's too bad. Is it serious?"
+        }
+       ],
+       "responder": "W",
+       "options": [
+        "I signed up for the October race.",
+        "Yes, I run every single morning.",
+        "Not really. I just need some rest.",
+        "No, I'd rather not watch it."
+       ],
+       "a": 2,
+       "e": "무릎 부상이 심각하냐는 물음에 그렇지 않고 좀 쉬면 된다고 답한 (c)가 정답이다. (a)는 다쳐서 등록하지 못했다는 앞말과 모순되고, (b)는 Yes로 시작하지만 부상 정도와 무관하다. (d)는 경기 관람 여부를 말해 질문을 잘못 이해했다.",
+       "type": "대화 완성",
+       "level": 2,
+       "audio": "audio/t2/L15.mp3"
+      },
+      {
+       "n": 16,
+       "accent": "US",
+       "prompt": [
+        {
+         "spk": "W",
+         "text": "My car broke down again on my way in."
+        },
+        {
+         "spk": "M",
+         "text": "Again? Time for a new one, maybe."
+        },
+        {
+         "spk": "W",
+         "text": "I'd love to, but money's tight."
+        }
+       ],
+       "responder": "M",
+       "options": [
+        "Have you looked into a used one?",
+        "Then you should buy the newest model.",
+        "Yes, it's a bit tight in the back.",
+        "I broke my phone on the way, too."
+       ],
+       "a": 0,
+       "e": "돈이 빠듯해 새 차를 사기 어렵다는 말에 중고차를 알아봤느냐고 대안을 제시한 (a)가 정답이다. (b)는 돈이 부족하다는 말과 반대로 최신 모델을 권했고, (c)는 tight를 '공간이 좁다'로 받은 오답이다. (d)는 broke와 on the way를 반복했을 뿐이다.",
+       "type": "대화 완성",
+       "level": 2,
+       "audio": "audio/t2/L16.mp3"
+      },
+      {
+       "n": 17,
+       "accent": "UK",
+       "prompt": [
+        {
+         "spk": "M",
+         "text": "Still up for the quiz night on Thursday?"
+        },
+        {
+         "spk": "W",
+         "text": "Absolutely. Who else is on our team?"
+        },
+        {
+         "spk": "M",
+         "text": "Just Priya and me. Know anyone?"
+        }
+       ],
+       "responder": "W",
+       "options": [
+        "I've got a quiz on Thursday as well.",
+        "Our team lost the match on Sunday.",
+        "No, Priya isn't coming this time.",
+        "My flatmate's a walking encyclopaedia, actually."
+       ],
+       "a": 3,
+       "e": "be up for는 '~할 생각이 있다'는 뜻이다. 아는 사람이 있느냐는 물음에 자기 flatmate(함께 사는 사람)가 '걸어 다니는 백과사전'이라며 퀴즈에 강한 사람을 추천한 (d)가 정답이다. (c)는 프리야가 함께한다는 앞말과 모순되고, (a)는 quiz를 학교 쪽지시험으로 받은 오답이다.",
+       "type": "대화 완성",
+       "level": 3,
+       "audio": "audio/t2/L17.mp3"
+      },
+      {
+       "n": 18,
+       "accent": "US",
+       "prompt": [
+        {
+         "spk": "W",
+         "text": "Going to Carl's housewarming on Saturday?"
+        },
+        {
+         "spk": "M",
+         "text": "I'm on the fence. I barely know anyone."
+        },
+        {
+         "spk": "W",
+         "text": "Well, that's kind of the point of parties."
+        }
+       ],
+       "responder": "M",
+       "options": [
+        "Carl just moved out last week.",
+        "Then I'll fix the fence on Saturday.",
+        "I know everyone there pretty well.",
+        "Fine, you've talked me into it."
+       ],
+       "a": 3,
+       "e": "on the fence는 '망설이다'라는 뜻이다. 아는 사람이 없어 망설이자 원래 파티는 사람을 사귀러 가는 것이라고 하니, 설득당했다며(talk someone into) 가겠다고 한 (d)가 정답이다. (b)는 fence를 실제 울타리로 받은 오답이고, (c)는 거의 아는 사람이 없다는 앞말과 모순된다. (a)는 집들이를 여는 칼이 이사를 나갔다고 해 상황과 맞지 않는다.",
+       "type": "대화 완성",
+       "level": 3,
+       "audio": "audio/t2/L18.mp3"
+      },
+      {
+       "n": 19,
+       "accent": "US",
+       "prompt": [
+        {
+         "spk": "M",
+         "text": "Did you read the report on teenagers' social media use?"
+        },
+        {
+         "spk": "W",
+         "text": "Yes. It linked heavy use to anxiety."
+        },
+        {
+         "spk": "M",
+         "text": "So should schools ban phones?"
+        }
+       ],
+       "responder": "W",
+       "options": [
+        "That seems drastic. Teaching balance might work better.",
+        "Schools are closed during the summer.",
+        "Teenagers report less anxiety these days.",
+        "I read the report on my phone."
+       ],
+       "a": 0,
+       "e": "그럼 학교에서 휴대전화를 금지해야 하느냐는 물음에 너무 극단적(drastic)이라며 균형 있게 쓰는 법을 가르치는 편이 낫겠다고 한 (a)가 정답이다. (d)는 report와 phone을 반복했을 뿐이고, (c)는 보고서 내용과 반대된다.",
+       "type": "대화 완성",
+       "level": 3,
+       "audio": "audio/t2/L19.mp3"
+      },
+      {
+       "n": 20,
+       "accent": "US",
+       "prompt": [
+        {
+         "spk": "W",
+         "text": "Should companies be allowed to track employees' keystrokes?"
+        },
+        {
+         "spk": "M",
+         "text": "They claim it boosts productivity."
+        },
+        {
+         "spk": "W",
+         "text": "But at what cost to trust?"
+        }
+       ],
+       "responder": "M",
+       "options": [
+        "I trust the tracking number is correct.",
+        "Exactly. Being watched rarely motivates anyone.",
+        "Productivity rose sharply last quarter.",
+        "The keyboard cost about fifty dollars."
+       ],
+       "a": 1,
+       "e": "감시가 신뢰를 해친다는 지적에 동의하며 감시받는다고 의욕이 생기는 일은 드물다고 덧붙인 (b)가 정답이다. (d)는 cost를 실제 가격으로 받았고, (a)는 trust와 track을 반복한 함정이다. (c)는 회사 측 주장(생산성)만 되풀이할 뿐 신뢰 문제에 답하지 않는다.",
+       "type": "대화 완성",
+       "level": 3,
+       "audio": "audio/t2/L20.mp3"
+      }
+     ],
+     "directions": "Part II. Questions eleven to twenty. In this part, you will hear ten short conversations. After each conversation, you will hear four responses. Choose the response that best completes the conversation. You will hear each conversation and the responses only once.",
+     "directions_audio": "audio/t2/L_dir_p2.mp3"
+    },
+    {
+     "part": 3,
+     "items": [
+      {
+       "n": 21,
+       "accent": "US",
+       "context": "Listen to a conversation between two neighbors.",
+       "prompt": [
+        {
+         "spk": "W",
+         "text": "Hi, I think this package came to my door by mistake."
+        },
+        {
+         "spk": "M",
+         "text": "Oh, thanks! I've been waiting all week for that."
+        },
+        {
+         "spk": "W",
+         "text": "It was behind my recycling bin. I almost missed it."
+        },
+        {
+         "spk": "M",
+         "text": "That's the second time this month."
+        },
+        {
+         "spk": "W",
+         "text": "Maybe leave a note with clearer delivery instructions."
+        },
+        {
+         "spk": "M",
+         "text": "Good idea. I'll put one up tonight."
+        }
+       ],
+       "question": "What are the man and woman mainly discussing?",
+       "options": [
+        "How to return a damaged item",
+        "A new recycling schedule for the building",
+        "Ordering a gift for a neighbor",
+        "A package that went to the wrong home"
+       ],
+       "a": 3,
+       "e": "여자가 잘못 배달된 남자의 소포를 전해 주며 같은 일이 반복되지 않게 할 방법을 이야기하므로 (d)가 정답이다. (b)는 소포가 재활용 통 뒤에 있었다는 말에서 recycling만 따온 오답이고, (a)는 물건이 파손됐다는 내용이 없다.",
+       "type": "주제",
+       "level": 1,
+       "audio": "audio/t2/L21.mp3"
+      },
+      {
+       "n": 22,
+       "accent": "UK",
+       "context": "Listen to two university students discuss a group project.",
+       "prompt": [
+        {
+         "spk": "M",
+         "text": "Have you heard from Oliver? He hasn't answered any messages."
+        },
+        {
+         "spk": "W",
+         "text": "Not a word. And we present a week on Tuesday."
+        },
+        {
+         "spk": "M",
+         "text": "He was meant to do the data analysis, too."
+        },
+        {
+         "spk": "W",
+         "text": "Should we tell the tutor, or split his section?"
+        },
+        {
+         "spk": "M",
+         "text": "Let's give him till Friday, then tell the tutor."
+        },
+        {
+         "spk": "W",
+         "text": "Fine, but I'll start on the analysis just in case."
+        }
+       ],
+       "question": "What are the man and woman mainly discussing?",
+       "options": [
+        "How to divide the work for a new project",
+        "What to do about an unresponsive team member",
+        "Which data analysis method to use",
+        "Why their tutor postponed the presentation"
+       ],
+       "a": 1,
+       "e": "연락이 닿지 않는 팀원 올리버 때문에 튜터에게 알릴지, 그의 몫을 나눠 맡을지 의논하므로 (b)가 정답이다. (a)는 새 과제의 역할 분담이 아니라 이미 맡긴 부분이 문제이고, (d)는 발표가 연기됐다는 말이 없다. a week on Tuesday는 영국식으로 '화요일에서 일주일 뒤'라는 뜻이다.",
+       "type": "주제",
+       "level": 2,
+       "audio": "audio/t2/L22.mp3"
+      },
+      {
+       "n": 23,
+       "accent": "US",
+       "context": "Listen to a conversation between a customer and a hardware store clerk.",
+       "prompt": [
+        {
+         "spk": "W",
+         "text": "Hi, my kitchen faucet keeps dripping. Do you sell parts?"
+        },
+        {
+         "spk": "M",
+         "text": "We do. It's usually just a worn washer. What brand is it?"
+        },
+        {
+         "spk": "W",
+         "text": "No idea. It came with the apartment."
+        },
+        {
+         "spk": "M",
+         "text": "Then bring the old washer in, and we'll match it."
+        },
+        {
+         "spk": "W",
+         "text": "Wouldn't it be easier to call a plumber?"
+        },
+        {
+         "spk": "M",
+         "text": "Maybe, but with the right part, it's a ten-minute job."
+        }
+       ],
+       "question": "What is the woman mainly doing?",
+       "options": [
+        "Returning a part that didn't fit",
+        "Arranging a visit from a plumber",
+        "Seeking help with fixing a leaky faucet",
+        "Complaining about a faulty product"
+       ],
+       "a": 2,
+       "e": "여자는 부엌 수도꼭지가 새서 부품을 찾으러 와 점원에게 고치는 방법을 묻고 있으므로 (c)가 정답이다. (b)는 배관공을 부르는 게 낫지 않냐고 물었을 뿐 실제로 부르는 것은 아니고, (a)는 아직 부품을 사지도 않았다. (d)의 수도꼭지는 산 물건이 아니라 집에 딸려 있던 것이다.",
+       "type": "주제",
+       "level": 2,
+       "audio": "audio/t2/L23.mp3"
+      },
+      {
+       "n": 24,
+       "accent": "US",
+       "context": "Listen to a conversation between a customer and a car rental agent.",
+       "prompt": [
+        {
+         "spk": "M",
+         "text": "Hi, I have a compact car booked for three days, under Novak."
+        },
+        {
+         "spk": "W",
+         "text": "Sorry, Mr. Novak, we're out of compact cars today."
+        },
+        {
+         "spk": "M",
+         "text": "Oh no. Anything else at the same price?"
+        },
+        {
+         "spk": "W",
+         "text": "I can upgrade you to a midsize at no extra charge."
+        },
+        {
+         "spk": "M",
+         "text": "Great. Can I drop it off at the airport branch?"
+        },
+        {
+         "spk": "W",
+         "text": "Yes, but there's a thirty-dollar fee for that."
+        }
+       ],
+       "question": "Which is correct about the man?",
+       "options": [
+        "He will get a bigger car for free.",
+        "He must return it to this branch.",
+        "He must pay extra for the upgrade.",
+        "He reserved the car for a week."
+       ],
+       "a": 0,
+       "e": "소형차가 다 나가서 추가 요금 없이 중형차로 바꿔 준다고 했으므로 (a)가 정답이다. (c)는 업그레이드는 무료이고 추가 비용은 다른 지점 반납 수수료라 틀리며, (d)는 예약 기간이 사흘이다. (b)는 수수료만 내면 공항 지점에 반납할 수 있다.",
+       "type": "세부",
+       "level": 2,
+       "audio": "audio/t2/L24.mp3"
+      },
+      {
+       "n": 25,
+       "accent": "US",
+       "context": "Listen to two friends discuss concert tickets.",
+       "prompt": [
+        {
+         "spk": "W",
+         "text": "Did you get tickets for the Harbor Lights concert?"
+        },
+        {
+         "spk": "M",
+         "text": "Only for Sunday. Saturday sold out in ten minutes."
+        },
+        {
+         "spk": "W",
+         "text": "Sunday works. How much were they?"
+        },
+        {
+         "spk": "M",
+         "text": "Sixty each, but with my student discount, forty-five."
+        },
+        {
+         "spk": "W",
+         "text": "Not bad. I'll pay you back on Friday."
+        },
+        {
+         "spk": "M",
+         "text": "No rush. Doors open at seven, remember."
+        }
+       ],
+       "question": "Which is correct about the concert tickets?",
+       "options": [
+        "The man paid below the regular price.",
+        "The woman already paid for her ticket.",
+        "They were bought for the Saturday show.",
+        "They cost sixty dollars after the discount."
+       ],
+       "a": 0,
+       "e": "원래 장당 60달러인데 학생 할인으로 45달러에 샀다고 했으므로 정가보다 싸게 산 (a)가 정답이다. (c)는 토요일 공연이 매진되어 일요일 표를 샀으므로 틀리고, (d)는 할인 전 가격을 할인 후 가격처럼 바꾼 함정이다. (b)는 여자가 금요일에 돈을 갚겠다고 했으므로 아직 내지 않았다.",
+       "type": "세부",
+       "level": 2,
+       "audio": "audio/t2/L25.mp3"
+      },
+      {
+       "n": 26,
+       "accent": "US",
+       "context": "Listen to a conversation between a tenant and a building manager.",
+       "prompt": [
+        {
+         "spk": "W",
+         "text": "Hi, my heating hasn't worked since Sunday night."
+        },
+        {
+         "spk": "M",
+         "text": "Sorry. The boiler for your floor is being replaced."
+        },
+        {
+         "spk": "W",
+         "text": "Nobody told us. When will it be fixed?"
+        },
+        {
+         "spk": "M",
+         "text": "The part arrives Thursday, so it should run by Friday."
+        },
+        {
+         "spk": "W",
+         "text": "That's four more cold nights. Can you do anything?"
+        },
+        {
+         "spk": "M",
+         "text": "I'll lend you a space heater and take ten percent off your rent."
+        }
+       ],
+       "question": "Which is correct about the woman?",
+       "options": [
+        "She was warned about the repair in advance.",
+        "She will receive a partial rent reduction.",
+        "Her heating will be fixed by Thursday.",
+        "She has to buy her own space heater."
+       ],
+       "a": 1,
+       "e": "관리인이 전기난로를 빌려주고 월세를 10퍼센트 깎아 주겠다고 했으므로 (b)가 정답이다. (a)는 아무도 알려 주지 않았다는 여자의 말과 반대이고, (c)는 목요일은 부품이 도착하는 날이며 난방은 금요일에야 된다. (d)는 난로를 빌려준다고 했다.",
+       "type": "세부",
+       "level": 2,
+       "audio": "audio/t2/L26.mp3"
+      },
+      {
+       "n": 27,
+       "accent": "AU",
+       "context": "Listen to two friends discuss getting a dog.",
+       "prompt": [
+        {
+         "spk": "M",
+         "text": "I hear you're getting a dog. Any breed in mind?"
+        },
+        {
+         "spk": "W",
+         "text": "I'd love a kelpie, but they need heaps of exercise."
+        },
+        {
+         "spk": "M",
+         "text": "And you work long hours at the hospital."
+        },
+        {
+         "spk": "W",
+         "text": "Exactly. So I'm looking at older rescue dogs instead."
+        },
+        {
+         "spk": "M",
+         "text": "Good on you. Older dogs are usually calmer."
+        },
+        {
+         "spk": "W",
+         "text": "The shelter's open day is on Saturday. Want to come?"
+        }
+       ],
+       "question": "Which is correct about the woman?",
+       "options": [
+        "She works short hours at a hospital.",
+        "She will visit a shelter on Sunday.",
+        "She is considering an older dog.",
+        "She has already adopted a young kelpie."
+       ],
+       "a": 2,
+       "e": "켈피는 운동량이 많아 병원 일로 바쁜 자신에게 맞지 않아 나이 든 유기견을 알아보고 있다고 했으므로 (c)가 정답이다. (d)는 아직 입양하지 않았고, (a)는 오래 일한다는 말과 반대이며, (b)는 보호소 공개 행사가 토요일이다. heaps는 호주 구어로 '아주 많이', Good on you는 '잘 생각했다'라는 칭찬이다.",
+       "type": "세부",
+       "level": 2,
+       "audio": "audio/t2/L27.mp3"
+      },
+      {
+       "n": 28,
+       "accent": "US",
+       "context": "Listen to a conversation between an editor and a writer.",
+       "prompt": [
+        {
+         "spk": "W",
+         "text": "Ryan, I've read your draft. Strong argument, but it's long."
+        },
+        {
+         "spk": "M",
+         "text": "How long? The limit was three thousand words, right?"
+        },
+        {
+         "spk": "W",
+         "text": "It was, but they've cut it to twenty-five hundred for print."
+        },
+        {
+         "spk": "M",
+         "text": "So I lose five hundred words. Can the rest go online?"
+        },
+        {
+         "spk": "W",
+         "text": "Maybe. The web team posts longer versions the day after print."
+        },
+        {
+         "spk": "M",
+         "text": "Then I'll trim the print one and send both Monday."
+        }
+       ],
+       "question": "Which is correct about the man's article?",
+       "options": [
+        "The editor said its main argument was weak.",
+        "Its print version must be shortened.",
+        "It currently meets the print word limit.",
+        "It will appear online before the print edition."
+       ],
+       "a": 1,
+       "e": "인쇄판 분량 한도가 2,500단어로 줄어 원고에서 500단어를 덜어 내야 하므로 (b)가 정답이다. (d)는 확장판이 인쇄판이 나온 다음 날 온라인에 실릴 수 있다고 했으므로 순서가 반대이고, (a)는 편집자가 논지는 탄탄하다(strong argument)고 했다. (c)는 예전 한도인 3,000단어에 맞춘 원고라 지금 한도를 넘는다.",
+       "type": "세부",
+       "level": 3,
+       "audio": "audio/t2/L28.mp3"
+      },
+      {
+       "n": 29,
+       "accent": "US",
+       "context": "Listen to a conversation between a husband and wife.",
+       "prompt": [
+        {
+         "spk": "W",
+         "text": "Did you call the restaurant about Friday night?"
+        },
+        {
+         "spk": "M",
+         "text": "Friday? Oh, right, for your mother's birthday dinner."
+        },
+        {
+         "spk": "W",
+         "text": "You said you'd do it on Monday. They book up fast."
+        },
+        {
+         "spk": "M",
+         "text": "I'll call them now. If they're full, there's that new Thai place."
+        },
+        {
+         "spk": "W",
+         "text": "Mom doesn't really like spicy food, remember?"
+        },
+        {
+         "spk": "M",
+         "text": "Then let's just hope Luigi's still has a table for six."
+        }
+       ],
+       "question": "What can be inferred about the man?",
+       "options": [
+        "He has already booked the Thai place.",
+        "He was not invited to the dinner.",
+        "He forgot to make the reservation.",
+        "He prefers spicy food to Italian food."
+       ],
+       "a": 2,
+       "e": "월요일에 하겠다던 예약 전화를 아직 하지 않았고 금요일 일정도 아내가 말한 뒤에야 떠올렸으므로 예약을 잊었음을 추론할 수 있다. 정답은 (c)다. (a)는 식당이 다 찼을 때의 대안으로 태국 식당을 언급했을 뿐이고, (d)는 매운 음식을 싫어하는 사람은 아내의 어머니이며 남자의 취향은 나오지 않는다.",
+       "type": "추론",
+       "level": 3,
+       "audio": "audio/t2/L29.mp3"
+      },
+      {
+       "n": 30,
+       "accent": "US",
+       "context": "Listen to two friends discuss a job interview.",
+       "prompt": [
+        {
+         "spk": "M",
+         "text": "So, how did the interview at Cresta Design go?"
+        },
+        {
+         "spk": "W",
+         "text": "Hard to say. They spent most of the time asking about my weekend hobbies."
+        },
+        {
+         "spk": "M",
+         "text": "That sounds friendly. Did they ask about your portfolio at all?"
+        },
+        {
+         "spk": "W",
+         "text": "Barely. Then they said they'd be in touch once the boss returns."
+        },
+        {
+         "spk": "M",
+         "text": "When is the boss supposed to be back?"
+        },
+        {
+         "spk": "W",
+         "text": "Nobody seemed to know. Honestly, I'm not holding my breath."
+        }
+       ],
+       "question": "What can be inferred about the woman?",
+       "options": [
+        "She failed to bring her portfolio.",
+        "She will meet the boss next week.",
+        "She doubts she will hear back soon.",
+        "She was offered the job on the spot."
+       ],
+       "a": 2,
+       "e": "not hold one's breath는 '큰 기대를 하지 않는다'는 뜻이다. 사장이 언제 돌아올지도 모르는 상황에서 곧 연락이 오리라 기대하지 않음을 알 수 있으므로 (c)가 정답이다. (a)는 포트폴리오에 대해 거의 묻지 않았다는 것이지 안 가져갔다는 말이 아니고, (b)는 사장의 복귀 시점을 아무도 모른다고 했다.",
+       "type": "추론",
+       "level": 3,
+       "audio": "audio/t2/L30.mp3"
+      }
+     ],
+     "directions": "Part III. Questions twenty-one to thirty. In this part, you will hear ten conversations, each introduced by a short description of the situation. After each conversation, you will hear a question followed by four options. Choose the best answer. You will hear the conversation, the question, and the options only once.",
+     "directions_audio": "audio/t2/L_dir_p3.mp3"
+    },
+    {
+     "part": 4,
+     "items": [
+      {
+       "n": 31,
+       "accent": "US",
+       "talk": {
+        "spk": "M",
+        "text": "Today we take canned food for granted, but it began with war. In the late seventeen hundreds, the French government offered a prize for a better way to preserve food for its armies. A confectioner named Nicolas Appert found that food sealed in glass jars and then heated would keep for months. He didn't know why. Decades later, scientists showed that heat kills the microbes that cause decay. Soon, tin cans replaced fragile glass, and preserved food spread from soldiers' packs to kitchens everywhere."
+       },
+       "question": "What is the lecture mainly about?",
+       "options": [
+        "How soldiers cooked their meals in the field",
+        "Why glass jars are safer than tin cans",
+        "A scientist's discovery of the microbes that spoil food",
+        "How a military need led to canning"
+       ],
+       "a": 3,
+       "e": "군대 식량을 보존할 방법을 찾는 프랑스 정부의 현상 공모에서 밀봉 가열 보존법이 나왔고, 이것이 통조림으로 발전해 가정에까지 퍼졌다는 강의이므로 (d)가 정답이다. (c)는 미생물이 부패 원인이라는 설명이 수십 년 뒤에 나왔다는 부수 정보에 그치고, (b)는 오히려 깨지기 쉬운 유리병을 주석 캔이 대체했다고 했다.",
+       "type": "주제",
+       "level": 2,
+       "audio": "audio/t2/L31.mp3"
+      },
+      {
+       "n": 32,
+       "accent": "US",
+       "talk": {
+        "spk": "W",
+        "text": "Good evening. This is the Harlow County Health Department. Starting next Monday, free flu shots will be offered at every community center in the county, no appointment needed. Shots are available on weekdays from ten to six and on Saturday mornings. Residents over sixty-five are encouraged to come early, as high-dose vaccine supplies are limited. Please bring a photo ID. No insurance card is required. For locations, visit our website."
+       },
+       "question": "What is the announcement mainly about?",
+       "options": [
+        "A vaccine shortage at local hospitals",
+        "New opening hours for community centers",
+        "Changes to residents' health insurance coverage",
+        "A free vaccination program for county residents"
+       ],
+       "a": 3,
+       "e": "군 보건국이 다음 주 월요일부터 모든 주민센터에서 예약 없이 무료 독감 예방접종을 한다고 알리는 방송이므로 (d)가 정답이다. (a)는 고용량 백신 물량이 한정돼 있다는 말을 비튼 오답이고 병원 이야기도 아니다. (b)의 시간 정보는 접종 시간이지 주민센터 운영 시간이 아니며, (c)는 보험 카드가 필요 없다는 말만 나온다.",
+       "type": "주제",
+       "level": 2,
+       "audio": "audio/t2/L32.mp3"
+      },
+      {
+       "n": 33,
+       "accent": "UK",
+       "talk": {
+        "spk": "W",
+        "text": "The common swift is a familiar sight over British towns each summer, yet few people realise how remarkable it is. Swifts feed, drink and, researchers believe, even sleep on the wing. One study found that some birds stayed airborne for ten months without landing. They come to Britain only to breed, arriving in May and leaving for Africa by August. Sadly, their numbers have fallen sharply, partly because modern buildings have none of the small gaps under roofs where swifts nest."
+       },
+       "question": "Which is correct about common swifts?",
+       "options": [
+        "They prefer to nest in modern buildings.",
+        "They can stay airborne for months.",
+        "They spend the winter months in Britain.",
+        "Their numbers have risen in recent decades."
+       ],
+       "a": 1,
+       "e": "어떤 칼새는 열 달 동안 한 번도 내려앉지 않고 날았다고 했으므로 (b)가 정답이다. (c)는 5월에 왔다가 8월이면 아프리카로 떠난다고 했으므로 틀리고, (d)는 수가 크게 줄었다고 했다. (a)는 현대 건물에는 둥지를 틀 지붕 밑 틈이 없다는 내용과 반대다.",
+       "type": "세부",
+       "level": 2,
+       "audio": "audio/t2/L33.mp3"
+      },
+      {
+       "n": 34,
+       "accent": "US",
+       "talk": {
+        "spk": "M",
+        "text": "Moving day doesn't have to mean renting a van and begging friends for help. At Carrybee Movers, our crews pack, load, and deliver your belongings, and we'll even reassemble your furniture at no extra cost. We charge by the job, not by the hour, so traffic never costs you more. Book online two weeks ahead for free packing boxes. Weekend moves fill up fast, so plan early. Carrybee Movers. We carry the load so you don't have to."
+       },
+       "question": "Which is correct about Carrybee Movers?",
+       "options": [
+        "It charges by the hour.",
+        "It puts furniture back together for free.",
+        "It offers discounts for weekend moves.",
+        "It rents vans to customers."
+       ],
+       "a": 1,
+       "e": "가구를 추가 비용 없이 다시 조립해 준다(reassemble)고 했으므로 (b)가 정답이다. (a)는 시간이 아니라 건별로 요금을 받는다는 말과 반대이고, (c)는 주말 이사가 빨리 마감된다고만 했을 뿐 할인 언급이 없다. (d)는 밴을 빌릴 필요가 없다는 첫 문장의 van을 이용한 함정이다.",
+       "type": "세부",
+       "level": 2,
+       "audio": "audio/t2/L34.mp3"
+      },
+      {
+       "n": 35,
+       "accent": "AU",
+       "talk": {
+        "spk": "M",
+        "text": "Attention, passengers. Due to track works between Milton and Eastgate this weekend, trains on the Coastline will not run between those stations from Saturday morning until Sunday evening. Free replacement buses will depart from the front of each station every fifteen minutes. Please allow up to forty minutes of extra travel time. Bicycles cannot be taken on replacement buses, though folded bikes are welcome. Services on the Inland line are not affected, and passengers heading to the airport are advised to use that line instead. Normal timetables will resume on Monday morning. We thank you for your patience."
+       },
+       "question": "Which is correct according to the announcement?",
+       "options": [
+        "Replacement buses will charge a small fee.",
+        "Airport travelers should take the Inland line.",
+        "Regular bicycles are allowed on the buses.",
+        "Coastline trains will stop running until Monday evening."
+       ],
+       "a": 1,
+       "e": "공항으로 가는 승객은 영향을 받지 않는 인랜드 선을 이용하라고 했으므로 (b)가 정답이다. (a)는 대체 버스가 무료이므로 틀리고, (c)는 접이식 자전거만 탈 수 있다. (d)는 운행 중단이 일요일 저녁까지이고 월요일 아침부터 정상 운행하므로 시점을 바꾼 함정이다.",
+       "type": "세부",
+       "level": 3,
+       "audio": "audio/t2/L35.mp3"
+      },
+      {
+       "n": 36,
+       "accent": "US",
+       "talk": {
+        "spk": "W",
+        "text": "Imagine a cinema selling popcorn in two sizes: small for four dollars and large for eight. Most customers choose the small. Now the cinema adds a medium for seven fifty. Hardly anyone buys it, yet sales of the large suddenly jump. Next to the medium, the large looks like a bargain, just fifty cents more. Economists call the medium a decoy. Its job is not to be bought, but to make another option look attractive."
+       },
+       "question": "What can be inferred from the lecture?",
+       "options": [
+        "Some options are offered mainly to steer buyers' choices.",
+        "Customers usually choose the cheapest option available.",
+        "Medium sizes are the most profitable items on menus.",
+        "Cinemas lose money when they sell large popcorn."
+       ],
+       "a": 0,
+       "e": "미디엄 사이즈는 팔리려고 있는 것이 아니라 라지를 싸 보이게 하는 미끼(decoy)라고 했으므로, 구매자의 선택을 특정 방향으로 이끌려고 내놓는 선택지가 있다는 (a)를 추론할 수 있다. (b)는 미끼가 생긴 뒤 라지 판매가 늘었다는 내용과 맞지 않고, (c)는 미디엄이 거의 팔리지 않는다고 했다. (d)는 근거가 없다.",
+       "type": "추론",
+       "level": 3,
+       "audio": "audio/t2/L36.mp3"
+      }
+     ],
+     "directions": "Part IV. Questions thirty-one to thirty-six. In this part, you will hear six short talks. After each talk, you will hear a question. The talk and the question will be played twice, and then you will hear four options only once. Choose the best answer.",
+     "directions_audio": "audio/t2/L_dir_p4.mp3"
+    },
+    {
+     "part": 5,
+     "sets": [
+      {
+       "accent": "US",
+       "talk": {
+        "spk": "M",
+        "text": "In the sixteen thirties, the Dutch Republic experienced what is often called the first speculative bubble: tulip mania. Tulips had arrived from the Ottoman Empire only decades earlier, and rare varieties with striped, flame-like petals became status symbols for wealthy merchants. As demand grew, traders began buying and selling bulbs that were still in the ground, hoping to resell them at a profit before spring. Prices for the rarest bulbs climbed to extraordinary levels. Then, in February sixteen thirty-seven, buyers suddenly stopped showing up at auctions, and prices collapsed within weeks. For centuries, the episode was told as a warning about a whole nation losing its mind, complete with ruined families and a shattered economy. However, more recent historians who examined court and trade records have found little evidence of widespread ruin. Most of the trading involved a fairly small group of merchants and craftsmen, and the Dutch economy kept growing throughout the period. Much of the popular story, it seems, came from moralizing pamphlets written after the crash. So tulip mania was real, but it may teach us as much about how legends spread as about markets."
+       },
+       "items": [
+        {
+         "n": 37,
+         "question": "What is the lecture mainly about?",
+         "options": [
+          "Why rare tulips became more valuable than gold",
+          "How tulips were first brought to the Dutch Republic",
+          "The legal reforms that followed a market collapse",
+          "A historic market bubble and how its story was exaggerated"
+         ],
+         "a": 3,
+         "e": "17세기 네덜란드의 튤립 투기 거품을 소개한 뒤, 최근 역사가들이 기록을 살펴보니 온 나라가 몰락했다는 통념이 과장됐다는 점을 짚는 강의이므로 (d)가 정답이다. (b)는 튤립이 오스만 제국에서 들어왔다는 배경 설명에 그치고, (a)의 금과의 비교나 (c)의 법 개정은 언급되지 않았다.",
+         "type": "주제",
+         "level": 2
+        },
+        {
+         "n": 38,
+         "question": "Which is correct about tulip mania according to the lecture?",
+         "options": [
+          "Traders bought bulbs that had not yet been dug up.",
+          "The Dutch economy shrank sharply during the period.",
+          "Most Dutch families invested their savings in bulbs.",
+          "Prices fell slowly over several years after the peak."
+         ],
+         "a": 0,
+         "e": "상인들이 봄이 오기 전에 되팔 생각으로 아직 땅속에 있는 구근을 사고팔았다고 했으므로 (a)가 정답이다. (d)는 가격이 몇 주 만에 무너졌다고 했으므로 틀리고, (b)는 그 시기에도 네덜란드 경제가 계속 성장했다는 내용과 반대다. (c)는 거래가 비교적 소수의 상인과 장인에게 한정됐다고 했다.",
+         "type": "세부",
+         "level": 3
+        }
+       ],
+       "audio": "audio/t2/L37-38.mp3"
+      },
+      {
+       "accent": "UK",
+       "talk": {
+        "spk": "W",
+        "text": "Welcome back to Health Matters. A few years ago, standing desks were sold as the cure for our sedentary office lives. Sitting, we were told, was the new smoking. So should you throw away your chair? Not quite. The research on long periods of sitting is fairly solid: people who sit for most of the day without breaks tend to face higher risks of heart disease and diabetes. But standing still for hours isn't the answer either. Workers who stand all day, such as shop assistants, often suffer from back pain and swollen legs. The real problem, it turns out, is staying in any one position for too long. What the body needs is movement. Experts now suggest changing posture every half hour or so, and building small bursts of activity into the day, like taking the stairs or stretching during phone calls. A standing desk can help, but only if you actually switch between sitting and standing. Used as a place to stand motionless all afternoon, it simply swaps one problem for another. After the break, we'll look at simple stretches for desk workers."
+       },
+       "items": [
+        {
+         "n": 39,
+         "question": "What is the speaker's main point?",
+         "options": [
+          "Regular movement matters more than sitting or standing",
+          "Sitting is now more harmful than smoking",
+          "Office workers should stand for most of the day",
+          "Standing desks are the best cure for back pain"
+         ],
+         "a": 0,
+         "e": "앉아 있든 서 있든 한 자세를 오래 유지하는 것이 진짜 문제이고 몸에 필요한 것은 움직임이라는 것이 요지이므로 (a)가 정답이다. (c)는 종일 서 있는 사람도 허리 통증과 다리 부종을 겪는다고 했으므로 틀리고, (b)는 한때 유행한 구호를 소개했을 뿐 화자의 주장이 아니다. (d)는 서 있기만 하면 문제가 바뀔 뿐이라는 내용과 맞지 않는다.",
+         "type": "주제",
+         "level": 2
+        },
+        {
+         "n": 40,
+         "question": "What can be inferred about the speaker?",
+         "options": [
+          "She thinks standing desks are useless for office workers.",
+          "She thinks standing desks were oversold.",
+          "She recommends standing still while making phone calls.",
+          "She has stopped using her own standing desk."
+         ],
+         "a": 1,
+         "e": "화자는 스탠딩 책상이 좌식 생활의 '치료제'로 팔렸지만 실제로는 자세를 번갈아 바꿀 때만 도움이 된다고 했으므로, 예전에 과장되게 홍보됐다(oversold)고 본다는 (b)를 추론할 수 있다. (a)는 번갈아 쓰면 도움이 된다고 했으므로 지나치고, (c)는 통화 중에는 스트레칭을 하라고 했다. (d)는 화자 자신의 책상 사용에 대한 언급이 없다.",
+         "type": "추론",
+         "level": 3
+        }
+       ],
+       "audio": "audio/t2/L39-40.mp3"
+      }
+     ],
+     "directions": "Part V. Questions thirty-seven to forty. In this part, you will hear two longer talks, each followed by two questions. Each talk and its questions will be played twice, and then the options for each question will be played only once. Choose the best answer for each question.",
+     "directions_audio": "audio/t2/L_dir_p5.mp3"
+    }
+   ]
+  },
+  "vocabulary": {
+   "parts": [
+    {
+     "part": 1,
+     "items": [
+      {
+       "n": 1,
+       "dialogue": [
+        {
+         "spk": "A",
+         "text": "I'm thinking of buying this green jacket."
+        },
+        {
+         "spk": "B",
+         "text": "Go for it. That color really ____ you."
+        }
+       ],
+       "options": [
+        "goes",
+        "matches",
+        "suits",
+        "fits"
+       ],
+       "a": 2,
+       "e": "suit는 ‘(색·스타일이) ~에게 어울리다’라는 뜻으로, 재킷 색이 잘 어울린다는 칭찬에 맞다. fits는 가장 헷갈리지만 ‘(크기·치수가) 몸에 맞다’라는 뜻이라 색에 대해서는 쓰지 않는다. matches는 사물끼리 ‘짝이 맞다’(match your shoes)라는 뜻으로 사람을 목적어로 받지 않고, goes는 goes with처럼 전치사가 필요하다.",
+       "type": "어휘",
+       "level": 1
+      },
+      {
+       "n": 2,
+       "dialogue": [
+        {
+         "spk": "A",
+         "text": "You look exhausted. Didn't you sleep last night?"
+        },
+        {
+         "spk": "B",
+         "text": "Barely. I stayed up ____ for today's history exam."
+        }
+       ],
+       "options": [
+        "jotting",
+        "cramming",
+        "skimming",
+        "browsing"
+       ],
+       "a": 1,
+       "e": "cram (for an exam)은 ‘(시험을 앞두고) 벼락치기로 공부하다’라는 뜻으로, 시험 전날 밤을 새웠다는 문맥에 맞다. skim(훑어 읽다), jot(적어 두다), browse(둘러보다)는 모두 목적어가 필요하고 for an exam과 결합해 ‘시험공부를 하다’라는 뜻을 만들지 못한다.",
+       "type": "어휘",
+       "level": 1
+      },
+      {
+       "n": 3,
+       "dialogue": [
+        {
+         "spk": "A",
+         "text": "Excuse me, we didn't order these desserts."
+        },
+        {
+         "spk": "B",
+         "text": "They're ____. The chef wanted you to try them."
+        }
+       ],
+       "options": [
+        "complimentary",
+        "compulsory",
+        "confidential",
+        "complementary"
+       ],
+       "a": 0,
+       "e": "complimentary는 ‘무료로 제공되는, 서비스의’라는 뜻으로, 주방장이 맛보라고 내준 디저트라는 문맥에 맞다. complementary는 철자가 거의 같지만 ‘서로 보완하는’이라는 뜻이라 함정이다. compulsory(의무적인)와 confidential(기밀의)은 디저트를 설명하지 못한다.",
+       "type": "어휘",
+       "level": 1
+      },
+      {
+       "n": 4,
+       "dialogue": [
+        {
+         "spk": "A",
+         "text": "Why are you watching French films every night?"
+        },
+        {
+         "spk": "B",
+         "text": "I'm trying to ____ my French before my trip."
+        }
+       ],
+       "options": [
+        "look down on",
+        "make up for",
+        "get away with",
+        "brush up on"
+       ],
+       "a": 3,
+       "e": "brush up on은 ‘(잊어 가던 실력을) 다시 다듬다, 복습하다’라는 구동사로, 여행 전에 프랑스어를 다시 익히려 한다는 문맥에 맞다. look down on(얕보다), make up for(보상하다, 만회하다), get away with(벌을 받지 않고 넘어가다)는 언어 공부와 관계없다.",
+       "type": "구동사",
+       "level": 1
+      },
+      {
+       "n": 5,
+       "dialogue": [
+        {
+         "spk": "A",
+         "text": "How was dinner with your new coworkers?"
+        },
+        {
+         "spk": "B",
+         "text": "Fun, though Dan was a bit ____. He barely spoke to anyone."
+        }
+       ],
+       "options": [
+        "gregarious",
+        "nosy",
+        "candid",
+        "aloof"
+       ],
+       "a": 3,
+       "e": "aloof는 ‘쌀쌀맞은, 거리를 두는’이라는 뜻으로, 아무와도 거의 말하지 않았다는 뒷말과 맞다. gregarious(사교적인)는 정반대이고, nosy(캐묻기 좋아하는)와 candid(솔직한)는 말을 많이 하는 쪽의 성격이라 맞지 않는다.",
+       "type": "어휘",
+       "level": 2
+      },
+      {
+       "n": 6,
+       "dialogue": [
+        {
+         "spk": "A",
+         "text": "Weren't you supposed to be in Jeju this weekend?"
+        },
+        {
+         "spk": "B",
+         "text": "We were, but the trip ____ when our flight was canceled."
+        }
+       ],
+       "options": [
+        "fell through",
+        "broke down",
+        "came off",
+        "turned out"
+       ],
+       "a": 0,
+       "e": "fall through는 ‘(계획·거래가) 무산되다’라는 구동사로, 항공편 취소로 여행이 틀어진 상황에 맞다. broke down은 ‘고장 나다, (협상이) 결렬되다’라서 일이 틀어졌다는 점에서 끌리지만 trip을 주어로 계획의 무산을 나타내지 않는다. came off는 ‘(계획이) 성사되다’라는 반대 의미이고, turned out은 보어 없이 쓰면 뜻이 완성되지 않는다.",
+       "type": "구동사",
+       "level": 2
+      },
+      {
+       "n": 7,
+       "dialogue": [
+        {
+         "spk": "A",
+         "text": "How's your new job at the bank going?"
+        },
+        {
+         "spk": "B",
+         "text": "It's hectic, but my supervisor is helping me learn the ____."
+        }
+       ],
+       "options": [
+        "knots",
+        "lines",
+        "ropes",
+        "strings"
+       ],
+       "a": 2,
+       "e": "learn the ropes는 ‘(일의) 요령과 기본을 익히다’라는 관용구로, 상사가 새 직장 일을 가르쳐 준다는 문맥에 맞다. strings는 pull strings(연줄을 대다)라는 표현 때문에 끌리지만 learn과 함께 ‘일을 배우다’라는 뜻을 만들지 못한다. learn one's lines는 ‘(배우가) 대사를 외우다’이고, knots는 관용 표현이 되지 않는다.",
+       "type": "관용구",
+       "level": 2
+      },
+      {
+       "n": 8,
+       "dialogue": [
+        {
+         "spk": "A",
+         "text": "Will the boss let me leave early on Friday?"
+        },
+        {
+         "spk": "B",
+         "text": "Don't count on it. He's not very ____ about schedules."
+        }
+       ],
+       "options": [
+        "adamant",
+        "punctual",
+        "lenient",
+        "tentative"
+       ],
+       "a": 2,
+       "e": "lenient는 ‘(규칙 적용이) 너그러운, 관대한’이라는 뜻으로, 일찍 퇴근을 허락해 줄 거라 기대하지 말라는 앞말과 맞다. adamant(단호한)는 not과 함께 쓰면 오히려 허락할 수도 있다는 뜻이 되어 Don't count on it과 어긋난다. punctual(시간을 잘 지키는)과 tentative(잠정적인)는 상사의 태도를 설명하지 못한다.",
+       "type": "어휘",
+       "level": 2
+      },
+      {
+       "n": 9,
+       "dialogue": [
+        {
+         "spk": "A",
+         "text": "Fixing my car is going to cost a fortune."
+        },
+        {
+         "spk": "B",
+         "text": "You need it for work, so bite the ____ and pay."
+        }
+       ],
+       "options": [
+        "dust",
+        "hand",
+        "tongue",
+        "bullet"
+       ],
+       "a": 3,
+       "e": "bite the bullet은 ‘(싫어도) 이를 악물고 감수하다’라는 관용구로, 비싸더라도 출퇴근에 차가 필요하면 수리비를 내야 한다는 문맥에 맞다. bite the dust는 같은 bite the 형태라 가장 헷갈리지만 ‘죽다, 실패하다, 망가지다’라는 뜻이다. bite one's tongue은 ‘하고 싶은 말을 꾹 참다’이고, bite the hand (that feeds you)는 ‘은혜를 원수로 갚다’이다.",
+       "type": "관용구",
+       "level": 3
+      },
+      {
+       "n": 10,
+       "dialogue": [
+        {
+         "spk": "A",
+         "text": "Can I still get a ticket for tonight's game?"
+        },
+        {
+         "spk": "B",
+         "text": "They're ____, but the box office might have some."
+        }
+       ],
+       "options": [
+        "ample",
+        "brisk",
+        "vacant",
+        "scarce"
+       ],
+       "a": 3,
+       "e": "scarce는 ‘(구하기) 어려운, 부족한’이라는 뜻으로, 표가 귀하지만 매표소에 몇 장 있을 수도 있다는 but 뒤의 내용과 맞다. ample(충분한)은 but 뒤의 ‘있을지도 모른다’와 논리가 맞지 않는다. brisk(활발한)는 sales are brisk처럼 판매에 쓰지 표 자체에 쓰지 않고, vacant(비어 있는)는 좌석에 쓰는 말이다.",
+       "type": "어휘",
+       "level": 3
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "items": [
+      {
+       "n": 11,
+       "stem": "Before takeoff, all passengers must ____ their seat belts and return their seats to the upright position.",
+       "options": [
+        "fasten",
+        "close",
+        "attach",
+        "tighten"
+       ],
+       "a": 0,
+       "e": "fasten one's seat belt는 ‘안전벨트를 매다’라는 연어로, 이륙 전 기내 안내에서 쓰는 표현이다. tighten도 벨트와 함께 쓰여 끌리지만 이미 맨 벨트를 ‘더 조이다’라는 뜻이라 착용 자체를 요구하는 문맥에 맞지 않는다. attach(부착하다), close(닫다)는 seat belt와 어울리지 않는다.",
+       "type": "연어",
+       "level": 1
+      },
+      {
+       "n": 12,
+       "stem": "The customer service manager promised to ____ the billing error and send me a corrected invoice within a week.",
+       "options": [
+        "give in",
+        "bring about",
+        "run into",
+        "look into"
+       ],
+       "a": 3,
+       "e": "look into는 ‘(문제·사안을) 조사하다, 알아보다’라는 구동사로, 청구 오류를 확인해 수정된 청구서를 보내겠다는 약속에 맞다. run into는 ‘(문제에) 부딪히다’라서 error와 함께 쓰여 끌리지만 오류를 처리하겠다는 약속의 의미가 되지 않는다. bring about은 ‘초래하다’, give in은 ‘굴복하다’라는 자동사다.",
+       "type": "구동사",
+       "level": 1
+      },
+      {
+       "n": 13,
+       "stem": "Officials hope the new bridge will greatly ____ traffic congestion in the downtown area during rush hour.",
+       "options": [
+        "relax",
+        "relieve",
+        "rescue",
+        "reform"
+       ],
+       "a": 1,
+       "e": "relieve congestion은 ‘혼잡을 완화하다’라는 연어로, 새 다리가 도심 교통 체증을 덜어 줄 것이라는 문맥에 맞다. relax도 ‘완화하다’라는 뜻이 있어 끌리지만 relax rules/restrictions처럼 규제·긴장을 늦출 때 쓰며 congestion과는 결합하지 않는다. rescue(구조하다), reform(개혁하다)도 어울리지 않는다.",
+       "type": "연어",
+       "level": 1
+      },
+      {
+       "n": 14,
+       "stem": "Audience members are asked to ____ from using their phones or taking photographs during the performance.",
+       "options": [
+        "prevent",
+        "avoid",
+        "refrain",
+        "restrict"
+       ],
+       "a": 2,
+       "e": "refrain from -ing는 ‘~을 삼가다’라는 뜻으로, 공연 중 휴대 전화 사용과 사진 촬영을 자제해 달라는 안내에 맞다. avoid는 의미가 가장 가깝지만 타동사라 avoid using처럼 from 없이 동명사를 바로 받는다. prevent는 prevent A from -ing처럼 목적어가 필요하고, restrict(제한하다)도 from과 이 구조를 만들지 않는다.",
+       "type": "어휘",
+       "level": 1
+      },
+      {
+       "n": 15,
+       "stem": "Health officials closed several schools in an effort to ____ the spread of the flu before it reached neighboring towns.",
+       "options": [
+        "contain",
+        "retain",
+        "obtain",
+        "sustain"
+       ],
+       "a": 0,
+       "e": "contain the spread는 ‘(질병 등의) 확산을 막다, 억제하다’라는 연어다. sustain은 철자가 비슷하고 spread와 함께 쓸 수 있을 것 같아 끌리지만 ‘유지하다, 지속시키다’라는 뜻이라 학교를 닫은 목적과 반대가 된다. retain(보유하다), obtain(얻다)도 문맥에 맞지 않는다.",
+       "type": "연어",
+       "level": 2
+      },
+      {
+       "n": 16,
+       "stem": "The two small laboratories decided to ____ their resources so that they could afford an expensive electron microscope.",
+       "options": [
+        "stack",
+        "pool",
+        "blend",
+        "pour"
+       ],
+       "a": 1,
+       "e": "pool resources는 ‘(여럿이) 자원·자금을 한데 모으다’라는 연어로, 두 연구실이 비싼 전자 현미경을 사려고 힘을 합친다는 문맥에 맞다. blend(섞다)와 stack(쌓다)은 ‘합친다’는 느낌 때문에 끌리지만 resources와 결합해 공동 출자의 의미를 만들지 못한다. pour는 pour resources into처럼 ‘~에 쏟아붓다’로 쓰여 into가 필요하다.",
+       "type": "연어",
+       "level": 2
+      },
+      {
+       "n": 17,
+       "stem": "After months of tense negotiations, the union and management finally reached a ____ that both sides could accept.",
+       "options": [
+        "compromise",
+        "commitment",
+        "concession",
+        "complement"
+       ],
+       "a": 0,
+       "e": "reach a compromise는 ‘타협에 이르다’라는 연어로, 양측이 모두 받아들일 수 있다는 관계절과 맞다. concession은 협상 맥락에서 자주 쓰여 가장 끌리지만 한쪽이 내주는 ‘양보’이며 make a concession처럼 쓰지 reach와 결합하지 않는다. commitment(약속, 헌신), complement(보완물)도 맞지 않는다.",
+       "type": "연어",
+       "level": 2
+      },
+      {
+       "n": 18,
+       "stem": "The committee will ____ the proposal carefully before making its final recommendation to the board.",
+       "options": [
+        "hand over",
+        "go over",
+        "come over",
+        "get over"
+       ],
+       "a": 1,
+       "e": "go over는 ‘(서류 등을) 꼼꼼히 검토하다’라는 구동사로, 최종 권고 전에 제안서를 살펴본다는 문맥에 맞다. hand over는 proposal을 목적어로 받을 수 있어 끌리지만 ‘넘겨주다’라는 뜻이라 carefully, before making its final recommendation과 의미가 맞지 않는다. get over는 ‘(병·충격을) 극복하다’, come over는 ‘들르다’이다.",
+       "type": "구동사",
+       "level": 2
+      },
+      {
+       "n": 19,
+       "stem": "Because ticket sales cover less than a third of its budget, the community orchestra relies heavily on private ____.",
+       "options": [
+        "donations",
+        "deposits",
+        "deductions",
+        "dividends"
+       ],
+       "a": 0,
+       "e": "donation은 ‘기부(금)’로, 표 판매 수입이 예산의 3분의 1에도 못 미쳐 개인 기부에 크게 의존한다는 문맥에 맞다. deductions(공제), deposits(예금, 보증금), dividends(배당금)도 모두 돈과 관련된 단어라 끌리지만 private과 함께 비영리 단체의 운영 재원을 나타내지 못한다.",
+       "type": "어휘",
+       "level": 2
+      },
+      {
+       "n": 20,
+       "stem": "The instructions on the form were so ____ that applicants interpreted them in completely different ways.",
+       "options": [
+        "ambitious",
+        "anonymous",
+        "ambiguous",
+        "unanimous"
+       ],
+       "a": 2,
+       "e": "ambiguous는 ‘(뜻이) 모호한, 여러 가지로 해석될 수 있는’이라는 뜻으로, 신청자마다 지시문을 전혀 다르게 해석했다는 결과절과 맞다. ambitious(야심 찬), anonymous(익명의), unanimous(만장일치의)는 철자와 발음이 비슷해 헷갈리게 만든 오답으로, 지시문의 성격을 설명하지 못한다.",
+       "type": "어휘",
+       "level": 2
+      },
+      {
+       "n": 21,
+       "stem": "The government offers generous tax ____ to companies that invest in solar and wind power.",
+       "options": [
+        "stimuli",
+        "incentives",
+        "motives",
+        "impulses"
+       ],
+       "a": 1,
+       "e": "tax incentive는 ‘세제 혜택, 세금 우대 조치’라는 연어로, 재생 에너지에 투자하는 기업에 주는 혜택이라는 문맥에 맞다. motives(동기)와 stimuli(자극)는 ‘동기를 부여하는 것’이라는 의미에서 incentive와 비슷해 끌리지만 tax와 결합해 정부가 제공하는 혜택을 나타내지 못한다. impulses는 ‘충동’이다.",
+       "type": "연어",
+       "level": 2
+      },
+      {
+       "n": 22,
+       "stem": "The abandoned textile factory has been ____ into a community arts center with galleries, studios, and a small theater.",
+       "options": [
+        "conversed",
+        "converted",
+        "converged",
+        "conveyed"
+       ],
+       "a": 1,
+       "e": "be converted into는 ‘~로 개조되다, 용도가 바뀌다’라는 뜻으로, 버려진 공장이 예술 센터로 바뀌었다는 문맥에 맞다. conveyed(전달하다, 운반하다), converged(한 점으로 모이다), conversed(대화하다)는 모두 con-으로 시작해 형태가 비슷하지만 into와 결합해 용도 변경을 나타내지 못한다.",
+       "type": "어휘",
+       "level": 2
+      },
+      {
+       "n": 23,
+       "stem": "The judge ruled the recording ____ because the police had obtained it without a valid warrant.",
+       "options": [
+        "insoluble",
+        "inevitable",
+        "inadmissible",
+        "indispensable"
+       ],
+       "a": 2,
+       "e": "inadmissible은 ‘(증거로) 채택할 수 없는’이라는 법률 용어로, 영장 없이 확보한 녹음이라는 이유와 맞다. indispensable(없어서는 안 될)은 증거의 중요성을 말할 때 쓰일 법해 끌리지만 불법으로 취득했다는 이유와 반대 방향이다. inevitable(불가피한), insoluble(풀 수 없는, 녹지 않는)도 문맥에 맞지 않는다.",
+       "type": "어휘",
+       "level": 3
+      },
+      {
+       "n": 24,
+       "stem": "When their main investor pulled out, the developers had to ____ their plans for a riverside hotel, at least until new funding could be found.",
+       "options": [
+        "stock",
+        "shelve",
+        "file",
+        "store"
+       ],
+       "a": 1,
+       "e": "shelve는 ‘(계획을) 보류하다, 미뤄 두다’라는 뜻으로, 새 자금을 찾을 때까지 호텔 계획을 접어 둔다는 문맥에 맞다. store(저장하다)와 stock(비축하다)은 ‘선반에 넣어 두다’라는 이미지가 비슷해 끌리지만 plans와 결합해 보류의 의미를 만들지 못한다. file plans는 ‘(관청에) 계획서를 제출하다’라서 at least until 이하와 맞지 않는다.",
+       "type": "어휘",
+       "level": 3
+      },
+      {
+       "n": 25,
+       "stem": "The sudden withdrawal of foreign capital ____ a financial crisis from which the country took nearly a decade to recover.",
+       "options": [
+        "predicated",
+        "presumed",
+        "precluded",
+        "precipitated"
+       ],
+       "a": 3,
+       "e": "precipitate는 ‘(위기 등을) 갑자기 촉발하다, 앞당기다’라는 뜻으로, 외국 자본의 급격한 이탈이 금융 위기를 불러왔다는 문맥에 맞다. precluded(불가능하게 하다, 막다)는 형태가 비슷하고 crisis를 목적어로 받을 수 있어 끌리지만 위기를 ‘막았다’는 뜻이 되어 회복에 10년이 걸렸다는 관계절과 모순된다. predicated(~에 근거를 두다), presumed(추정하다)도 맞지 않는다.",
+       "type": "어휘",
+       "level": 3
+      },
+      {
+       "n": 26,
+       "stem": "The court ____ a heavy fine on the chemical company for illegally dumping waste into the river.",
+       "options": [
+        "exerted",
+        "enforced",
+        "imposed",
+        "compelled"
+       ],
+       "a": 2,
+       "e": "impose a fine on은 ‘~에 벌금을 부과하다’라는 연어다. enforced는 법원과 어울리는 동사라 가장 끌리지만 enforce a law/rule(법을 집행하다)처럼 규칙을 목적어로 받으며 a fine on ~ 구조를 만들지 않는다. exert는 exert pressure/influence(압력·영향력을 행사하다), compel은 compel someone to do(억지로 ~하게 하다)로 쓴다.",
+       "type": "연어",
+       "level": 3
+      },
+      {
+       "n": 27,
+       "stem": "Investigators found not a ____ of evidence linking the mayor to the bribery scheme.",
+       "options": [
+        "shred",
+        "chip",
+        "slice",
+        "crumb"
+       ],
+       "a": 0,
+       "e": "not a shred of evidence는 ‘증거가 조금도 없는’이라는 연어로, shred는 ‘아주 작은 조각, 극소량’을 뜻한다. crumb, slice, chip도 모두 ‘조각’을 뜻해 의미상 비슷하지만 evidence와 결합해 ‘일말의 증거’를 나타내는 관용적 표현은 shred다. 특히 crumb은 a crumb of comfort(약간의 위안)처럼 다른 명사와 짝을 이룬다.",
+       "type": "연어",
+       "level": 3
+      },
+      {
+       "n": 28,
+       "stem": "Even years after the merger, some employees still ____ resentment toward the managers who carried out the layoffs.",
+       "options": [
+        "harbor",
+        "accommodate",
+        "host",
+        "shelter"
+       ],
+       "a": 0,
+       "e": "harbor resentment는 ‘(원망·적의를) 마음에 품다’라는 연어로, 합병 후 몇 년이 지나도 직원들이 원망을 품고 있다는 문맥에 맞다. shelter, accommodate, host도 harbor처럼 ‘머물 곳을 제공하다’라는 뜻이 있어 의미가 가깝지만, 감정이나 의심을 목적어로 받아 ‘품다’라는 뜻으로 쓰이는 것은 harbor뿐이다.",
+       "type": "연어",
+       "level": 3
+      },
+      {
+       "n": 29,
+       "stem": "The audit revealed that the agency's procurement process was ____ with favoritism and waste.",
+       "options": [
+        "rampant",
+        "rife",
+        "prevalent",
+        "widespread"
+       ],
+       "a": 1,
+       "e": "be rife with는 ‘(나쁜 것이) 가득한, 만연한’이라는 뜻으로, 조달 절차에 편파와 낭비가 가득했다는 문맥에 맞다. rampant, prevalent, widespread도 모두 ‘만연한’이라는 비슷한 뜻이지만 Favoritism was rampant처럼 퍼져 있는 대상 자체를 주어로 삼으며 with와 결합하지 않는다. 주어가 장소·조직이고 뒤에 with가 오는 구조에는 rife만 쓸 수 있다.",
+       "type": "어휘",
+       "level": 3
+      },
+      {
+       "n": 30,
+       "stem": "All contestants must ____ by the rules of the competition, or they will be disqualified.",
+       "options": [
+        "adhere",
+        "conform",
+        "comply",
+        "abide"
+       ],
+       "a": 3,
+       "e": "abide by는 ‘(규칙·결정을) 따르다, 지키다’라는 뜻으로 빈칸 뒤 전치사 by와 결합한다. adhere, comply, conform도 ‘규칙을 따르다’라는 같은 의미라 가장 헷갈리지만 각각 adhere to, comply with, conform to처럼 다른 전치사를 취하므로 by와 쓸 수 없다. 의미가 아니라 동사와 전치사의 결합으로 정답이 갈리는 문항이다.",
+       "type": "연어",
+       "level": 3
+      }
+     ]
+    }
+   ]
+  },
+  "grammar": {
+   "parts": [
+    {
+     "part": 1,
+     "items": [
+      {
+       "n": 1,
+       "dialogue": [
+        {
+         "spk": "A",
+         "text": "Is it supposed to rain during the picnic tomorrow?"
+        },
+        {
+         "spk": "B",
+         "text": "I hope ____. We've already bought the food."
+        }
+       ],
+       "options": [
+        "don't",
+        "so",
+        "no",
+        "not"
+       ],
+       "a": 3,
+       "e": "I hope not은 ‘그러지 않기를 바란다’라는 뜻으로, that절(it will rain)을 not 하나로 대신한 생략 표현이다. 음식을 이미 다 사 두었다는 뒷말로 보아 비가 오지 않기를 바라는 것이므로 not이 맞다. I hope so는 형태상 맞지만 비가 오기를 바란다는 정반대 의미가 되고, no와 don't는 that절을 대신할 수 없다.",
+       "type": "조동사·생략",
+       "level": 1
+      },
+      {
+       "n": 2,
+       "dialogue": [
+        {
+         "spk": "A",
+         "text": "I can't stand watching horror movies."
+        },
+        {
+         "spk": "B",
+         "text": "I can't ____. Let's find a comedy instead."
+        }
+       ],
+       "options": [
+        "also",
+        "too",
+        "either",
+        "neither"
+       ],
+       "a": 2,
+       "e": "부정문에 ‘나도 그렇다’라고 동의할 때는 I can't either 또는 Neither can I를 쓴다. too와 also는 긍정문에 동의할 때 쓰므로 can't 뒤에 올 수 없다. neither는 그 자체가 부정어라 can't 뒤에 쓰면 이중 부정이 되며, Neither can I처럼 문장 앞에 와서 도치를 일으켜야 한다.",
+       "type": "조동사·생략",
+       "level": 1
+      },
+      {
+       "n": 3,
+       "dialogue": [
+        {
+         "spk": "A",
+         "text": "Excuse me. Could you tell me ____?"
+        },
+        {
+         "spk": "B",
+         "text": "It's about a ten-minute walk. Just follow this street."
+        }
+       ],
+       "options": [
+        "how far the museum is",
+        "the museum how far is",
+        "how the museum is far",
+        "how far is the museum"
+       ],
+       "a": 0,
+       "e": "Could you tell me 뒤의 간접의문문은 ‘의문사(구) + 주어 + 동사’ 어순이므로 how far the museum is가 맞다. how far is the museum은 직접의문문 어순을 그대로 쓴 가장 흔한 함정이다. how the museum is far는 how far라는 의문사구를 쪼갠 형태라 ‘얼마나 먼지’라는 뜻을 만들지 못하고, the museum how far is는 의문사가 절 맨 앞에 오지 않았다.",
+       "type": "간접의문문",
+       "level": 1
+      },
+      {
+       "n": 4,
+       "dialogue": [
+        {
+         "spk": "A",
+         "text": "Can I call you around nine tonight?"
+        },
+        {
+         "spk": "B",
+         "text": "Sure. I ____ dinner by then, so I'll be free."
+        }
+       ],
+       "options": [
+        "have finished",
+        "had finished",
+        "will have finished",
+        "will be finishing"
+       ],
+       "a": 2,
+       "e": "by then(그때까지는)은 미래의 기준 시점(오늘 밤 9시)까지 동작이 끝나 있음을 나타내므로 미래완료 will have finished가 맞다. will be finishing은 미래진행형이라 그 시점에도 아직 식사 중이라는 뜻이 되어 so I'll be free와 모순된다. have finished와 had finished는 미래의 기준 시점과 시제가 맞지 않는다.",
+       "type": "시제",
+       "level": 1
+      },
+      {
+       "n": 5,
+       "dialogue": [
+        {
+         "spk": "A",
+         "text": "I took a taxi to the airport, but my flight was delayed."
+        },
+        {
+         "spk": "B",
+         "text": "Too bad. You ____ a taxi, then."
+        }
+       ],
+       "options": [
+        "needn't have taken",
+        "can't have taken",
+        "mustn't have taken",
+        "shouldn't take"
+       ],
+       "a": 0,
+       "e": "needn't have p.p.는 ‘(실제로 했지만) ~할 필요가 없었는데’라는 뜻으로, 비행기가 지연되어 굳이 택시를 탈 필요가 없었다는 문맥에 맞다. can't have taken과 mustn't have taken은 과거에 대한 부정적 추측(~했을 리 없다, ~하지 않았던 모양이다)이라 A가 실제로 택시를 탔다는 사실과 모순된다. shouldn't take는 현재·미래에 대한 조언이라 시제가 맞지 않는다.",
+       "type": "조동사+have p.p.",
+       "level": 2
+      },
+      {
+       "n": 6,
+       "dialogue": [
+        {
+         "spk": "A",
+         "text": "Nobody called while I was out, ____?"
+        },
+        {
+         "spk": "B",
+         "text": "Actually, your sister did. Call her back."
+        }
+       ],
+       "options": [
+        "didn't they",
+        "did they",
+        "was it",
+        "did he"
+       ],
+       "a": 1,
+       "e": "nobody, no one이 주어인 문장은 이미 부정문이므로 부가의문문은 긍정형으로 쓰고, 대명사는 성별을 정하지 않는 they로 받는다. didn't they는 대명사는 맞지만 부정문 뒤에 다시 부정 부가의문문을 붙인 오류다. did he는 nobody를 he로 받아 틀리고, was it은 일반동사 called와 맞지 않는다.",
+       "type": "부가의문문",
+       "level": 2
+      },
+      {
+       "n": 7,
+       "dialogue": [
+        {
+         "spk": "A",
+         "text": "Do you regret not going to medical school?"
+        },
+        {
+         "spk": "B",
+         "text": "Sometimes. If I had studied medicine, I ____ a doctor now."
+        }
+       ],
+       "options": [
+        "had been",
+        "will be",
+        "would be",
+        "would have been"
+       ],
+       "a": 2,
+       "e": "if절은 과거 사실의 반대(had studied), 주절은 now가 있어 현재 사실의 반대를 나타내는 혼합 가정법이므로 would be가 맞다. would have been은 if절의 시제에 맞춰 고르기 쉬운 함정이지만 now와 함께 쓰면 시점이 어긋난다. will be는 가정법이 아니고, had been은 주절의 형태가 될 수 없다.",
+       "type": "가정법",
+       "level": 2
+      },
+      {
+       "n": 8,
+       "dialogue": [
+        {
+         "spk": "A",
+         "text": "How do you wake up at five every day?"
+        },
+        {
+         "spk": "B",
+         "text": "It's easy. I'm used to ____ up early."
+        }
+       ],
+       "options": [
+        "get",
+        "be getting",
+        "have got",
+        "getting"
+       ],
+       "a": 3,
+       "e": "be used to -ing는 ‘~하는 데 익숙하다’라는 뜻으로, 여기서 to는 전치사라 뒤에 동명사 getting이 온다. get은 used to + 동사원형(과거에 ~하곤 했다)과 혼동한 함정으로, be동사가 있는 I'm used to 뒤에는 쓸 수 없다. have got과 be getting도 전치사 to의 목적어가 될 수 없다.",
+       "type": "동명사·부정사",
+       "level": 2
+      },
+      {
+       "n": 9,
+       "dialogue": [
+        {
+         "spk": "A",
+         "text": "My brother is thirty and still lives with our parents."
+        },
+        {
+         "spk": "B",
+         "text": "It's high time he ____ a place of his own."
+        }
+       ],
+       "options": [
+        "has found",
+        "finds",
+        "will find",
+        "found"
+       ],
+       "a": 3,
+       "e": "It's (high) time + 주어 + 과거동사는 ‘(진작 했어야 하는데) 이제 정말 ~할 때다’라는 가정법 표현이므로 found가 맞다. 현재의 일을 말하므로 finds가 끌리지만 이 구문에서는 과거형으로 현재 사실과의 반대를 나타낸다. will find와 has found도 이 구문에 쓰지 않는다.",
+       "type": "가정법",
+       "level": 3
+      },
+      {
+       "n": 10,
+       "dialogue": [
+        {
+         "spk": "A",
+         "text": "Why didn't you invite Mark to your party?"
+        },
+        {
+         "spk": "B",
+         "text": "I ____ if I'd had his number."
+        }
+       ],
+       "options": [
+        "had",
+        "would",
+        "would have",
+        "would have been"
+       ],
+       "a": 2,
+       "e": "if절이 I'd had(= I had had, 가정법 과거완료)이므로 주절은 would have p.p.여야 하고, 반복되는 invited him을 생략하면 I would have가 된다. would는 가정법 과거 형태라 끌리지만 지난 파티라는 과거 상황과 if절의 시제에 맞지 않는다. had는 주절 동사가 될 수 없고, would have been은 뒤에 생략된 말을 복원하면 invited him이 되지 않아 뜻이 통하지 않는다.",
+       "type": "가정법",
+       "level": 3
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "items": [
+      {
+       "n": 11,
+       "stem": "Each of the applicants ____ required to submit two letters of recommendation along with the application form.",
+       "options": [
+        "are",
+        "were",
+        "is",
+        "have been"
+       ],
+       "a": 2,
+       "e": "‘Each of + 복수명사’는 each가 주어이므로 단수 취급해 is가 맞다. are는 바로 앞 applicants에 이끌려 고르기 쉬운 함정이다. were와 have been도 복수형이라 each와 수가 맞지 않는다.",
+       "type": "수일치",
+       "level": 1
+      },
+      {
+       "n": 12,
+       "stem": "She stood at the back of the room with her arms ____, listening skeptically to the sales pitch.",
+       "options": [
+        "to fold",
+        "folded",
+        "fold",
+        "folding"
+       ],
+       "a": 1,
+       "e": "‘with + 목적어 + 분사’는 ‘~한 채로’라는 부대 상황을 나타내며, 팔은 스스로 무엇을 접는 주체가 아니라 ‘팔짱이 끼워진’ 상태이므로 과거분사 folded를 쓴다. folding은 팔이 능동적으로 무언가를 접는다는 뜻이 되어 틀린다. fold와 to fold는 이 구문의 보어 자리에 쓰지 않는다.",
+       "type": "분사",
+       "level": 1
+      },
+      {
+       "n": 13,
+       "stem": "The engineers' recommendation that the old pedestrian bridge ____ immediately was ignored by the city council.",
+       "options": [
+        "demolish",
+        "be demolished",
+        "is demolished",
+        "was demolished"
+       ],
+       "a": 1,
+       "e": "recommendation, suggestion, demand처럼 요구·제안을 나타내는 명사 뒤의 동격 that절이 당위를 나타내면 (should) + 동사원형을 쓴다. 다리는 ‘철거되는’ 대상이므로 수동형 원형 be demolished가 맞다. was demolished는 본동사 was ignored의 과거 시제에 이끌린 함정이고, demolish는 원형이지만 능동이라 다리가 무언가를 철거한다는 뜻이 된다.",
+       "type": "가정법 현재",
+       "level": 1
+      },
+      {
+       "n": 14,
+       "stem": "Little ____ that the small bakery she opened in her garage would one day grow into a national chain.",
+       "options": [
+        "she did know",
+        "she knew",
+        "knew she",
+        "did she know"
+       ],
+       "a": 3,
+       "e": "부정어 Little이 문장 맨 앞에 오면 ‘조동사 + 주어 + 동사원형’으로 도치되어 did she know가 된다(‘~하리라고는 전혀 몰랐다’). 네 선택지는 배열만 다른데, she knew와 she did know는 도치하지 않은 일반 어순이라 Little 뒤에 올 수 없다. knew she는 일반동사를 그대로 주어 앞에 둔 잘못된 도치다.",
+       "type": "도치",
+       "level": 2
+      },
+      {
+       "n": 15,
+       "stem": "The average salary in the technology sector is considerably higher than ____ in the retail industry.",
+       "options": [
+        "it",
+        "one",
+        "those",
+        "that"
+       ],
+       "a": 3,
+       "e": "비교 대상은 ‘기술 분야의 평균 급여’와 ‘소매업의 평균 급여’이므로, 앞의 단수 명사 the average salary를 대신하는 that이 필요하다. those는 복수 명사를 받을 때 쓰므로 수가 맞지 않는다. it은 뒤에 수식어(in the retail industry)를 달고 앞 명사를 대신할 수 없고, one은 the one처럼 관사가 있어야 한다.",
+       "type": "비교",
+       "level": 2
+      },
+      {
+       "n": 16,
+       "stem": "During the busy season, the warehouse employees were made ____ overtime without any additional pay.",
+       "options": [
+        "to work",
+        "working",
+        "work",
+        "worked"
+       ],
+       "a": 0,
+       "e": "사역동사 make는 능동태에서 make + 목적어 + 동사원형을 쓰지만, 수동태가 되면 원형이 to부정사로 바뀌어 be made to do가 된다. 따라서 were made to work가 맞다. work는 능동태 구조(made the employees work)에 이끌린 함정이고, working과 worked는 이 구조에 쓰지 않는다.",
+       "type": "사역",
+       "level": 2
+      },
+      {
+       "n": 17,
+       "stem": "The tour group consisted of twenty travelers, none of ____ had ever been to Iceland before.",
+       "options": [
+        "whom",
+        "them",
+        "who",
+        "that"
+       ],
+       "a": 0,
+       "e": "콤마 뒤에서 두 절을 연결하며 ‘그중 아무도’라는 뜻을 나타내려면 ‘수량 표현 + of + 관계대명사’ 구조를 쓰고, 선행사가 사람(travelers)이므로 전치사 of의 목적격 whom이 맞다. them은 의미상 자연스러워 끌리지만 접속사 없이 두 절을 이어 붙이게 되어 틀린다. who는 전치사 뒤에 쓰지 않고, that은 전치사 뒤나 계속적 용법에 쓸 수 없다.",
+       "type": "관계사",
+       "level": 2
+      },
+      {
+       "n": 18,
+       "stem": "____ of the information in the old brochure was outdated, so the staff had to rewrite it completely.",
+       "options": [
+        "Much",
+        "A number",
+        "Many",
+        "Several"
+       ],
+       "a": 0,
+       "e": "information은 셀 수 없는 명사이므로 ‘~의 많은 부분’을 나타낼 때 Much of를 쓰고, 동사도 단수 was와 맞는다. Many와 Several은 셀 수 있는 복수명사에만 쓴다. A number of도 복수명사와 함께 쓰므로 information과 어울리지 않는다.",
+       "type": "수량사",
+       "level": 2
+      },
+      {
+       "n": 19,
+       "stem": "What impressed me most about the small coastal town ____ the remarkable generosity of its residents.",
+       "options": [
+        "were",
+        "have been",
+        "was",
+        "being"
+       ],
+       "a": 2,
+       "e": "What impressed me most ~는 관계대명사 what이 이끄는 명사절 주어로 단수 취급하고, 보어 the remarkable generosity도 단수이므로 was가 맞다. were는 바로 앞의 residents에 이끌려 고르기 쉬운 함정이다. being은 본동사 자리에 올 수 없고, have been은 수가 맞지 않는다.",
+       "type": "강조구문·수일치",
+       "level": 2
+      },
+      {
+       "n": 20,
+       "stem": "Professor Lin, along with her two research assistants, ____ to present the findings at next month's conference.",
+       "options": [
+        "is expected",
+        "are expected",
+        "expecting",
+        "expect"
+       ],
+       "a": 0,
+       "e": "주어 뒤에 along with, as well as, together with로 연결된 어구가 붙어도 동사는 앞의 주어(Professor Lin)에 일치시키므로 단수 is expected가 맞다. are expected는 two research assistants에 이끌린 함정이다. expect는 수와 태가 모두 맞지 않고, expecting은 본동사가 될 수 없다.",
+       "type": "수일치",
+       "level": 2
+      },
+      {
+       "n": 21,
+       "stem": "Only by working together across national borders ____ the spread of the disease.",
+       "options": [
+        "hope can we to slow",
+        "can we hope to slow",
+        "we can hope to slow",
+        "can hope we to slow"
+       ],
+       "a": 1,
+       "e": "Only + 부사구(by working together …)가 문장 앞에 오면 주절에서 조동사와 주어가 도치되므로 can we hope to slow가 맞다. 네 선택지는 같은 단어의 배열만 다르다. we can hope to slow는 도치하지 않은 평서문 어순이고, can hope we to slow와 hope can we to slow는 본동사 hope를 주어 앞에 두어 틀렸다.",
+       "type": "도치",
+       "level": 2
+      },
+      {
+       "n": 22,
+       "stem": "The tunnel ____ under the river next year will cut the commute between the two cities in half.",
+       "options": [
+        "built",
+        "to be built",
+        "being built",
+        "building"
+       ],
+       "a": 1,
+       "e": "next year로 보아 터널은 앞으로 ‘지어질’ 대상이므로, 미래·예정의 수동 의미를 나타내는 to부정사 to be built가 명사를 뒤에서 꾸며야 한다. being built는 수동이라 끌리지만 ‘지금 지어지고 있는’이라는 진행의 의미라 next year와 맞지 않는다. built는 이미 완공된 것을, building은 터널이 무언가를 짓는다는 능동의 뜻을 나타낸다.",
+       "type": "준동사",
+       "level": 3
+      },
+      {
+       "n": 23,
+       "stem": "The new refrigerator model consumes ____ the older version, which helps households lower their utility bills.",
+       "options": [
+        "as half much electricity as",
+        "half as much electricity as",
+        "half electricity as much as",
+        "as much half electricity as"
+       ],
+       "a": 1,
+       "e": "배수 비교는 ‘배수사 + as much/many (+ 명사) + as’ 어순이므로 half as much electricity as가 맞다(‘이전 모델의 절반만큼 전기를 쓴다’). as half much electricity as는 배수사 half를 as 뒤로 넣은 가장 흔한 오류다. 나머지 두 선택지도 배수사·as·much·명사의 순서가 틀렸다.",
+       "type": "비교",
+       "level": 3
+      },
+      {
+       "n": 24,
+       "stem": "The castle, the outer walls of ____ were built in the fourteenth century, still attracts thousands of visitors every summer.",
+       "options": [
+        "it",
+        "whose",
+        "that",
+        "which"
+       ],
+       "a": 3,
+       "e": "‘명사 + of which’는 관계사절 안에서 소유 관계를 나타내며, the outer walls of which는 whose outer walls와 같은 뜻이다. whose는 의미가 같아 가장 끌리지만 반드시 명사 바로 앞에 와야 하므로 of 뒤에 쓸 수 없다. that은 전치사 뒤에 쓸 수 없고, it은 접속사 역할이 없어 두 절을 연결하지 못한다.",
+       "type": "관계사",
+       "level": 3
+      },
+      {
+       "n": 25,
+       "stem": "The hikers carried extra bottles of water ____ they become dehydrated in the desert heat.",
+       "options": [
+        "unless",
+        "lest",
+        "in case of",
+        "so that"
+       ],
+       "a": 1,
+       "e": "lest는 ‘~하지 않도록, ~할까 봐’라는 뜻의 접속사로 뒤에 (should) + 동사원형이 오므로, 원형 become과 호응한다. so that은 목적을 나타내 끌리지만 ‘탈수가 되도록’이라는 반대 의미가 된다. unless는 ‘~하지 않는다면’이라 의미가 맞지 않고, in case of는 전치사구라 뒤에 절을 받을 수 없다.",
+       "type": "접속사",
+       "level": 3
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "items": [
+      {
+       "n": 26,
+       "kind": "dialogue",
+       "segments": [
+        {
+         "spk": "A",
+         "text": "Have you tried the new Italian restaurant who opened next to the station?"
+        },
+        {
+         "spk": "B",
+         "text": "Not yet, but my sister went there last weekend and loved it."
+        },
+        {
+         "spk": "A",
+         "text": "I've heard the pasta is excellent, but it's hard to get a table without a reservation."
+        },
+        {
+         "spk": "B",
+         "text": "Then let's book one for Friday before all the evening slots are taken."
+        }
+       ],
+       "a": 0,
+       "e": "(a)의 관계대명사 who는 사람을 선행사로 하므로 사물인 restaurant에는 쓸 수 없다. the new Italian restaurant that(또는 which) opened next to the station으로 고쳐야 한다. (d)의 before all the evening slots are taken은 시간 부사절에서 미래를 현재 시제로 나타낸 올바른 형태다.",
+       "type": "어색한 부분",
+       "level": 2
+      },
+      {
+       "n": 27,
+       "kind": "dialogue",
+       "segments": [
+        {
+         "spk": "A",
+         "text": "Why did you leave the workshop so early yesterday?"
+        },
+        {
+         "spk": "B",
+         "text": "Honestly, the keynote speech was so bored that I could hardly stay awake."
+        },
+        {
+         "spk": "A",
+         "text": "That's a shame. I heard the afternoon sessions were much more practical."
+        },
+        {
+         "spk": "B",
+         "text": "Maybe I'll ask Dana to send me her notes from those sessions."
+        }
+       ],
+       "a": 1,
+       "e": "(b)의 bored는 사람이 ‘지루함을 느끼는’ 상태를 나타내므로, 지루함을 주는 대상인 the keynote speech를 설명하려면 boring을 써야 한다. the keynote speech was so boring that I could hardly stay awake로 고친다. (c)의 much more practical은 비교급을 much로 강조한 올바른 형태다.",
+       "type": "어색한 부분",
+       "level": 2
+      },
+      {
+       "n": 28,
+       "kind": "paragraph",
+       "segments": [
+        {
+         "text": "The Marlow Point lighthouse, which was built in 1872, guided ships along one of the most dangerous stretches of the coast for over a century."
+        },
+        {
+         "text": "After modern navigation systems made it unnecessary, the lighthouse was abandoned and gradually fell into disrepair."
+        },
+        {
+         "text": "In 2015, a group of local volunteers raised enough money to restore the structure to their original condition."
+        },
+        {
+         "text": "Today, the lighthouse serves as a small museum that attracts visitors from across the region."
+        }
+       ],
+       "a": 2,
+       "e": "(c)의 their는 복원 대상인 the structure(단수)를 가리키므로 단수 대명사 its로 고쳐 restore the structure to its original condition이 되어야 한다. 앞의 a group of local volunteers 때문에 복수 대명사를 쓰기 쉽다. (b)의 fell into disrepair는 ‘황폐해지다’라는 올바른 표현이다.",
+       "type": "어색한 부분",
+       "level": 3
+      },
+      {
+       "n": 29,
+       "kind": "paragraph",
+       "segments": [
+        {
+         "text": "Coffee prices have raised sharply over the past two years, largely because of poor harvests in several major producing countries."
+        },
+        {
+         "text": "Many small cafés, unable to absorb the higher costs, have been forced to charge more for their drinks."
+        },
+        {
+         "text": "Some owners have also begun offering cheaper blends, hoping to keep customers who might otherwise go elsewhere."
+        },
+        {
+         "text": "Analysts expect prices to remain high until growing conditions improve."
+        }
+       ],
+       "a": 0,
+       "e": "(a)의 raise는 ‘~을 올리다’라는 타동사라 목적어 없이 쓸 수 없으므로, 가격이 ‘오르다’라는 자동사 rise의 과거분사를 써서 Coffee prices have risen sharply로 고쳐야 한다. (b)의 unable to absorb the higher costs는 being이 생략된 분사구문으로 올바르고, (d)의 expect prices to remain도 ‘expect + 목적어 + to부정사’ 구조로 맞다.",
+       "type": "어색한 부분",
+       "level": 3
+      },
+      {
+       "n": 30,
+       "kind": "paragraph",
+       "segments": [
+        {
+         "text": "The city of Fairmont launched a bike-sharing program three years ago to ease traffic in its downtown area."
+        },
+        {
+         "text": "Since then, the number of residents who commute downtown by car has fallen by nearly a fifth."
+        },
+        {
+         "text": "Encouraged by these results, city officials are now considering extending the service to the suburbs."
+        },
+        {
+         "text": "Not only the expansion would reduce congestion further, but it would also give suburban residents a cheaper way to reach the city center."
+        }
+       ],
+       "a": 3,
+       "e": "(d)처럼 부정어 Not only가 문장 맨 앞에 오면 뒤의 절은 ‘조동사 + 주어 + 동사’로 도치되어야 하므로 Not only would the expansion reduce congestion further로 고쳐야 한다. (b)의 the number of residents ~ has fallen은 ‘~의 수’라는 단수 주어에 단수 동사를 맞게 썼다.",
+       "type": "어색한 부분",
+       "level": 3
+      }
+     ]
+    }
+   ]
+  },
+  "reading": {
+   "parts": [
+    {
+     "part": 1,
+     "items": [
+      {
+       "n": 1,
+       "passage": "In the 1840s, the physician Ignaz Semmelweis noticed something troubling at a hospital in Vienna. Women who gave birth in a ward run by doctors died of fever far more often than those in a ward run by midwives. The doctors, he realized, often came straight from performing autopsies. When Semmelweis required them to wash their hands in a chlorine solution, deaths fell dramatically. Yet his findings met fierce resistance from the medical establishment. For many physicians, ____.",
+       "options": [
+        "autopsies mattered more than childbirth",
+        "chlorine seemed too dangerous",
+        "midwives seemed better trained than doctors",
+        "admitting they spread the fever was hard"
+       ],
+       "a": 3,
+       "e": "의사들이 부검 직후 손을 씻지 않고 분만을 도와 산모가 숨졌다는 발견은 결국 의사 자신이 병을 옮겼다는 뜻이므로, 그 책임을 받아들이기 어려웠다는 (d)가 '강한 반발'의 이유로 알맞다. (c)는 산파 병동의 사망률이 낮았다는 사실을 '훈련 수준' 비교로 비약했고, (b)는 소독 후 사망이 급감했다는 내용과 맞지 않는다.",
+       "type": "빈칸-내용",
+       "level": 1
+      },
+      {
+       "n": 2,
+       "passage": "____. Imagine you have paid for a nonrefundable concert ticket, but on the night of the show you feel ill and would rather stay home. Many people go anyway, reasoning that otherwise the money will be wasted. Yet the money is gone whichever choice they make; only the evening remains to be decided. Economists call this the sunk cost fallacy. The same error leads companies to keep funding failing projects simply because they have already invested so much in them.",
+       "options": [
+        "Companies cut their losses better than individuals",
+        "People rarely regret entertainment spending",
+        "Past spending often distorts future choices",
+        "Concert tickets should always be refundable"
+       ],
+       "a": 2,
+       "e": "환불되지 않는 티켓 값은 어떤 선택을 하든 이미 사라졌는데도 그 돈 때문에 아픈 몸으로 공연에 간다는 예시와 '매몰 비용 오류' 설명이 이어지므로, 과거의 지출이 미래의 결정을 왜곡한다는 (c)가 주제문이다. (a)는 기업도 같은 오류를 범한다는 마지막 문장과 반대이고, (d)는 예시 속 소재를 주장으로 바꾼 것이다.",
+       "type": "빈칸-내용",
+       "level": 1
+      },
+      {
+       "n": 3,
+       "passage": "Sunlight looks white, but it is actually a mixture of all the colors of the rainbow. As it passes through the atmosphere, it collides with tiny gas molecules that scatter short wavelengths, such as blue, much more strongly than long wavelengths, such as red. This scattered blue light reaches our eyes from every direction, so the whole sky appears blue. At sunrise and sunset, however, sunlight must travel through far more air to reach us. Along this longer path, ____.",
+       "options": [
+        "red light scatters more than blue",
+        "the sun emits less blue than at noon",
+        "most blue light is scattered away",
+        "the molecules stop scattering light"
+       ],
+       "a": 2,
+       "e": "공기 분자는 파장이 짧은 파란빛을 더 강하게 산란시키는데, 해 뜰 무렵과 질 무렵에는 햇빛이 훨씬 많은 공기를 지나므로 도중에 파란빛이 대부분 흩어져 버린다는 (c)가 알맞다. (a)는 파란빛이 더 강하게 산란된다는 관계를 뒤집었고, (b)는 원인을 태양 자체로 돌려 지문의 설명과 어긋난다.",
+       "type": "빈칸-내용",
+       "level": 1
+      },
+      {
+       "n": 4,
+       "passage": "Before the mid-nineteenth century, painters who wanted to work outdoors faced a practical obstacle. Artists ground their own pigments and mixed them with oil in the studio, and the paint, often stored in pig bladders, dried out quickly once exposed to air. The invention of the collapsible metal paint tube in 1841 changed this. Paint could now be carried easily, sealed, and used over several days. The Impressionists, who sought to capture shifting outdoor light on the spot, took full advantage. Their style, in other words, ____.",
+       "options": [
+        "depended on storing paint in pig bladders",
+        "owed much to a simple invention",
+        "required artists to grind pigments outdoors",
+        "made studio-based painting completely obsolete"
+       ],
+       "a": 1,
+       "e": "금속 물감 튜브가 발명되어 물감을 들고 다니며 며칠씩 쓸 수 있게 되자, 야외의 빛을 현장에서 포착하려던 인상파가 이를 적극 활용했다는 흐름이므로 그들의 화풍이 단순한 기술 발명에 크게 빚졌다는 (b)가 결론이다. (a)의 돼지 방광은 튜브 이전의 불편한 보관 방식이고, (d)는 화실 작업이 완전히 사라졌다는 과도한 일반화다.",
+       "type": "빈칸-내용",
+       "level": 2
+      },
+      {
+       "n": 5,
+       "passage": "____. A password such as 'Tr0ub!e' may look strong because it mixes letters, numbers, and symbols, but it is only seven characters long, and modern software can test billions of combinations per second. By contrast, a phrase made of four or five unrelated words, such as 'lantern orbit pickle seventy', is far longer and therefore has vastly more possible combinations. It is also easier to remember, so users are less tempted to write it down or reuse it across sites.",
+       "options": [
+        "Frequent password changes are the best defense",
+        "For passwords, length beats complexity",
+        "Passwords should be written down safely",
+        "Symbols make passwords nearly uncrackable"
+       ],
+       "a": 1,
+       "e": "기호를 섞은 7자 비밀번호보다 서로 무관한 단어 네댓 개로 된 긴 문구가 조합 수가 훨씬 많고 기억하기도 쉽다는 내용이므로, 비밀번호는 복잡성보다 길이가 중요하다는 (b)가 주제문이다. (d)는 기호를 섞은 짧은 비밀번호도 빠르게 뚫릴 수 있다는 내용과 반대이고, (c)는 적어 두고 싶은 유혹이 줄어든다는 내용과 어긋난다.",
+       "type": "빈칸-내용",
+       "level": 2
+      },
+      {
+       "n": 6,
+       "passage": "In 1859, a settler in Australia released two dozen European rabbits on his property so that he could hunt them for sport. With mild winters, abundant grassland, and few natural predators, the animals multiplied at an astonishing rate. Within decades they had spread across much of the continent, stripping vegetation, eroding soil, and pushing native species toward extinction. Fences thousands of kilometers long and deliberately introduced diseases have since reduced their numbers, yet the problem persists. The episode shows how ____.",
+       "options": [
+        "native predators finally controlled the rabbits",
+        "sport hunting can protect native species",
+        "a casual release can wreck ecosystems",
+        "fences are the best pest control"
+       ],
+       "a": 2,
+       "e": "사냥용으로 풀어 놓은 토끼 스물네 마리가 대륙 전체로 퍼져 식생과 토양, 토종 생물을 망가뜨렸다는 사례이므로, 사소한 도입이 막대한 생태적 결과를 낳을 수 있다는 (c)가 결론이다. (a)는 천적이 거의 없었다는 내용과 반대이고, (d)는 울타리가 개체 수를 줄였지만 문제가 여전하다는 내용을 '가장 효과적'으로 과장했다.",
+       "type": "빈칸-내용",
+       "level": 2
+      },
+      {
+       "n": 7,
+       "passage": "____. Of the roughly 7,000 languages spoken today, linguists estimate that about 40 percent are endangered, many with only a few hundred speakers left. Their decline does not always require force or official bans. Often, parents who speak a minority language choose to raise their children in a dominant one, believing it will bring better schooling and jobs. Within a generation or two, the ancestral language may survive only among the elderly, and then not at all.",
+       "options": [
+        "Most minority languages die out through bans",
+        "Many languages are quietly disappearing",
+        "Elderly speakers are reviving lost languages",
+        "Children learn dominant languages slowly"
+       ],
+       "a": 1,
+       "e": "약 7,000개 언어 중 40%가 위기에 처해 있고, 강제가 없어도 부모가 자녀를 지배적 언어로 키우면서 한두 세대 안에 조상의 언어가 사라진다는 내용이므로 (b)가 주제문이다. (a)는 강제나 공식 금지가 늘 필요한 것은 아니라는 진술과 어긋나고, (c)는 노년층에만 남았다가 결국 사라진다는 흐름과 반대다.",
+       "type": "빈칸-내용",
+       "level": 2
+      },
+      {
+       "n": 8,
+       "passage": "Students preparing for an exam often cram, reviewing material intensively the night before. Cramming can feel productive because the information seems familiar by the end of the session. That familiarity, however, is misleading. Experiments consistently show that material reviewed in several shorter sessions spread over days or weeks is remembered far longer than the same material studied in one long session, even when total study time is identical. Part of the reason is that the effort of recalling half-forgotten information strengthens memory. In this sense, ____.",
+       "options": [
+        "longer sessions build more lasting memories",
+        "total time matters more than scheduling",
+        "material that feels familiar sticks",
+        "some forgetting can actually aid learning"
+       ],
+       "a": 3,
+       "e": "여러 날에 나눠 복습한 내용이 더 오래 기억되며, 반쯤 잊은 내용을 떠올리는 노력이 기억을 강화한다고 했으므로 회기 사이의 약간의 망각이 오히려 학습을 돕는다는 (d)가 결론이다. (c)는 익숙한 느낌이 착각이라는 진술과 반대이고, (b)는 총 학습 시간이 같아도 결과가 달랐다는 실험 내용을 뒤집었다.",
+       "type": "빈칸-내용",
+       "level": 3
+      },
+      {
+       "n": 9,
+       "passage": "Before refrigeration, salt was one of the most valuable substances in the world, chiefly because of its power to preserve food. Salt draws water out of meat and fish, and the bacteria that cause spoilage cannot multiply without moisture. ____, salted cod and pork could be stored for months and carried on long sea voyages. Control of salt supplies brought great wealth, and many governments taxed it heavily, sometimes provoking public anger and even revolt.",
+       "options": [
+        "Nonetheless",
+        "In contrast",
+        "Consequently",
+        "Otherwise"
+       ],
+       "a": 2,
+       "e": "앞 문장은 소금이 고기와 생선의 수분을 빼서 부패균의 번식을 막는다는 원리이고, 빈칸 뒤는 그 덕분에 소금에 절인 대구와 돼지고기를 몇 달씩 보관할 수 있었다는 결과이므로 (c) Consequently가 알맞다. (a) Nonetheless는 앞뒤 내용이 상충할 때 쓰는데, 여기서는 뒤 문장이 앞 내용의 자연스러운 결과다.",
+       "type": "빈칸-연결어",
+       "level": 2
+      },
+      {
+       "n": 10,
+       "passage": "Builders of early medieval churches faced a basic problem: thick stone walls were needed to support heavy roofs, so windows had to remain small, leaving interiors dim. Gothic architects did not try to make walls stronger. ____, they moved much of the roof's weight away from the walls altogether. Pointed arches directed the load downward more efficiently, and external supports called flying buttresses carried the outward push to piers standing outside the building. Freed from their structural burden, walls could be opened up with vast stained-glass windows.",
+       "options": [
+        "Even so",
+        "Instead",
+        "In addition",
+        "Similarly"
+       ],
+       "a": 1,
+       "e": "앞 문장에서 고딕 건축가들은 벽을 더 튼튼하게 만들려 하지 않았다고 부정한 뒤, 빈칸 뒤에서 그 대신 지붕의 하중을 벽에서 아예 옮겼다는 대안을 제시하므로 (b) Instead가 알맞다. (c) In addition은 앞의 행동에 다른 행동을 덧붙일 때 쓰므로, 부정된 행동 뒤에 오면 논리가 맞지 않는다.",
+       "type": "빈칸-연결어",
+       "level": 3
+      }
+     ]
+    },
+    {
+     "part": 2,
+     "items": [
+      {
+       "n": 11,
+       "lead": "Coral bleaching occurs when reefs are exposed to water that is warmer than usual for an extended period.",
+       "sentences": [
+        "Under such stress, corals expel the tiny algae that live in their tissues and supply most of their food.",
+        "Because these algae also give corals much of their color, the corals turn pale or white.",
+        "Coral reefs cover a tiny fraction of the seafloor yet shelter roughly a quarter of marine species.",
+        "If temperatures return to normal quickly, the algae can recolonize, but prolonged bleaching often kills the coral."
+       ],
+       "a": 2,
+       "e": "글은 수온 상승으로 산호가 공생 조류를 내보내 하얗게 변하고, 수온 회복 여부에 따라 되살아나거나 죽는 백화 현상의 과정을 설명한다. (c)는 산호초가 해양 생물의 약 4분의 1을 품는다는 일반적 사실로, 소재는 같지만 백화의 진행 과정이라는 흐름에서 벗어난다. (a)-(b)-(d)는 조류 방출, 색 변화, 결과로 자연스럽게 이어진다.",
+       "type": "흐름",
+       "level": 2
+      },
+      {
+       "n": 12,
+       "lead": "In many medieval European towns, craft guilds worked hard to limit competition among their own members.",
+       "sentences": [
+        "They often fixed the prices of goods so that no master could undercut his neighbors.",
+        "Guild members also funded lavish processions and feasts on the days of their patron saints.",
+        "They restricted the number of apprentices each master could train, keeping workshops roughly equal in size.",
+        "Some even banned work after dark, so that no one could gain an edge by working longer hours."
+       ],
+       "a": 1,
+       "e": "첫 문장의 요지는 길드가 회원끼리의 경쟁을 제한했다는 것이고, (a) 가격 고정, (c) 도제 수 제한, (d) 야간 작업 금지는 모두 그 구체적 수단이다. (b)는 수호성인 축일의 행렬과 잔치로, 길드의 활동이긴 하지만 경쟁 제한과는 무관해 흐름에서 벗어난다.",
+       "type": "흐름",
+       "level": 3
+      }
+     ]
+    },
+    {
+     "part": 3,
+     "items": [
+      {
+       "n": 13,
+       "passage": "Notice to Passport Applicants\n\nBeginning March 3, the Dunmore County Clerk's Office will accept passport applications by appointment only. Walk-in service, which often left applicants waiting more than two hours, will end on February 28. Appointments can be booked online or by phone up to sixty days in advance and will be offered on weekday evenings until 7 p.m. as well as on the first Saturday of each month. Applicants must bring a completed form, proof of citizenship, and a photo; anyone missing an item will need to rebook. Passport renewals by mail are not affected by this change.",
+       "question": "What is mainly being announced in the notice?",
+       "options": [
+        "Longer waits for applicants who arrive without booking",
+        "New documents required for renewing a passport by mail",
+        "The closure of the clerk's office on weekends and evenings",
+        "A switch to scheduled visits for passport applications"
+       ],
+       "a": 3,
+       "e": "3월 3일부터 여권 신청을 예약제로만 받고 현장 접수를 끝낸다는 것이 공지의 핵심이므로 (d)가 답이다. (c)는 오히려 평일 저녁과 매달 첫 토요일에도 예약을 받는다는 내용과 반대이고, (b)는 우편 갱신은 영향이 없다는 마지막 문장과 어긋난다. (a)는 현장 접수 자체가 없어지므로 '더 오래 기다린다'는 말이 성립하지 않는다.",
+       "type": "주제",
+       "level": 1
+      },
+      {
+       "n": 14,
+       "passage": "As a new teacher, I was trained to identify whether each student was a visual, auditory, or hands-on learner and to adjust my lessons accordingly. The idea is appealing, and most people do have preferences about how they receive information. Yet when researchers have tested whether matching instruction to a student's preferred style improves learning, they have found little supporting evidence. Students labeled visual learners, for example, generally do not learn better from diagrams than from spoken explanations. What matters more, I now believe, is the nature of the material itself: maps are best shown, and music is best heard. The hours I spent sorting my students into styles would have been better spent elsewhere.",
+       "question": "What is the writer mainly doing in the passage?",
+       "options": [
+        "Challenging a popular belief about how students learn",
+        "Arguing that students have no learning preferences at all",
+        "Explaining how teachers can identify each student's learning style",
+        "Recommending that maps and music be taught more often"
+       ],
+       "a": 0,
+       "e": "교사인 필자는 학생을 학습 유형별로 나눠 가르치도록 훈련받았지만, 유형에 맞춘 수업이 효과가 있다는 근거가 거의 없다는 연구를 들어 그 믿음을 반박한다. 따라서 (a)가 답이다. (c)는 필자가 오히려 시간 낭비였다고 말하는 일이고, (d)는 지도와 음악을 '자료의 성격'을 설명하는 예로 든 것을 권고로 바꾼 것이며, (b)는 대부분의 사람이 선호는 갖고 있다는 진술과 어긋난다.",
+       "type": "주제",
+       "level": 1
+      },
+      {
+       "n": 15,
+       "passage": "The Library of Alexandria is often imagined as perishing in a single catastrophic fire, its scrolls lost in one night of flames. Historians now describe a less dramatic story. A fire during Julius Caesar's siege of the city in 48 BCE may have destroyed some books, but the library continued to operate afterward. Its real decline came gradually, over centuries, as royal funding dried up, scholars were driven out during political purges, and the city suffered repeated wars. By the time the last buildings vanished, the institution had long since ceased to be a great center of learning.",
+       "question": "What is the main point of the passage?",
+       "options": [
+        "Political purges were the sole cause of the library's end.",
+        "Caesar's fire destroyed the Library of Alexandria in one night.",
+        "The library's scrolls were moved to safety before the fire.",
+        "The library declined slowly rather than in a single disaster."
+       ],
+       "a": 3,
+       "e": "알렉산드리아 도서관이 하룻밤 화재로 사라졌다는 통념과 달리, 카이사르 시기의 화재 뒤에도 운영됐으며 재정 고갈·학자 추방·전쟁으로 수백 년에 걸쳐 쇠퇴했다는 것이 요지이므로 (d)가 답이다. (b)는 필자가 반박하는 통념 자체이고, (a)는 여러 원인 중 하나를 '유일한 원인'으로 과장했다.",
+       "type": "주제",
+       "level": 2
+      },
+      {
+       "n": 16,
+       "passage": "Gross domestic product, the total value of goods and services a country produces, is routinely treated as a scorecard of national well-being. Yet the measure was never designed for that purpose, and its blind spots are considerable. If a parent quits a job to care for a child at home, GDP falls, even though the care itself is no less valuable. If a forest is cut down and sold as timber, GDP rises, while the loss of the forest is recorded nowhere. Even spending to repair damage from a flood counts as growth. None of this makes GDP useless, but it should not be mistaken for a measure of how well people are living.",
+       "question": "What is the writer mainly doing in the passage?",
+       "options": [
+        "Noting the limits of GDP as a welfare gauge",
+        "Arguing that GDP should be abolished entirely",
+        "Proposing a new measure to replace gross domestic product",
+        "Explaining why natural disasters slow a country's economic growth"
+       ],
+       "a": 0,
+       "e": "필자는 GDP가 무급 돌봄이나 숲의 손실을 반영하지 못하고 홍수 복구 지출까지 성장으로 잡는다는 점을 들어, 이를 삶의 질 척도로 오해하지 말라고 말한다. 따라서 (a)가 답이다. (b)는 'GDP가 쓸모없다는 뜻은 아니다'라는 마지막 문장과 어긋나고, (d)는 복구 지출이 오히려 성장으로 잡힌다는 내용과 반대다.",
+       "type": "주제",
+       "level": 2
+      },
+      {
+       "n": 17,
+       "passage": "Applications for plots at the Calder Park Community Garden will open on February 1. This year, the garden will offer 60 plots, up from 45 last season, thanks to land donated by the neighboring Ashwell Church. Plots are available only to residents of Calder County, and each household may rent one plot. The annual fee is $40, reduced to $20 for seniors and students. Tools and water are provided, but gardeners must supply their own seeds and plants. Because demand usually exceeds supply, plots will be assigned by lottery on February 20 rather than on a first-come, first-served basis.",
+       "question": "Which statement about the community garden is correct according to the passage?",
+       "options": [
+        "Applying early will improve a household's chance of getting a plot.",
+        "Seniors and students may rent two plots per household.",
+        "The garden will have fifteen more plots than last season.",
+        "Gardeners will receive seeds along with tools and water."
+       ],
+       "a": 2,
+       "e": "올해는 작년 45개에서 60개로 늘어난다고 했으므로 15개가 더 많다는 (c)가 맞다. (a)는 선착순이 아니라 추첨으로 배정한다는 내용과 다르고, (d)는 씨앗과 모종은 직접 준비해야 한다는 조건과 반대이며, (b)는 가구당 한 구획만 빌릴 수 있다는 규정과 어긋난다.",
+       "type": "세부",
+       "level": 2
+      },
+      {
+       "n": 18,
+       "passage": "The composer Elena Marsh wrote her first symphony in 1911, while working as a piano teacher in a small coastal town. Unable to find an orchestra willing to perform a work by an unknown woman, she arranged it for piano duet and played it in public with a former student. A critic who attended praised the music but wrote that it 'longed for an orchestra.' The full symphony was not performed until 1954, eight years after Marsh's death, when a conductor discovered the original score among papers donated to a university library.",
+       "question": "Which statement about Elena Marsh is correct according to the passage?",
+       "options": [
+        "A critic dismissed her music as poorly written.",
+        "Her symphony was premiered by an orchestra in 1911.",
+        "She performed the symphony as a piano duet.",
+        "She discovered her lost score in a university library."
+       ],
+       "a": 2,
+       "e": "관현악단을 구하지 못해 피아노 이중주로 편곡해 옛 제자와 함께 공개 연주했다고 했으므로 (c)가 맞다. (b)는 관현악 초연이 1954년이었다는 내용과 다르고, (a)는 비평가가 음악을 칭찬했다는 내용과 반대이며, (d)는 Marsh 사후에 한 지휘자가 악보를 발견했다는 내용을 잘못 연결했다.",
+       "type": "세부",
+       "level": 2
+      },
+      {
+       "n": 19,
+       "passage": "Researchers at the Halvorsen Clinic tested whether a smartphone app could help patients with high blood pressure take their medication regularly. Of 300 patients, half received daily reminders through the app, while the other half received standard care. After six months, 81 percent of the app users were taking their pills as prescribed, compared with 64 percent of the others. However, the gap was much smaller among patients over seventy, many of whom stopped opening the app within weeks. The researchers now plan to test reminders sent by text message, which require no app.",
+       "question": "Which statement about the study is correct according to the passage?",
+       "options": [
+        "The app made less difference for patients over seventy.",
+        "Text message reminders worked better than the app did.",
+        "Most patients in both groups stopped taking their pills.",
+        "Two hundred patients received reminders through the app."
+       ],
+       "a": 0,
+       "e": "70세 이상 환자들 사이에서는 두 집단의 차이가 훨씬 작았다고 했으므로 앱의 효과가 덜했다는 (a)가 맞다. (c)는 두 집단 모두 64% 이상이 처방대로 복용했다는 결과와 다르고, (b)의 문자 알림은 아직 시험할 계획일 뿐이며, (d)는 300명의 절반인 150명이 앱을 썼다는 내용과 어긋난다.",
+       "type": "세부",
+       "level": 2
+      },
+      {
+       "n": 20,
+       "passage": "Calloway Savings Bank announced on Monday that it will close nine of its twenty-two branches by the end of the year, citing a steep decline in visits as customers shift to online banking. To serve rural areas most affected by the closures, the bank will launch two mobile branches, converted buses that will visit each affected town at least once a week. Staff at the closing branches will be offered positions elsewhere in the company rather than laid off. The bank said its remaining branches would extend their Saturday hours, though it did not say by how much.",
+       "question": "Which statement about Calloway Savings Bank's plan is correct according to the passage?",
+       "options": [
+        "Its mobile branches will visit affected towns at least weekly.",
+        "More than half of its branches will be closed this year.",
+        "Employees at closing branches will lose their jobs.",
+        "Its remaining branches will open two extra hours on Saturdays."
+       ],
+       "a": 0,
+       "e": "개조한 버스로 된 이동 지점 두 곳이 해당 마을을 적어도 일주일에 한 번 방문한다고 했으므로 (a)가 맞다. (b)는 22개 중 9개로 절반이 되지 않고, (c)는 해고 대신 다른 자리를 제안한다는 내용과 반대이며, (d)는 토요일 연장 시간을 밝히지 않았다는 내용과 맞지 않는다.",
+       "type": "세부",
+       "level": 2
+      },
+      {
+       "n": 21,
+       "passage": "Tardigrades, microscopic animals about half a millimeter long, are famous for surviving conditions that would kill almost any other creature. When their surroundings dry out, they pull in their legs, lose nearly all the water in their bodies, and curl into a compact form called a tun. In this state their metabolism slows to almost nothing, and they can endure extreme cold, intense radiation, and even the vacuum of space. Once water returns, many revive within hours. Yet active, hydrated tardigrades are far more fragile; their toughness depends largely on entering the dried state in time.",
+       "question": "Which statement about tardigrades is correct according to the passage?",
+       "options": [
+        "Their resilience depends largely on losing water from their bodies.",
+        "They take in extra water to survive extreme conditions.",
+        "Their metabolism speeds up while they are in the tun state.",
+        "They are equally hardy whether active or dried out."
+       ],
+       "a": 0,
+       "e": "주변이 마르면 체내 수분을 거의 다 잃고 '툰' 상태가 되며, 활동 중인 개체는 훨씬 약해서 제때 건조 상태에 들어가는 것이 강인함의 핵심이라고 했으므로 (a)가 맞다. (b)는 수분을 잃는다는 내용과 반대이고, (c)는 대사가 거의 멈춘다는 내용을 뒤집었으며, (d)는 활동 상태가 훨씬 취약하다는 마지막 문장과 어긋난다.",
+       "type": "세부",
+       "level": 2
+      },
+      {
+       "n": 22,
+       "passage": "Excavations at Tell Marrah, an ancient settlement mound, have uncovered a row of mud-brick storerooms filled with charred barley. Charcoal from the storerooms' collapsed roof beams was radiocarbon dated to about 3,400 years ago, two centuries earlier than the oldest pottery at the site. The excavators initially concluded that the storerooms predated the rest of the settlement. Later tests on the barley itself, however, gave a date close to that of the pottery. The team now believes that the builders reused old timber, so the beams were already ancient when the storerooms were built.",
+       "question": "Which statement about the finds at Tell Marrah is correct according to the passage?",
+       "options": [
+        "The excavators still believe the storerooms predate the settlement.",
+        "The pottery proved to be older than the roof beams.",
+        "The barley is younger than the timber in the roof.",
+        "The roof beams were first dated using pottery found nearby."
+       ],
+       "a": 2,
+       "e": "지붕 들보의 숯은 약 3,400년 전으로, 보리는 그보다 약 200년 늦은 토기 연대와 비슷하게 나왔으므로 보리가 지붕 목재보다 젊다는 (c)가 맞다. (a)는 처음의 결론일 뿐 지금은 오래된 목재를 재사용했다고 본다는 내용과 다르고, (b)는 들보가 가장 오래된 토기보다 200년 앞선다는 내용과 반대다.",
+       "type": "세부",
+       "level": 3
+      },
+      {
+       "n": 23,
+       "passage": "Last year, the Harlan Science Museum replaced its fixed $18 admission fee with a pay-what-you-wish policy for visitors on weekday afternoons. Attendance during those hours nearly doubled, and the share of visitors from low-income neighborhoods, measured by postal codes collected at the door, rose from 9 to 22 percent. The average payment, however, was just $6, and ticket revenue for those hours fell by roughly a third. Museum officials say that sales at the gift shop and café during the same hours rose enough to cover about half of that loss. The policy will continue for at least another year.",
+       "question": "What can be inferred from the passage?",
+       "options": [
+        "Most visitors paid the former full admission price.",
+        "Visitors from low-income areas now make up most of the audience.",
+        "The museum still earns less from those hours than before.",
+        "The museum plans to end the policy after this year."
+       ],
+       "a": 2,
+       "e": "자율 지불제로 바꾼 뒤 그 시간대 입장권 수입이 약 3분의 1 줄었고, 기념품점·카페 매출 증가는 그 손실의 절반 정도만 메웠다고 했으므로 박물관이 그 시간대에 여전히 이전보다 덜 벌고 있다는 (c)를 추론할 수 있다. (a)는 평균 지불액이 6달러라는 내용과 맞지 않고, (b)는 저소득 지역 방문객이 22%로 늘었을 뿐 다수가 된 것은 아니다.",
+       "type": "추론",
+       "level": 3
+      },
+      {
+       "n": 24,
+       "passage": "Scientific journals have long favored studies that report striking positive results, such as a drug that works or a link between two variables. Studies that find no effect are far less likely to be published, and many are never even submitted. This may seem harmless, since a null result appears to tell us nothing. But consider a treatment tested twenty times, with only one trial showing benefit by chance. If that single trial is published and the other nineteen remain in file drawers, doctors will see only the success. A literature that hides failures can make weak ideas look strong.",
+       "question": "Which statement would the writer most likely agree with?",
+       "options": [
+        "Researchers should run each treatment trial at least twenty times.",
+        "Studies finding no effect deserve to be published as well.",
+        "Null results are mainly useful to the researchers who obtain them.",
+        "Most published positive results are produced by chance."
+       ],
+       "a": 1,
+       "e": "필자는 효과가 없다는 결과가 발표되지 않으면 우연히 한 번 성공한 연구만 보이게 되어 약한 아이디어가 강해 보인다고 경고하므로, 효과 없음 결과도 발표돼야 한다는 (b)에 동의할 것이다. (d)는 스무 번 중 한 번이라는 가상의 예를 출판된 결과 전체로 일반화했고, (a)는 예시 속 숫자를 권고로 오해한 것이다.",
+       "type": "추론",
+       "level": 3
+      },
+      {
+       "n": 25,
+       "passage": "Last winter, the hinge on my four-year-old laptop cracked. The manufacturer's service center told me a repair would cost nearly as much as a new machine, since the hinge could only be replaced together with the entire screen. Out of stubbornness, I ordered a ten-dollar part online and followed a video tutorial. Two hours later, the laptop worked perfectly. I was proud, but also annoyed. The case had clearly not been designed to be opened by its owner, and the official repair price seemed intended to push me toward buying a new model. Products that are needlessly hard to fix, I have concluded, waste both money and materials.",
+       "question": "Which statement would the writer most likely agree with?",
+       "options": [
+        "Devices should be easier for owners to repair.",
+        "Official repair services cost less than buying replacement parts.",
+        "Laptops need replacing after about four years of use.",
+        "Owners should not attempt to repair their own laptops."
+       ],
+       "a": 0,
+       "e": "필자는 10달러짜리 부품으로 직접 고친 경험을 들며, 쓸데없이 고치기 어렵게 만든 제품은 돈과 자원을 낭비한다고 결론짓는다. 따라서 기기를 사용자가 고치기 쉽게 만들어야 한다는 (a)에 동의할 것이다. (d)는 필자가 직접 수리에 성공한 경험과 반대이고, (b)는 공식 수리비가 새 기기 값에 가까웠다는 내용과 어긋나며, (c)는 4년 된 노트북을 고쳐 잘 쓰고 있다는 내용과 맞지 않는다.",
+       "type": "추론",
+       "level": 3
+      }
+     ]
+    },
+    {
+     "part": 4,
+     "sets": [
+      {
+       "title": "Saturday cleanup: important updates",
+       "format": "email",
+       "doc": "From: Priya Natarajan <p.natarajan@hollisriver.org>\nTo: Registered Volunteers\nSubject: Saturday cleanup: important updates\n\nDear volunteers,\n\nThank you for signing up for the Hollis River Cleanup on Saturday, May 9. With 140 people registered, this will be our largest cleanup yet, so please note a few changes.\n\nFirst, because of construction at Weller Park, the meeting point has moved to the boat launch at Fenn Bridge. Check-in opens at 8:00 a.m., and work begins at 8:30. Free parking is available at the Fenn Street community center.\n\nSecond, we will provide gloves, trash grabbers, and bags, but please bring your own water bottle. To reduce plastic waste, we will no longer hand out bottled water; refill stations will be set up at the check-in table.\n\nVolunteers under sixteen must be accompanied by an adult, and only volunteers aged eighteen or older may work in the shallow water near the bank. Waders will be provided for them.\n\nIf heavy rain is forecast, we will postpone the event to May 16 and notify you by text the evening before.\n\nSee you on the river!\n\nPriya Natarajan\nVolunteer Coordinator",
+       "items": [
+        {
+         "n": 26,
+         "question": "What is the main purpose of the email?",
+         "options": [
+          "To announce that a cleanup has been postponed because of rain",
+          "To recruit additional volunteers for a river cleanup event",
+          "To explain why the river has become polluted recently",
+          "To inform registered volunteers of changes to an upcoming event"
+         ],
+         "a": 3,
+         "e": "이메일은 이미 등록한 자원봉사자들에게 집결 장소 변경, 물병 지참, 연령 제한, 우천 시 연기 방침 등 행사 관련 변경 사항을 알리므로 (d)가 목적이다. (a)는 폭우가 예보될 경우의 조건부 안내일 뿐 연기가 확정된 것이 아니고, (b)는 이미 140명이 등록했다는 내용과 맞지 않는다.",
+         "type": "주제",
+         "level": 2
+        },
+        {
+         "n": 27,
+         "question": "What can be inferred from the email?",
+         "options": [
+          "A sixteen-year-old could not work in the water.",
+          "Parking will be available at Weller Park on the day.",
+          "Volunteers must bring their own gloves and trash bags.",
+          "Volunteers will receive bottled water when they check in."
+         ],
+         "a": 0,
+         "e": "강가의 얕은 물에서 작업할 수 있는 사람은 18세 이상뿐이라고 했으므로 16세 자원봉사자는 물에 들어갈 수 없다는 (a)를 추론할 수 있다. (d)는 생수를 더 이상 나눠 주지 않는다는 내용과 반대이고, (b)는 공사 때문에 집결지가 옮겨졌고 주차는 커뮤니티 센터에서 한다는 내용과 어긋나며, (c)는 장갑과 봉투를 제공한다는 내용과 다르다.",
+         "type": "추론",
+         "level": 2
+        }
+       ]
+      },
+      {
+       "title": "Saffron & Sage Cooking Studio",
+       "format": "ad",
+       "doc": "Saffron & Sage Cooking Studio\nSpring Weekend Classes\n\nAlways wanted to cook like a professional? At Saffron & Sage, our chefs teach small groups of no more than ten students, so everyone gets personal attention.\n\nThis spring's classes:\n- Fresh Pasta from Scratch (Saturdays, 10 a.m.–1 p.m.) – $85\n- Thai Street Food (Saturdays, 3–6 p.m.) – $90\n- Knife Skills for Beginners (Sundays, 10 a.m.–12 p.m.) – $60\n- Weeknight Vegetarian Dinners (Sundays, 2–5 p.m.) – $80\n\nAll ingredients and equipment are included, and you'll enjoy the dishes you make at the end of each class. Aprons are provided, but please wear closed-toe shoes for safety.\n\nSpecial offers\nBook any three classes at once and save 15% on the total. Students with a valid ID receive $10 off any single class; this discount cannot be combined with other offers.\n\nCancellations made at least 72 hours before a class receive a full refund. Later cancellations receive credit toward a future class.\n\nGift vouchers are available in any amount and make a perfect present.\n\nReserve your place at saffronsage.com or call 555-0147.",
+       "items": [
+        {
+         "n": 28,
+         "question": "Which of the following is correct according to the advertisement?",
+         "options": [
+          "Students must bring their own aprons to each class.",
+          "Classes have no more than ten students.",
+          "Cancellations made a day before class are fully refunded.",
+          "All of the classes take place on Saturday mornings."
+         ],
+         "a": 1,
+         "e": "강사들이 10명을 넘지 않는 소그룹을 가르친다고 했으므로 (b)가 맞다. (a)는 앞치마를 제공한다는 내용과 반대이고, (d)는 토요일 오후와 일요일 수업도 있다는 일정과 다르며, (c)는 72시간 전에 취소해야 전액 환불된다는 조건과 어긋난다.",
+         "type": "세부",
+         "level": 2
+        },
+        {
+         "n": 29,
+         "question": "What can be inferred from the advertisement?",
+         "options": [
+          "Students booking three classes can combine two discounts.",
+          "Gift vouchers are sold only in a few fixed amounts.",
+          "Knife Skills for Beginners is the longest class offered.",
+          "Cancelling two days ahead earns only a credit."
+         ],
+         "a": 3,
+         "e": "72시간 전까지 취소해야 전액 환불되고 그 이후의 취소는 다음 수업 크레딧으로 준다고 했으므로, 이틀(48시간) 전 취소는 크레딧만 받는다는 (d)를 추론할 수 있다. (a)는 학생 할인이 다른 혜택과 중복되지 않는다는 조건과 반대이고, (c)는 칼 다루기 수업이 2시간으로 가장 짧으며, (b)는 상품권을 금액 제한 없이 판다는 내용과 다르다.",
+         "type": "추론",
+         "level": 3
+        }
+       ]
+      },
+      {
+       "title": "Corlan Valley Farmers Turn to Drip Irrigation",
+       "format": "article",
+       "doc": "Corlan Valley Farmers Turn to Drip Irrigation\n\nMERRIDALE — After three consecutive dry summers, farmers in the Corlan Valley are replacing traditional sprinklers with drip irrigation systems, which deliver water through tubes directly to the roots of plants. The shift has been driven largely by a state program, launched last spring, that covers 50 percent of installation costs for farms under 200 hectares.\n\nSo far, 112 farms have joined the program. According to the Corlan Water District, participating farms used an average of 30 percent less water last season than in the previous one, while yields remained roughly the same.\n\nNot all farmers are convinced. Orchard owner Tom Heskett, whose farm exceeds the size limit, said the subsidy rules penalize larger operations that use the most water. Others note that drip lines require regular maintenance and can be damaged by rodents.\n\nProgram officials say they are considering raising the size limit next year but warn that funding is limited. 'We would rather help more small farms than a few large ones,' said program director Lena Ortiz.",
+       "items": [
+        {
+         "n": 30,
+         "question": "What is the article mainly about?",
+         "options": [
+          "A new law banning sprinkler systems on large farms",
+          "A state program helping farmers adopt water-saving irrigation",
+          "A dispute among farmers over the valley's water rights",
+          "The decline in crop yields caused by recent droughts"
+         ],
+         "a": 1,
+         "e": "기사는 주 정부가 설치비 절반을 지원하는 프로그램 덕분에 농민들이 점적 관개로 바꾸고 있다는 내용과 그 성과, 비판을 다루므로 (b)가 주제다. (d)는 수확량이 거의 그대로였다는 내용과 반대이고, (a)는 스프링클러 금지법이 아니라 보조금 프로그램이며 대규모 농장은 오히려 지원 대상에서 빠져 있다.",
+         "type": "주제",
+         "level": 2
+        },
+        {
+         "n": 31,
+         "question": "What can be inferred about Tom Heskett?",
+         "options": [
+          "He objects mainly to the maintenance that drip lines require.",
+          "He was the first farmer in the valley to use drip lines.",
+          "His farm received half of its installation costs from the state.",
+          "He thinks including large farms would save more water."
+         ],
+         "a": 3,
+         "e": "Heskett은 보조금 규정이 물을 가장 많이 쓰는 대규모 농장을 불리하게 만든다고 비판했으므로, 대농을 포함하면 물을 더 아낄 수 있다고 본다는 (d)를 추론할 수 있다. (c)는 그의 농장이 면적 제한을 넘어 지원 대상이 아니라는 점과 어긋나고, (a)의 유지 관리 문제는 Heskett이 아니라 다른 농민들의 지적이다.",
+         "type": "추론",
+         "level": 3
+        }
+       ]
+      },
+      {
+       "title": "Why Flying East Feels Worse",
+       "format": "article",
+       "doc": "Why Flying East Feels Worse\n\nTravelers who cross several time zones often notice that jet lag is harder to shake after flying east than after flying west. The explanation lies in the body's internal clock, a cluster of cells in the brain that regulates sleep, hormone release, and body temperature over a cycle of roughly twenty-four hours.\n\nIn most people, this internal cycle runs slightly longer than twenty-four hours. As a result, the clock is naturally inclined to drift later, and it is easier to delay it than to advance it. Flying west lengthens the traveler's day, so the body only needs to stay up later, which it does fairly readily. Flying east shortens the day, forcing the body to fall asleep and wake up earlier than it is prepared to.\n\nLight is the most powerful signal for resetting the clock. Exposure to bright light in the morning pushes the clock earlier, while light in the evening pushes it later. For this reason, sleep researchers advise eastbound travelers to seek morning sunlight at their destination and to avoid bright screens late at night.",
+       "items": [
+        {
+         "n": 32,
+         "question": "What is the passage mainly about?",
+         "options": [
+          "Why adjusting after eastward flights tends to be harder",
+          "How long-distance flights permanently damage the internal clock",
+          "How the brain's internal clock was first discovered",
+          "Why travelers should avoid all exposure to light"
+         ],
+         "a": 0,
+         "e": "동쪽으로 비행한 뒤 시차 적응이 더 어려운 이유를, 체내 시계가 24시간보다 약간 길어 늦추기는 쉽고 앞당기기는 어렵다는 점으로 설명하는 글이므로 (a)가 주제다. (d)는 아침 빛은 쬐고 밤에는 밝은 화면을 피하라는 조언을 '모든 빛을 피하라'로 왜곡했고, (b)의 영구적 손상은 지문에 없다.",
+         "type": "주제",
+         "level": 3
+        },
+        {
+         "n": 33,
+         "question": "What can be inferred from the passage?",
+         "options": [
+          "Most people's internal clocks run on exactly twenty-four hours.",
+          "Evening light would help eastbound travelers adjust more quickly.",
+          "Flying west requires the body to advance its internal clock.",
+          "Those with shorter cycles may adjust better after flying east."
+         ],
+         "a": 3,
+         "e": "체내 주기가 24시간보다 길어 시계가 늦춰지는 쪽으로 기울기 때문에 동쪽 비행이 어렵다고 했으므로, 주기가 더 짧은 사람은 시계를 앞당기기가 상대적으로 쉬워 동쪽 비행에 더 잘 적응할 수 있다는 (d)를 추론할 수 있다. (b)는 저녁 빛이 시계를 늦춘다는 내용과 반대이고, (c)는 서쪽 비행에서는 시계를 '늦추기만' 하면 된다는 내용을 뒤집었다.",
+         "type": "추론",
+         "level": 3
+        }
+       ]
+      },
+      {
+       "title": "Letter to the Editor: Keep the late buses running",
+       "format": "letter",
+       "doc": "To the Editor:\n\nI was disappointed to read that the Westbrook Transit Authority plans to end all bus service after 10 p.m. starting in July ('Transit Cuts Aim to Close Budget Gap,' June 3). The authority argues that late-night buses carry too few passengers to justify their cost. But ridership numbers alone tell only part of the story.\n\nI work as a nurse at St. Brennan Hospital, and my shift ends at 11 p.m. Like many hospital cleaners, restaurant workers, and warehouse staff, I do not own a car. For us, the late buses are not a convenience but the only affordable way home. A taxi would cost me nearly a quarter of my nightly wages.\n\nI understand that the authority faces a real shortfall. However, there are alternatives to eliminating service entirely. Buses could run once an hour instead of every twenty minutes, or the authority could work with large employers like the hospital to share the cost of a few key routes.\n\nBefore the board votes on June 24, I urge its members to hear from the people who actually ride these buses.\n\nGrace Holloway\nWestbrook",
+       "items": [
+        {
+         "n": 34,
+         "question": "What is the main purpose of the letter?",
+         "options": [
+          "To oppose a plan to eliminate late-night bus service",
+          "To criticize a newspaper's coverage of the transit budget",
+          "To complain about the high cost of taxis in Westbrook",
+          "To request higher wages for hospital night-shift workers"
+         ],
+         "a": 0,
+         "e": "필자는 오후 10시 이후 버스 운행을 모두 없애려는 계획에 대해, 야간 근무자에게는 유일한 귀갓길이라며 대안을 제시하고 재고를 촉구하므로 (a)가 목적이다. (c)의 택시비는 버스가 필요한 이유로 든 근거일 뿐이고, (b)는 신문 기사를 인용했을 뿐 보도 자체를 비판하지 않는다.",
+         "type": "주제",
+         "level": 3
+        },
+        {
+         "n": 35,
+         "question": "Which statement would the writer most likely agree with?",
+         "options": [
+          "Hospitals should pay the full cost of late-night routes.",
+          "Less frequent late buses are better than none.",
+          "The authority has exaggerated the size of its budget shortfall.",
+          "Ridership figures are irrelevant to transit planning decisions."
+         ],
+         "a": 1,
+         "e": "필자는 운행을 없애는 대신 배차 간격을 한 시간으로 늘리는 방안을 제안했으므로, 줄어든 야간 운행이라도 없는 것보다 낫다는 (b)에 동의할 것이다. (d)는 이용객 수가 이야기의 '일부'일 뿐이라는 표현을 '무관하다'로 과장했고, (c)는 재정 부족이 실제로 있다고 인정한 내용과 반대이며, (a)는 병원과 비용을 '나누자'는 제안과 다르다.",
+         "type": "추론",
+         "level": 3
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

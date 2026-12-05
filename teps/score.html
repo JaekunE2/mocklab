@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>TEPS 점수 계산기 — 맞힌 개수로 추정 점수·등급, 목표 점수 역산 | 모의고사랩</title>
+<meta name="description" content="TEPS 청해·어휘·문법·독해 영역별로 맞힌 개수를 넣으면 추정 점수와 등급을 보여 주는 비공식 계산기. 목표 점수를 정하면 영역별로 최소 몇 문항을 맞혀야 하는지 조합으로 알려 줘요.">
+<link rel="canonical" href="https://jaekune2.github.io/mocklab/teps/score">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="모의고사랩">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://jaekune2.github.io/mocklab/teps/score">
+<meta property="og:title" content="TEPS 점수 계산기 — 맞힌 개수로 추정 점수·등급, 목표 점수 역산 | 모의고사랩">
+<meta property="og:description" content="TEPS 청해·어휘·문법·독해 영역별로 맞힌 개수를 넣으면 추정 점수와 등급을 보여 주는 비공식 계산기. 목표 점수를 정하면 영역별로 최소 몇 문항을 맞혀야 하는지 조합으로 알려 줘요.">
+<meta property="og:image" content="https://jaekune2.github.io/mocklab/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="모의고사랩 — 실제 시험처럼 마음껏 푸는 모의고사">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TEPS 점수 계산기 — 맞힌 개수로 추정 점수·등급, 목표 점수 역산 | 모의고사랩">
+<meta name="twitter:description" content="TEPS 청해·어휘·문법·독해 영역별로 맞힌 개수를 넣으면 추정 점수와 등급을 보여 주는 비공식 계산기. 목표 점수를 정하면 영역별로 최소 몇 문항을 맞혀야 하는지 조합으로 알려 줘요.">
+<meta name="theme-color" content="#F4F4EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111419" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="모의고사랩">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="모의고사랩">
+<meta name="format-detection" content="telephone=no">
+<meta name="google-adsense-account" content="ca-pub-5502039335259677">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5502039335259677" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="../assets/teps.css">
+<link rel="stylesheet" href="../assets/mobile.css">
+<script src="../assets/app.js" data-root="../" defer></script>
+<script src="../assets/nav.js" data-root="../" defer></script><!-- [ia-nav] 과목 전환·통합 검색·최근 본 -->
+</head>
+
+<body>
+<header class="lab-nav" data-subject="teps">
+  <div class="lab-nav-in">
+    <button class="lab-back" type="button" aria-label="뒤로" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <a class="lab-brand" href="../index.html" aria-label="모의고사랩 홈"><span class="lab-brand-mark" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i></span><span class="lab-brand-t">모의고사랩</span></a>
+    <!-- [ia-nav] 과목 전환(시트) · 주요 메뉴 3개 · 검색 — tools/subjects.py + assets/nav.js (docs/IA.md) -->
+    <a class="lab-subj" href="../subjects.html" data-subj-open aria-haspopup="dialog" title="과목 바꾸기"><i class="lab-dot c-l" aria-hidden="true"></i><span class="lab-subj-n">TEPS</span><svg class="lab-subj-c" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 6.5 8 10l3.5-3.5"/></svg></a>
+    <nav class="lab-links" aria-label="주요 메뉴">
+      <a href="../exams.html" data-nav="exams">모의고사</a>
+      <a href="../teps/learn.html" data-nav="learn">학습</a>
+      <a href="../me.html" data-nav="me">내 학습</a>
+    </nav>
+    <a class="lab-search-btn" href="../search.html" data-search-open role="button" aria-label="검색 (단축키 /)"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.4 10.4l3.3 3.3"/></svg><span class="lab-search-ph">시험·레슨·단어 검색</span><kbd>/</kbd></a>
+    <!-- [/ia-nav] -->
+    <div class="lab-acct" id="lab-acct" hidden></div><!-- 계정 메뉴: assets/account.js가 백엔드(/api)가 있을 때만 채운다 -->
+  </div>
+</header>
+<nav class="lab-subnav" aria-label="TEPS 메뉴" data-subject="teps"><div class="lab-subnav-in"><a class="lab-subnav-t" href="../teps/index.html"><i class="lab-dot c-l" aria-hidden="true"></i>TEPS</a><div class="lab-subnav-l"><a href="../teps/index.html" data-sn="hub">개요</a><a href="../exams.html?subject=teps" data-sn="exams">모의고사<small>5</small></a><a href="../teps/learn.html" data-sn="learn">학습</a><a href="../practice/?exam=teps" data-sn="practice">맞춤 연습</a></div></div></nav>
+
+<main class="tp-wrap ts-wrap">
+  <nav class="tp-crumb" aria-label="위치"><a href="index.html">TEPS</a><span aria-hidden="true">/</span><span aria-current="page">점수 계산기</span></nav>
+  <div class="tp-eyebrow ts-eyebrow">추정 · 비공식</div>
+  <h1 class="tp-h1">TEPS 점수 계산기</h1>
+  <p class="tp-lede">영역별로 맞힌 개수를 넣으면 모의고사랩 실전 모의고사와 같은 규칙으로 점수를 추정해요. 공식 환산표가 아니라 연습용 추정치이니, 대략적인 위치를 가늠하는 데 써 주세요.</p>
+
+  <div class="ts-calc">
+    <section class="ts-in" aria-labelledby="ts-inh">
+      <h2 id="ts-inh">맞힌 개수</h2>
+      <div id="ts-inputs" class="ts-fields"></div>
+      <label class="ts-sel" for="ts-test"><span>회차 기준 <small>(선택)</small></span>
+        <select id="ts-test">
+          <option value="">난이도 구분 없이</option>
+          <option value="t1">실전 모의고사 제1회</option>
+          <option value="t2">실전 모의고사 제2회</option>
+          <option value="t3">실전 모의고사 제3회</option>
+          <option value="t4">실전 모의고사 제4회</option>
+          <option value="t5">실전 모의고사 제5회</option>
+        </select></label>
+      <div class="tp-row">
+        <button type="button" class="tp-btn sm" id="ts-last" hidden><span>최근 실전 결과 넣기</span></button>
+        <button type="button" class="tp-btn sm ghost" id="ts-reset">모두 0으로</button>
+      </div>
+    </section>
+    <section class="ts-out" id="ts-out" aria-live="polite" aria-label="추정 점수"></section>
+  </div>
+
+  <section class="tp-sec ts-goal" id="goal" aria-labelledby="goalh">
+    <div class="tp-sec-h"><h2 id="goalh">목표 점수</h2><span>이 브라우저에만 저장</span></div>
+    <p class="tp-hint">목표 점수와 시험일을 정하면 필요한 정답 수를 영역별로 계산하고, 실전 모의고사 결과 화면에서 목표까지 남은 점수를 보여 드려요.</p>
+    <div class="ts-gform">
+      <div class="ts-presets" role="group" aria-label="자주 정하는 목표">
+        <button type="button" class="ts-pre" data-preset="327" aria-pressed="false"><b>327</b><small>2급</small></button>
+        <button type="button" class="ts-pre" data-preset="387" aria-pressed="false"><b>387</b><small>2+급</small></button>
+        <button type="button" class="ts-pre" data-preset="453" aria-pressed="false"><b>453</b><small>1급</small></button>
+        <button type="button" class="ts-pre" data-preset="526" aria-pressed="false"><b>526</b><small>1+급</small></button>
+      </div>
+      <label class="ts-gf"><span>목표 점수</span><input id="goal-score" type="number" inputmode="numeric" min="1" max="600" step="1" placeholder="예: 387"></label>
+      <label class="ts-gf"><span>시험일 <small>(선택)</small></span><input id="goal-date" type="date"></label>
+      <div class="tp-row"><button type="button" class="tp-btn primary sm" id="goal-save">목표 저장</button><button type="button" class="tp-btn sm ghost" id="goal-clear">지우기</button></div>
+    </div>
+    <p class="ts-gstate" id="goal-state"></p>
+    <p class="ts-gmsg" id="goal-msg" role="status"></p>
+    <div id="goal-combos"></div>
+    <p class="tp-hint">청해·독해는 한 문항이 약 7.5–8.5점, 어휘·문법은 약 2.5점이에요. 청해·독해 한 문항이 어휘·문법 세 문항과 맞먹으니, 목표가 높을수록 청해·독해 정답 수가 점수를 좌우해요.</p>
+  </section>
+
+  <section class="tp-sec" aria-labelledby="howh">
+    <div class="tp-sec-h"><h2 id="howh">이렇게 계산해요</h2><span>추정 규칙</span></div>
+    <ul class="tp-notes">
+      <li>영역별 정답률에서 20%를 빼고(아무렇게나 골라도 맞힐 수 있는 몫을 덜어 내는 보정), 남은 비율을 영역별 만점(청해·독해 240점, 어휘·문법 60점)에 맞춰 환산해요. 그래서 정답률이 20% 이하이면 0점이에요.</li>
+      <li>실전 모의고사에서는 어려운 문항을 맞히면 점수를 조금 더 높게 계산해요. 맞힌 개수만 넣는 이 계산기는 난이도를 따지지 않으므로, 회차를 고르면 같은 개수로 나올 수 있는 점수 범위를 함께 보여 드려요.</li>
+      <li>실제 TEPS는 문항반응이론(IRT)으로 회차마다 점수를 환산해요. 이 계산기의 점수는 공식 점수가 아니고, 실제 시험 점수와 다를 수 있어요.</li>
+      <li>등급 구간은 공개된 New TEPS 등급 기준 점수를 따랐고, 등급 설명은 모의고사랩이 쓴 것이에요.</li>
+    </ul>
+  </section>
+
+  <section class="tp-sec" aria-labelledby="convh">
+    <div class="tp-sec-h"><h2 id="convh">TOEIC·TOEFL 점수로 바꾸려면</h2></div>
+    <p class="tp-hint">다른 시험 점수와의 환산은 TEPS관리위원회가 공개한 공식 환산표를 확인하세요. 모의고사랩은 환산 점수를 따로 계산하지 않아요.</p>
+    <p class="ts-ext"><a class="tp-btn sm" href="https://www.teps.or.kr/InfoBoard/ConversionTable" target="_blank" rel="noopener">공식 환산표 보기 (teps.or.kr)</a></p>
+  </section>
+
+  <section class="tp-sec" aria-labelledby="nexth">
+    <div class="tp-sec-h"><h2 id="nexth">실제로 풀어 보기</h2></div>
+    <div class="tp-row"><a class="tp-btn primary" href="index.html">실전 모의고사 고르기</a><a class="tp-btn" href="../practice/">맞춤 모의고사</a><a class="tp-btn" href="lessons.html">점수대별 전략 레슨</a></div>
+  </section>
+  
+</main>
+<footer class="lab-foot">
+  <div class="lab-foot-in">
+    <div class="lab-foot-brand"><span class="lab-brand-mark" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i></span>모의고사랩</div>
+    <div class="lab-foot-navs">
+    <nav aria-label="학습 자료">
+      <a href="../exams.html">모의고사 라이브러리</a>
+      <a href="../subjects.html">전체 과목</a><!-- [ia-nav] -->
+      
+      <a href="../teps/lessons.html">TEPS 레슨</a>
+      <a href="../teps/lectures.html">TEPS 영상 강의</a>
+      <a href="../teps/dictation.html">TEPS 청해 받아쓰기</a>
+      <a href="../teps/voca.html">TEPS VOCA</a>
+      <a href="../me.html">내 학습</a>
+    </nav>
+    <nav aria-label="사이트 정보">
+      <a href="../about.html">소개</a>
+      <a href="../contact.html">문의</a>
+      <a href="../terms.html">이용약관</a>
+      <a href="../privacy.html"><b>개인정보처리방침</b></a>
+    </nav>
+    </div>
+    <p class="lab-foot-note">모의고사랩의 모든 문항·지문·음성은 자체 제작한 연습용이며 실제 시험 문항이 아닙니다. TEPS는 서울대학교 TEPS관리위원회의 시험이며, 모의고사랩은 시험 주관 기관과 관계없는 비공식 연습 사이트입니다. 로그인하지 않으면 학습 기록은 이용자의 브라우저에만 저장됩니다. 커뮤니티 모의고사는 이용자가 만든 것으로, 운영자가 내용의 정확성을 확인하지 않습니다.</p>
+    <p class="lab-foot-copy">© 2026 모의고사랩</p>
+  </div>
+</footer>
+<script src="../assets/account.js" data-root="../" defer></script>
+<nav class="lab-tabbar" aria-label="빠른 이동"><a href="../index.html" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5h-5v5H5a1 1 0 0 1-1-1z"/></svg><span>홈</span></a><a href="../exams.html" data-tab="exams"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2"/><circle cx="9.5" cy="9" r="1.6"/><circle cx="14.5" cy="9" r="1.6"/><circle cx="9.5" cy="14.5" r="1.6"/><path d="M13 14.5h3"/></svg><span>시험</span></a><a href="../teps/learn.html" aria-current="page" data-tab="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C6.5 4.3 9.3 4.4 12 6c2.7-1.6 5.5-1.7 8-.5V19c-2.5-1.2-5.3-1.1-8 .5-2.7-1.6-5.5-1.7-8-.5z"/><path d="M12 6v13.5"/></svg><span>학습</span></a><a href="../search.html" data-tab="search" data-search-open><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m15.5 15.5 4.5 4.5"/></svg><span>검색</span></a><a href="../me.html" data-tab="me"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><span>내 학습</span></a></nav>
+
+<script src="../assets/teps-score.js"></script>
+<script src="../assets/teps-calc.js"></script>
+</body>
+</html>

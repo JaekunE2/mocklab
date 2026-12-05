@@ -1,0 +1,194 @@
+body{margin:0;overflow-wrap:break-word}
+/* 띄어쓰기 없는 긴 단어·URL·닉네임·시험 제목이 화면 밖으로 나가지 않게(제목은 줄 안 어디서나 끊을 수 있게) */
+h1,h2,h3,h4{overflow-wrap:anywhere;word-break:keep-all}
+/* 글꼴: 라틴 글꼴만 직접 호스팅(OFL, 라틴 부분집합 ~150KB). 한글은 기기 기본 글꼴을 써서 내려받지 않는다 */
+@font-face{font-family:"Source Serif 4";font-style:normal;font-weight:400 600;font-display:swap;src:url(fonts/source-serif-4.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/plex-mono-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/plex-mono-600.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+/* 모의고사랩 공통 스타일 — 모든 클래스는 lab- 접두어로, 챕터 페이지 자체 스타일과 섞이지 않게 한다
+   토큰: --lab-* (lookup.js 등 다른 모듈도 읽는다. 이름을 바꾸지 말 것) */
+:root{
+  color-scheme: light;
+  --lab-ground:#F4F4EF; --lab-paper:#FFFFFF; --lab-ink:#151A24; --lab-muted:#5A6170; --lab-faint:#676C77;
+  --lab-rule:#E1E2DB; --lab-rule-strong:#CBCDC4; --lab-sunk:#ECECE6;
+  --lab-omr:#B0435A; --lab-omr-soft:#F8E4E8; --lab-omr-ink:#A83D55; --lab-accent:#1F3A68; --lab-accent-soft:#E7EDF6;
+  --lab-ok:#2B7A4C; --lab-ok-soft:#E2F1E7; --lab-warn:#B8412A; --lab-warn-soft:#FBE8E2;
+  --lab-sec-l:#3D5A8A; --lab-sec-v:#8A6630; --lab-sec-g:#2E6B5A; --lab-sec-r:#8A3D52;
+  --lab-serif:"Source Serif 4", Georgia, "Times New Roman", serif;
+  --lab-sans:system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
+  --lab-mono:"IBM Plex Mono", ui-monospace, Consolas, "Apple SD Gothic Neo", "Malgun Gothic", monospace;
+  /* 대비(2026-10-03): 작은 회색 글자 --lab-faint와 OMR 빨강 글자를 바탕(ground·paper·sunk) 위 4.5:1 이상으로 (WCAG AA). --lab-omr-ink는 옅은 분홍 바탕 위 글자용 */
+  /* 크기·깊이·움직임 */
+  --lab-r-xs:4px; --lab-r-sm:6px; --lab-r:10px; --lab-r-lg:16px; --lab-r-pill:999px;
+  --lab-shadow-sm:0 1px 2px rgba(21,26,36,.06);
+  --lab-shadow-float:0 1px 2px rgba(21,26,36,.06), 0 12px 32px -8px rgba(21,26,36,.18);
+  --lab-ease:cubic-bezier(.2,.7,.2,1); --lab-dur:.16s;
+  --lab-nav-h:56px; --lab-max:1180px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme: dark;
+    --lab-ground:#111419; --lab-paper:#191D25; --lab-ink:#E6E8EC; --lab-muted:#A0A6B1; --lab-faint:#878E9A;
+    --lab-rule:#2A303B; --lab-rule-strong:#3A414E; --lab-sunk:#0D1014;
+    --lab-omr:#E58A9D; --lab-omr-soft:#3A222A; --lab-omr-ink:#E58A9D; --lab-accent:#A3BCE8; --lab-accent-soft:#1F2B40;
+    --lab-ok:#6FC492; --lab-ok-soft:#18301F; --lab-warn:#F08A6E; --lab-warn-soft:#3A1F18;
+    --lab-sec-l:#6F8CC0; --lab-sec-v:#C09A5C; --lab-sec-g:#5BA58E; --lab-sec-r:#C06F86;
+    --lab-shadow-sm:0 1px 2px rgba(0,0,0,.4);
+    --lab-shadow-float:0 1px 2px rgba(0,0,0,.4), 0 16px 40px -8px rgba(0,0,0,.6);
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme: dark;
+  --lab-ground:#111419; --lab-paper:#191D25; --lab-ink:#E6E8EC; --lab-muted:#A0A6B1; --lab-faint:#878E9A;
+  --lab-rule:#2A303B; --lab-rule-strong:#3A414E; --lab-sunk:#0D1014;
+  --lab-omr:#E58A9D; --lab-omr-soft:#3A222A; --lab-omr-ink:#E58A9D; --lab-accent:#A3BCE8; --lab-accent-soft:#1F2B40;
+  --lab-ok:#6FC492; --lab-ok-soft:#18301F; --lab-warn:#F08A6E; --lab-warn-soft:#3A1F18;
+  --lab-sec-l:#6F8CC0; --lab-sec-v:#C09A5C; --lab-sec-g:#5BA58E; --lab-sec-r:#C06F86;
+  --lab-shadow-sm:0 1px 2px rgba(0,0,0,.4);
+  --lab-shadow-float:0 1px 2px rgba(0,0,0,.4), 0 16px 40px -8px rgba(0,0,0,.6);
+}
+
+/* 머리말: 얇게, 위에 붙어서 따라오고, 뒤가 살짝 비친다 */
+.lab-nav,.lab-nav *,.lab-foot,.lab-foot *,.lab-ad,.lab-ad *{box-sizing:border-box}
+.lab-nav{position:sticky;top:0;z-index:40;font-family:var(--lab-sans);
+  background:color-mix(in srgb,var(--lab-ground) 84%,transparent);
+  -webkit-backdrop-filter:saturate(1.5) blur(14px);backdrop-filter:saturate(1.5) blur(14px);
+  border-bottom:1px solid var(--lab-rule)}
+.lab-nav.is-static{position:relative}
+.lab-nav-in{max-width:var(--lab-max);margin:0 auto;padding-inline:16px;height:var(--lab-nav-h);display:flex;align-items:center;gap:12px}
+.lab-brand{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--lab-ink);font-weight:700;font-size:16px;letter-spacing:-.02em;white-space:nowrap;border-radius:var(--lab-r-sm)}
+.lab-brand-mark{display:inline-grid;grid-template-columns:repeat(3,7px);gap:2px}
+.lab-brand-mark i{width:7px;height:7px;border-radius:50%;border:1.3px solid var(--lab-omr);transition:background var(--lab-dur),border-color var(--lab-dur)}
+.lab-brand-mark i.on{background:var(--lab-ink);border-color:var(--lab-ink)}
+.lab-brand:hover .lab-brand-mark i:nth-child(3){background:var(--lab-ink);border-color:var(--lab-ink)}
+.lab-links{display:flex;gap:2px;margin-left:auto;min-width:0}
+.lab-links a{position:relative;display:inline-flex;align-items:center;gap:7px;color:var(--lab-muted);text-decoration:none;font-size:14px;font-weight:500;padding:6px 11px;border-radius:var(--lab-r-pill);white-space:nowrap;
+  transition:color var(--lab-dur) var(--lab-ease),background var(--lab-dur) var(--lab-ease)}
+.lab-links a::before{content:"";width:7px;height:7px;border-radius:50%;border:1.3px solid var(--lab-rule-strong);transition:inherit}
+.lab-links a:hover{color:var(--lab-ink);background:color-mix(in srgb,var(--lab-ink) 6%,transparent)}
+.lab-links a:hover::before{border-color:var(--lab-omr)}
+.lab-links a[aria-current="page"]{color:var(--lab-ink);background:var(--lab-paper);box-shadow:inset 0 0 0 1px var(--lab-rule)}
+.lab-links a[aria-current="page"]::before{background:var(--lab-ink);border-color:var(--lab-ink)}
+@media (max-width:420px){ .lab-hide-sm{display:none} .lab-links a{padding:6px 8px} .lab-links a::before{display:none} .lab-nav-in{gap:8px} }
+@media (max-width:360px){ .lab-brand{font-size:0;gap:0} .lab-links a{padding:6px 7px;font-size:13.5px} }
+
+/* 꼬리말 */
+.lab-foot{border-top:1px solid var(--lab-rule);margin-top:72px;font-family:var(--lab-sans);color:var(--lab-muted);font-size:13px;line-height:1.65}
+.lab-foot-in{max-width:var(--lab-max);margin:0 auto;padding-inline:16px;padding-block:28px 48px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 32px;align-items:start}
+.lab-foot-brand{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--lab-ink);font-size:14px}
+.lab-foot-navs{display:grid;gap:6px;justify-items:end;justify-self:end}
+.lab-foot nav{display:flex;gap:6px 18px;flex-wrap:wrap;justify-content:flex-end}
+.lab-foot a{color:var(--lab-muted);text-decoration:none}
+.lab-foot a:hover{color:var(--lab-ink);text-decoration:underline;text-underline-offset:3px}
+.lab-foot-note{margin:0;max-width:72ch;grid-column:1/-1}
+.lab-foot-copy{margin:0;grid-column:1/-1;font:12px var(--lab-mono);color:var(--lab-faint)}
+@media (max-width:640px){ .lab-foot-in{grid-template-columns:1fr} .lab-foot-navs{justify-self:start;justify-items:start} .lab-foot nav{justify-content:flex-start} }
+
+/* 광고 자리: 실제 광고 코드가 없을 때는 미리보기용 점선 상자 */
+.lab-ad{max-width:var(--lab-max);margin:24px auto;padding-inline:16px}
+.lab-ad-box{min-height:90px;border:1px dashed var(--lab-rule-strong);border-radius:var(--lab-r);display:grid;place-items:center;color:var(--lab-faint);font:12px var(--lab-sans);letter-spacing:.04em;text-align:center;padding:12px;
+  background:repeating-linear-gradient(135deg,transparent 0 10px,color-mix(in srgb,var(--lab-ink) 3%,transparent) 10px 20px)}
+.lab-ad-label{display:block;font:11px var(--lab-sans);color:var(--lab-faint);margin-bottom:4px}
+
+/* 접근성 */
+.lab-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--lab-accent);outline-offset:2px}
+::selection{background:color-mix(in srgb,var(--lab-accent) 22%,transparent)}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}
+}
+
+/* =================== [ia-nav] 과목 전환 · 하위 메뉴 · 통합 검색 (2026-10-04, assets/nav.js·search.js, docs/IA.md) =================== */
+/* 떠 있는 단추 자리: 오른쪽 아래 한 칸은 의견 보내기 단추용으로 비워 둔다. 다른 고정 요소가 아래를 차지하면 --lab-float-bottom을 올린다. */
+:root{--lab-float-bottom:calc(16px + env(safe-area-inset-bottom,0px))}
+@media (max-width:760px){ body:has(.lab-tabbar){--lab-float-bottom:calc(var(--lab-tabbar-h,calc(55px + env(safe-area-inset-bottom,0px))) + 12px)} }
+body:has(.lb-ctabar.on){--lab-float-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+@media (max-width:760px){ body:has(.lab-tabbar):has(.lb-ctabar.on){--lab-float-bottom:calc(var(--lab-tabbar-h,calc(55px + env(safe-area-inset-bottom,0px))) + 82px)} }
+.lab-dot{display:inline-block;flex:none;width:9px;height:9px;border-radius:50%;background:var(--lab-sec-l)}
+.lab-dot.c-v{background:var(--lab-sec-v)}.lab-dot.c-g{background:var(--lab-sec-g)}.lab-dot.c-r{background:var(--lab-sec-r)}.lab-dot.c-o{background:var(--lab-omr)}
+.lab-dot.c-none{background:transparent;box-shadow:inset 0 0 0 1.4px var(--lab-rule-strong)}
+.lab-brand-t{white-space:nowrap}
+.lab-subj{display:inline-flex;align-items:center;gap:7px;min-width:0;max-width:40vw;height:36px;padding:0 9px 0 11px;border:1px solid var(--lab-rule-strong);border-radius:var(--lab-r-pill);
+  background:var(--lab-paper);color:var(--lab-ink);font:600 14px var(--lab-sans);text-decoration:none;cursor:pointer;white-space:nowrap;transition:border-color var(--lab-dur)}
+.lab-subj:hover{border-color:var(--lab-ink)}
+.lab-subj-n{overflow:hidden;text-overflow:ellipsis}
+.lab-subj-c{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;color:var(--lab-muted)}
+.lab-search-btn{display:inline-flex;align-items:center;gap:8px;height:36px;min-width:36px;padding:0 10px;border:1px solid var(--lab-rule);border-radius:var(--lab-r-pill);background:color-mix(in srgb,var(--lab-paper) 70%,transparent);
+  color:var(--lab-muted);font:500 13.5px var(--lab-sans);text-decoration:none;cursor:pointer;white-space:nowrap;flex:none;transition:border-color var(--lab-dur),color var(--lab-dur)}
+.lab-search-btn:hover{border-color:var(--lab-rule-strong);color:var(--lab-ink)}
+.lab-search-btn svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}
+.lab-search-btn kbd{font:600 11px var(--lab-mono);border:1px solid var(--lab-rule-strong);border-radius:4px;padding:0 5px;line-height:17px;color:var(--lab-faint)}
+.lab-links + .lab-search-btn{margin-left:4px}
+@media (max-width:1060px){ .lab-search-ph,.lab-search-btn kbd{display:none} .lab-search-btn{width:40px;height:40px;padding:0;justify-content:center} }
+@media (max-width:760px){
+  .lab-links{display:none}
+  .lab-subj{margin-left:auto}
+  .lab-search-btn{border-color:transparent;background:none;width:44px;height:44px;margin-right:-6px}
+  .lab-search-btn svg{width:21px;height:21px;color:var(--lab-ink)}
+}
+@media (max-width:360px){ .lab-subj{max-width:46vw;padding:0 7px 0 9px} }
+
+/* 과목 하위 메뉴: 개요 · 모의고사 · 학습 · 맞춤 연습 (+ 학습 화면은 레슨 · 강의 · 카드 · 사전) — 머리말 아래, 고정하지 않음 */
+.lab-subnav,.lab-subnav *{box-sizing:border-box}
+.lab-subnav{font-family:var(--lab-sans);border-bottom:1px solid var(--lab-rule);background:color-mix(in srgb,var(--lab-paper) 55%,var(--lab-ground))}
+.lab-subnav-in{max-width:var(--lab-max);margin:0 auto;padding-inline:16px;display:flex;align-items:center;gap:6px 14px;min-height:46px}
+.lab-subnav-t{display:inline-flex;align-items:center;gap:7px;flex:none;font-weight:700;font-size:14.5px;color:var(--lab-ink);text-decoration:none;letter-spacing:-.01em;padding-right:12px;border-right:1px solid var(--lab-rule)}
+.lab-subnav-l,.lab-subnav-2{display:flex;gap:2px;min-width:0;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+.lab-subnav-l::-webkit-scrollbar,.lab-subnav-2::-webkit-scrollbar{display:none}
+.lab-subnav-l a{position:relative;display:inline-flex;align-items:center;gap:5px;flex:none;min-height:46px;padding:0 11px;color:var(--lab-muted);text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap}
+.lab-subnav-l a small{font:600 11.5px var(--lab-mono);color:var(--lab-faint)}
+.lab-subnav-l a:hover{color:var(--lab-ink)}
+.lab-subnav-l a[aria-current="page"]{color:var(--lab-ink);font-weight:700}
+.lab-subnav-l a[aria-current="page"]::after{content:"";position:absolute;left:11px;right:11px;bottom:0;height:2.5px;border-radius:2px 2px 0 0;background:var(--lab-ink)}
+.lab-subnav-2{max-width:var(--lab-max);margin:0 auto;padding:0 16px 10px;gap:6px}
+.lab-subnav-2 a{display:inline-flex;align-items:center;gap:6px;flex:none;min-height:34px;padding:0 12px;border:1px solid var(--lab-rule);border-radius:var(--lab-r-pill);background:var(--lab-paper);color:var(--lab-muted);text-decoration:none;font:500 13.5px var(--lab-sans);white-space:nowrap}
+.lab-subnav-2 a svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.lab-subnav-2 a small{font:600 11.5px var(--lab-mono);color:var(--lab-faint)}
+.lab-subnav-2 a[aria-current="page"]{border-color:var(--lab-ink);color:var(--lab-ink);font-weight:600}
+@media (max-width:760px){
+  .lab-subnav-in{padding-inline:6px 0;gap:4px}
+  .lab-subnav-t{display:none}
+  .lab-subnav-l a{padding:0 12px}
+  .lab-subnav-l a[aria-current="page"]::after{left:12px;right:12px}
+  .lab-subnav-l{padding-right:12px}
+  .lab-subnav-2{padding:0 12px 10px}
+}
+@media (pointer:coarse){ .lab-subnav-2 a{min-height:40px} .lab-subj{height:40px} }
+
+/* 과목 시트·통합 검색 화면의 스타일은 assets/nav-ui.css(처음 열 때 nav.js가 받음) */
+html.lab-sheet-open,html.lab-sx-open{overflow:hidden}
+/* (페이지 넘김 @view-transition은 뺐다: 빠르게 이동하면 Chrome이 'Transition was skipped' 콘솔 오류를 남김) */
+@media (prefers-reduced-motion: reduce){ .lab-ss,.lab-ss-bg,.lab-sx-bg{animation:none} }
+@keyframes labUp{from{transform:translateY(24px);opacity:.4}to{transform:none;opacity:1}}
+@keyframes labFade{from{opacity:0}to{opacity:1}}
+/* 꼬리말: 링크가 늘어도 태블릿에서 브랜드가 세로로 찌그러지지 않게 */
+.lab-foot-brand{white-space:nowrap}
+@media (max-width:900px){ .lab-foot-in{grid-template-columns:minmax(0,1fr)} .lab-foot-navs{justify-self:start;justify-items:start} .lab-foot nav{justify-content:flex-start} }
+/* [/ia-nav] */
+
+
+
+/* [ui-length] 긴 화면 줄이기 (2026-11-26, app.js와 짝): 더 보기 단추 · 위로 가기 · 접는 섹션(details.lab-fold) */
+.lab-more{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:44px;margin-top:4px;padding:0 14px;border:1px dashed var(--lab-rule-strong);border-radius:var(--lab-r);background:transparent;color:var(--lab-ink);font:600 14px var(--lab-sans);cursor:pointer}
+.lab-more b{font:600 13px var(--lab-mono);color:var(--lab-muted)}
+.lab-more svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform var(--lab-dur) var(--lab-ease)}
+.lab-more[aria-expanded="true"] svg{transform:rotate(180deg)}
+.lab-more:hover{border-color:var(--lab-ink)}
+li.lab-more-li{list-style:none;grid-column:1 / -1;border:0!important;background:none!important;padding:0!important;box-shadow:none!important}
+li.lab-more-li::before{display:none!important}
+.lab-top{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:40;width:44px;height:44px;border-radius:50%;border:1px solid var(--lab-rule-strong);background:color-mix(in srgb,var(--lab-paper) 92%,transparent);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:var(--lab-ink);display:grid;place-items:center;cursor:pointer;box-shadow:var(--lab-shadow-float)}
+.lab-top[hidden]{display:none}
+.lab-top svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:760px){ body:has(.lab-tabbar) .lab-top{bottom:calc(66px + env(safe-area-inset-bottom,0px))} }
+@media print{ .lab-top,.lab-more{display:none} }
+details.lab-fold{border:1px solid var(--lab-rule);border-radius:var(--lab-r-lg);background:var(--lab-paper)}
+details.lab-fold > summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:14px 16px;min-height:48px;margin:0}
+details.lab-fold > summary::-webkit-details-marker{display:none}
+details.lab-fold > summary::after{content:"";flex:none;width:9px;height:9px;margin-left:auto;border-right:1.8px solid var(--lab-muted);border-bottom:1.8px solid var(--lab-muted);transform:rotate(45deg) translateY(-3px);transition:transform var(--lab-dur) var(--lab-ease)}
+details.lab-fold[open] > summary::after{transform:rotate(-135deg) translateY(-2px)}
+details.lab-fold > summary h2,details.lab-fold > summary h3{margin:0}
+details.lab-fold > .lab-fold-b{padding:0 16px 16px}
+details.lab-fold:not([open]) > .lab-fold-b{display:none}
+.lab-clamp > .lab-clamp-btn{margin-top:4px}
+.lab-clamp > [hidden],[data-lab-more-hid][hidden]{display:none!important}
+/* [/ui-length] */

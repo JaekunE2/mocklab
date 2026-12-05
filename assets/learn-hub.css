@@ -1,0 +1,55 @@
+/* [ia-nav] 과목별 학습 허브 <base>/learn.html (tools/subjects.py learn_body · assets/learn-hub.js) */
+.lh{display:grid;gap:28px;margin-top:22px;font-family:var(--lab-sans)}
+.lh svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.lh-sec{border:1px solid var(--lab-rule);border-radius:var(--lab-r-lg);background:var(--lab-paper);padding:18px 18px 14px}
+.lh-sec-h{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;margin-bottom:10px}
+.lh-sec-h h2{margin:0;display:inline-flex;align-items:center;gap:8px;font-size:19px;letter-spacing:-.02em}
+.lh-sec-h > span{font-size:13px;color:var(--lab-muted)}
+.lh-sec-h b{font-family:var(--lab-mono);color:var(--lab-ink)}
+.lh-all{margin-left:auto;display:inline-flex;align-items:center;gap:5px;min-height:40px;color:var(--lab-ink);text-decoration:none;font-size:13.5px;font-weight:600}
+.lh-all svg,.lh-more svg{width:14px;height:14px}
+.lh-next{margin:0 0 12px}
+.lh-next[hidden]{display:none}
+.lh-next .tp-btn{max-width:100%;white-space:normal;text-align:left;line-height:1.4}
+.lh-units{display:grid;gap:6px}
+.lh-unit{border:1px solid var(--lab-rule);border-radius:var(--lab-r);background:var(--lab-ground)}
+.lh-unit summary{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 12px;min-height:48px;padding:8px 14px;cursor:pointer;list-style:none}
+.lh-unit summary::-webkit-details-marker{display:none}
+.lh-unit summary b{font-size:14.5px;line-height:1.35}
+.lh-unit summary b::before{content:"";display:inline-block;width:7px;height:7px;margin-right:9px;border-right:1.6px solid var(--lab-muted);border-bottom:1.6px solid var(--lab-muted);transform:rotate(-45deg);vertical-align:2px;transition:transform var(--lab-dur)}
+.lh-unit[open] summary b::before{transform:rotate(45deg)}
+.lh-u-n{font:600 12.5px var(--lab-mono);color:var(--lab-muted)}
+.lh-u-bar{grid-column:1/-1;display:block;height:4px;border-radius:2px;background:var(--lab-sunk);overflow:hidden}
+.lh-u-bar i{display:block;height:100%;width:0;background:var(--lab-ok);border-radius:2px}
+.lh-unit.full .lh-u-n{color:var(--lab-ok)}
+.lh-unit ol,.lh-list{margin:0;padding:0 8px 8px;list-style:none;display:grid;gap:2px}
+.lh-unit li a,.lh-list li a{display:flex;align-items:center;gap:10px;min-height:44px;padding:6px 8px;border-radius:var(--lab-r-sm);color:var(--lab-ink);text-decoration:none;font-size:14.5px;line-height:1.4}
+.lh-unit li a:hover,.lh-list li a:hover{background:var(--lab-paper)}
+.lh-list{padding:0}
+.lh-list li a:hover{background:var(--lab-ground)}
+.lh-unit li a span,.lh-list li a span{flex:1;min-width:0;overflow-wrap:anywhere}
+.lh-unit li a small,.lh-list li a small{flex:none;font:12px var(--lab-mono);color:var(--lab-faint)}
+.lh a.done span{color:var(--lab-muted)}
+.lh a.started span::after{content:"읽는 중";margin-left:7px;font:600 10.5px var(--lab-sans);color:var(--lab-accent);background:var(--lab-accent-soft);border-radius:999px;padding:1px 7px}
+.lh-ok{flex:none;font-style:normal;font-weight:700;color:var(--lab-ok)}
+.lh-more{display:inline-flex;align-items:center;gap:5px;min-height:40px;margin-top:4px;color:var(--lab-accent);text-decoration:none;font-size:13.5px;font-weight:600}
+.lh-decks{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:8px}
+.lh-decks a{display:grid;gap:2px;min-height:60px;padding:10px 12px;border:1px solid var(--lab-rule);border-radius:var(--lab-r);color:inherit;text-decoration:none;background:var(--lab-ground)}
+.lh-decks a:hover{border-color:var(--lab-rule-strong)}
+.lh-decks b{font-size:14.5px}
+.lh-decks span{font-size:12.5px;color:var(--lab-muted)}
+.lh-decks em{font-style:normal;font-size:12px;color:var(--lab-ok);font-weight:600}
+.lh-sec:last-child{border:0;background:none;padding:0}
+.lh-tools{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:8px}
+.lh-tool{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;align-items:center;padding:12px 14px;border:1px solid var(--lab-rule);border-radius:var(--lab-r);background:var(--lab-paper);color:inherit;text-decoration:none}
+.lh-tool:hover{border-color:var(--lab-rule-strong)}
+.lh-tool svg{grid-row:span 2;color:var(--lab-accent)}
+.lh-tool b{font-size:14.5px}
+.lh-tool span{font-size:12.5px;color:var(--lab-muted)}
+@media (max-width:640px){ .lh-sec{padding:14px 12px 10px} .lh{gap:18px} }
+.lh-decks small{font-size:12.5px;color:var(--lab-muted);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lh-how{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:6px;font-size:14px;color:var(--lab-muted);font-family:var(--lab-sans)}
+.lh-how li{padding-left:16px;position:relative;line-height:1.55}
+.lh-how li::before{content:"";position:absolute;left:2px;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--lab-omr)}
+.lh-how b{color:var(--lab-ink);margin-right:6px}
+/* [/ia-nav] 학습 허브 */

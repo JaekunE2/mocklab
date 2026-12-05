@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 210" width="560" height="210"><rect width="100%" height="100%" fill="#fff"/><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker></defs>
+<line x1="20" y1="110" x2="540" y2="110" stroke="#333" stroke-width="1"/>
+<path d="M200,40 Q214,110 200,180 Q186,110 200,40 z" fill="#eee" stroke="#333" stroke-width="1.5"/>
+<text x="186" y="32" font-family="'Noto Sans JP','Yu Gothic','Meiryo',sans-serif" font-size="14">凸レンズ</text>
+<circle cx="140" cy="110" r="3" fill="#333"/><text x="134" y="130" font-family="'Noto Sans JP','Yu Gothic','Meiryo',sans-serif" font-size="14">F</text>
+<circle cx="260" cy="110" r="3" fill="#333"/><text x="254" y="130" font-family="'Noto Sans JP','Yu Gothic','Meiryo',sans-serif" font-size="14">F</text>
+<line x1="110" y1="110" x2="110" y2="80" stroke="#333" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="84" y="72" font-family="'Noto Sans JP','Yu Gothic','Meiryo',sans-serif" font-size="14">物体</text>
+<rect x="470" y="50" width="8" height="120" fill="#bbb" stroke="#333"/>
+<text x="446" y="194" font-family="'Noto Sans JP','Yu Gothic','Meiryo',sans-serif" font-size="14">スクリーン</text>
+<line x1="110" y1="150" x2="200" y2="150" stroke="#333" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="136" y="168" font-family="'Noto Sans JP','Yu Gothic','Meiryo',sans-serif" font-size="13">15 cm</text>
+<line x1="200" y1="150" x2="260" y2="150" stroke="#333" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="210" y="168" font-family="'Noto Sans JP','Yu Gothic','Meiryo',sans-serif" font-size="13">10 cm</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" width="480" height="340" font-family="'Hiragino Sans','Yu Gothic','YuGothic','Noto Sans JP','Meiryo',sans-serif" lang="ja">
+<rect x="6" y="6" width="468" height="328" rx="10" fill="#fbfaf6" stroke="#c9c4b8" stroke-width="2"/><rect x="6" y="6" width="468" height="44" rx="10" fill="#efece4"/><rect x="6" y="40" width="468" height="10" fill="#efece4"/>
+<text x="24" y="35" font-size="18" font-weight="700" fill="#2b2b2b">聴解</text>
+<text x="456" y="35" font-size="13" text-anchor="end" fill="#6b6b6b">問題冊子</text>
+<text x="36" y="96" font-size="22" font-weight="700" fill="#2b2b2b">1番</text>
+<g transform="translate(70,150)"><circle cx="70" cy="60" r="64" fill="#e8eef9"/>
+<path d="M36 46h20l26-22v72l-26-22h-20z" fill="#4b72c2"/>
+<path d="M96 44q12 16 0 32M108 32q22 28 0 56" fill="none" stroke="#4b72c2" stroke-width="5" stroke-linecap="round"/></g>
+<line x1="280" y1="62" x2="280" y2="310" stroke="#d9d4c8" stroke-width="1.5" stroke-dasharray="4 4"/>
+<g transform="translate(300,96)"><circle cx="14" cy="0" r="14" fill="none" stroke="#b9b3a6" stroke-width="2" stroke-dasharray="4 3"/><text x="14" y="5" font-size="14" text-anchor="middle" fill="#9a9488">1</text><rect x="36" y="-6" width="118" height="12" rx="6" fill="#ebe7de"/></g><g transform="translate(300,148)"><circle cx="14" cy="0" r="14" fill="none" stroke="#b9b3a6" stroke-width="2" stroke-dasharray="4 3"/><text x="14" y="5" font-size="14" text-anchor="middle" fill="#9a9488">2</text><rect x="36" y="-6" width="118" height="12" rx="6" fill="#ebe7de"/></g><g transform="translate(300,200)"><circle cx="14" cy="0" r="14" fill="none" stroke="#b9b3a6" stroke-width="2" stroke-dasharray="4 3"/><text x="14" y="5" font-size="14" text-anchor="middle" fill="#9a9488">3</text><rect x="36" y="-6" width="118" height="12" rx="6" fill="#ebe7de"/></g><g transform="translate(300,252)"><circle cx="14" cy="0" r="14" fill="none" stroke="#b9b3a6" stroke-width="2" stroke-dasharray="4 3"/><text x="14" y="5" font-size="14" text-anchor="middle" fill="#9a9488">4</text><rect x="36" y="-6" width="118" height="12" rx="6" fill="#ebe7de"/></g>
+<text x="378" y="314" font-size="13" text-anchor="middle" fill="#8a8478">（選択肢は印刷されていません）</text>
+</svg>

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>JLPT 점수 계산기 — 득점 구분별 추정 점수·기준점·합격 플래너 | 모의고사랩</title>
+<meta name="description" content="JLPT N1·N2 득점 구분(言語知識·読解·聴解)별로 맞힌 개수를 넣으면 비공식 추정 점수와 기준점 19 미달 여부, 합격 판정을 보여 줘요. 목표 총점을 정하면 구분별로 최소 몇 문항을 맞혀야 하는지 거꾸로 계산해요.">
+<link rel="canonical" href="https://jaekune2.github.io/mocklab/jlpt/score">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="모의고사랩">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://jaekune2.github.io/mocklab/jlpt/score">
+<meta property="og:title" content="JLPT 점수 계산기 — 득점 구분별 추정 점수·기준점·합격 플래너 | 모의고사랩">
+<meta property="og:description" content="JLPT N1·N2 득점 구분(言語知識·読解·聴解)별로 맞힌 개수를 넣으면 비공식 추정 점수와 기준점 19 미달 여부, 합격 판정을 보여 줘요. 목표 총점을 정하면 구분별로 최소 몇 문항을 맞혀야 하는지 거꾸로 계산해요.">
+<meta property="og:image" content="https://jaekune2.github.io/mocklab/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="모의고사랩 — 실제 시험처럼 마음껏 푸는 모의고사">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="JLPT 점수 계산기 — 득점 구분별 추정 점수·기준점·합격 플래너 | 모의고사랩">
+<meta name="twitter:description" content="JLPT N1·N2 득점 구분(言語知識·読解·聴解)별로 맞힌 개수를 넣으면 비공식 추정 점수와 기준점 19 미달 여부, 합격 판정을 보여 줘요. 목표 총점을 정하면 구분별로 최소 몇 문항을 맞혀야 하는지 거꾸로 계산해요.">
+<meta name="theme-color" content="#F4F4EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111419" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="모의고사랩">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="모의고사랩">
+<meta name="format-detection" content="telephone=no">
+<meta name="google-adsense-account" content="ca-pub-5502039335259677">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5502039335259677" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="../assets/teps.css"><link rel="stylesheet" href="../assets/jlpt.css">
+<link rel="stylesheet" href="../assets/mobile.css">
+<script src="../assets/app.js" data-root="../" defer></script>
+<script src="../assets/nav.js" data-root="../" defer></script><!-- [ia-nav] 과목 전환·통합 검색·최근 본 --><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "모의고사 라이브러리", "item": "https://jaekune2.github.io/mocklab/exams"}, {"@type": "ListItem", "position": 2, "name": "JLPT(日本語能力試験)", "item": "https://jaekune2.github.io/mocklab/jlpt/"}, {"@type": "ListItem", "position": 3, "name": "점수 계산기", "item": "https://jaekune2.github.io/mocklab/jlpt/score"}]}</script>
+</head>
+
+<body>
+<header class="lab-nav" data-subject="jlpt">
+  <div class="lab-nav-in">
+    <button class="lab-back" type="button" aria-label="뒤로" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <a class="lab-brand" href="../index.html" aria-label="모의고사랩 홈"><span class="lab-brand-mark" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i></span><span class="lab-brand-t">모의고사랩</span></a>
+    <!-- [ia-nav] 과목 전환(시트) · 주요 메뉴 3개 · 검색 — tools/subjects.py + assets/nav.js (docs/IA.md) -->
+    <a class="lab-subj" href="../subjects.html" data-subj-open aria-haspopup="dialog" title="과목 바꾸기"><i class="lab-dot c-v" aria-hidden="true"></i><span class="lab-subj-n">JLPT</span><svg class="lab-subj-c" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 6.5 8 10l3.5-3.5"/></svg></a>
+    <nav class="lab-links" aria-label="주요 메뉴">
+      <a href="../exams.html" data-nav="exams">모의고사</a>
+      <a href="../jlpt/learn.html" data-nav="learn">학습</a>
+      <a href="../me.html" data-nav="me">내 학습</a>
+    </nav>
+    <a class="lab-search-btn" href="../search.html" data-search-open role="button" aria-label="검색 (단축키 /)"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.4 10.4l3.3 3.3"/></svg><span class="lab-search-ph">시험·레슨·단어 검색</span><kbd>/</kbd></a>
+    <!-- [/ia-nav] -->
+    <div class="lab-acct" id="lab-acct" hidden></div><!-- 계정 메뉴: assets/account.js가 백엔드(/api)가 있을 때만 채운다 -->
+  </div>
+</header>
+<nav class="lab-subnav" aria-label="JLPT 메뉴" data-subject="jlpt"><div class="lab-subnav-in"><a class="lab-subnav-t" href="../jlpt/index.html"><i class="lab-dot c-v" aria-hidden="true"></i>JLPT</a><div class="lab-subnav-l"><a href="../jlpt/index.html" data-sn="hub">개요</a><a href="../exams.html?subject=jlpt" data-sn="exams">모의고사<small>4</small></a><a href="../jlpt/learn.html" data-sn="learn">학습</a><a href="../practice/?exam=jlptn2" data-sn="practice">맞춤 연습</a></div></div></nav>
+
+<main class="tp-wrap ts-wrap jlc">
+  <nav class="tp-crumb" aria-label="위치"><a href="index.html">JLPT</a><span aria-hidden="true">/</span><span aria-current="page">점수 계산기</span></nav>
+  <div class="tp-eyebrow ts-eyebrow">추정 · 비공식</div>
+  <h1 class="tp-h1">JLPT 점수 계산기 · 합격 플래너</h1>
+  <p class="tp-lede">득점 구분(<span lang="ja">言語知識・読解・聴解</span>)별로 맞힌 개수를 넣으면 구분 점수(0–60)와 총점을 추정하고, <b>기준점 19점</b>에 못 미치는 구분이 있는지 알려 드려요. 공식 환산이 아니라 연습용 추정이에요.</p>
+
+  <div class="ts-calc">
+    <section class="ts-in" aria-labelledby="jlc-inh">
+      <h2 id="jlc-inh">맞힌 개수</h2>
+      <div class="jlc-lv" role="group" aria-label="레벨">
+        <button type="button" data-level="N1" aria-pressed="false">N1</button>
+        <button type="button" data-level="N2" aria-pressed="false">N2</button>
+      </div>
+      <div id="jlc-inputs" class="ts-fields"></div>
+      <div class="tp-row">
+        <button type="button" class="tp-btn sm" id="jlc-last" hidden><span>내 모의고사 결과 넣기</span></button>
+        <button type="button" class="tp-btn sm ghost" id="jlc-reset">모두 0으로</button>
+      </div>
+      <p class="tp-hint" id="jlc-last-note" hidden></p>
+    </section>
+    <section class="ts-out" id="jlc-out" aria-live="polite" aria-label="추정 점수"></section>
+  </div>
+
+  <section class="tp-sec ts-goal" id="goal" aria-labelledby="goalh">
+    <div class="tp-sec-h"><h2 id="goalh">합격 플래너 · 목표 점수</h2><span>이 브라우저에만 저장</span></div>
+    <p class="tp-hint">목표 총점과 시험일을 정하면, 찍기 보정 추정으로 목표에 닿는 데 필요한 <b>구분별 최소 정답 수</b>를 계산해요. 저장해 두면 모의고사 결과 화면과 학습 플랜에도 보여 드려요.</p>
+    <div class="ts-gform">
+      <div class="ts-presets" id="jlc-presets" role="group" aria-label="자주 정하는 목표"></div>
+      <label class="ts-gf"><span>목표 총점 <small>(0–180)</small></span><input id="goal-score" type="number" inputmode="numeric" min="1" max="180" step="1" placeholder="예: 100"></label>
+      <label class="ts-gf"><span>시험일</span><input id="goal-date" type="date"></label>
+      <div class="tp-row"><button type="button" class="tp-btn primary sm" id="goal-save">목표 저장</button><button type="button" class="tp-btn sm ghost" id="goal-clear">지우기</button></div>
+    </div>
+    <div class="jlc-dates" id="jlc-dates" role="group" aria-label="2026년 시험일"></div>
+    <p class="ts-gstate" id="goal-state"></p>
+    <p class="ts-gmsg" id="goal-msg" role="status"></p>
+    <div id="goal-combos"></div>
+  </section>
+
+  <section class="tp-sec" aria-labelledby="howh">
+    <div class="tp-sec-h"><h2 id="howh">이렇게 계산해요</h2><span>추정 규칙</span></div>
+    <ul class="tp-notes">
+      <li><span><b>찍기 보정 추정</b>(기본): 구분별 정답률에서 아무렇게나 골라도 맞힐 수 있는 몫(4지선다 25%, <span lang="ja">聴解</span>의 <span lang="ja">即時応答</span>은 3지선다라 33%)을 빼고, 남은 비율을 0–60에 맞춰 환산해요. 정답률이 찍기 몫 이하이면 0점이에요.</span></li>
+      <li><span><b>단순 비례</b>: 정답률 × 60. 모의고사 결과 화면에도 함께 나와요. 4지선다를 모두 찍어도 15점 안팎이 나와 기준점 19점에 거의 닿기 때문에, 낮은 점수대에서는 찍기 보정 추정을 보세요.</span></li>
+      <li><span>실제 JLPT 점수는 문항별 배점을 더한 것이 아니라 항목반응이론으로 맞춘 <b>척도 점수(尺度得点)</b>예요. 두 추정 모두 공식 환산이 아니고, 실제 점수와 다를 수 있어요.</span></li>
+      <li><span>합격 기준은 공식 기준 그대로예요. 총점이 N1 100점·N2 90점 이상이고, 세 구분 모두 19점 이상이어야 해요(jlpt.jp 「得点区分・合否判定」).</span></li>
+      <li><span>문항 수는 이 사이트 모의고사(공식 『問題例集』의 小問数 目安)를 따랐어요. N1 <span lang="ja">言語知識</span> 45 · <span lang="ja">読解</span> 26 · <span lang="ja">聴解</span> 30, N2 54 · 21 · 32.</span></li>
+    </ul>
+  </section>
+
+  <section class="tp-sec" aria-labelledby="nexth">
+    <div class="tp-sec-h"><h2 id="nexth">실제로 풀어 보기</h2></div>
+    <div class="tp-row"><a class="tp-btn primary" href="index.html">모의고사 고르기</a><a class="tp-btn" href="daily.html">매일 JLPT</a><a class="tp-btn" href="plan.html">학습 플랜</a><a class="tp-btn" href="lessons.html#/l/jlpt-overview">합격 기준 레슨</a></div>
+  </section>
+  
+</main>
+<footer class="lab-foot">
+  <div class="lab-foot-in">
+    <div class="lab-foot-brand"><span class="lab-brand-mark" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i></span>모의고사랩</div>
+    <div class="lab-foot-navs">
+    <nav aria-label="학습 자료">
+      <a href="../exams.html">모의고사 라이브러리</a>
+      <a href="../subjects.html">전체 과목</a><!-- [ia-nav] -->
+      
+      <a href="../teps/lessons.html">TEPS 레슨</a>
+      <a href="../teps/lectures.html">TEPS 영상 강의</a>
+      <a href="../teps/dictation.html">TEPS 청해 받아쓰기</a>
+      <a href="../teps/voca.html">TEPS VOCA</a>
+      <a href="../me.html">내 학습</a>
+    </nav>
+    <nav aria-label="사이트 정보">
+      <a href="../about.html">소개</a>
+      <a href="../contact.html">문의</a>
+      <a href="../terms.html">이용약관</a>
+      <a href="../privacy.html"><b>개인정보처리방침</b></a>
+    </nav>
+    </div>
+    <p class="lab-foot-note">모의고사랩의 모든 문항·지문·음성은 자체 제작한 연습용이며 실제 시험 문항이 아닙니다. TEPS는 서울대학교 TEPS관리위원회의 시험이며, 모의고사랩은 시험 주관 기관과 관계없는 비공식 연습 사이트입니다. 로그인하지 않으면 학습 기록은 이용자의 브라우저에만 저장됩니다. 커뮤니티 모의고사는 이용자가 만든 것으로, 운영자가 내용의 정확성을 확인하지 않습니다.</p>
+    <p class="lab-foot-copy">© 2026 모의고사랩</p>
+  </div>
+</footer>
+<script src="../assets/account.js" data-root="../" defer></script>
+<nav class="lab-tabbar" aria-label="빠른 이동"><a href="../index.html" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5h-5v5H5a1 1 0 0 1-1-1z"/></svg><span>홈</span></a><a href="../exams.html" data-tab="exams"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2"/><circle cx="9.5" cy="9" r="1.6"/><circle cx="14.5" cy="9" r="1.6"/><circle cx="9.5" cy="14.5" r="1.6"/><path d="M13 14.5h3"/></svg><span>시험</span></a><a href="../jlpt/learn.html" data-tab="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C6.5 4.3 9.3 4.4 12 6c2.7-1.6 5.5-1.7 8-.5V19c-2.5-1.2-5.3-1.1-8 .5-2.7-1.6-5.5-1.7-8-.5z"/><path d="M12 6v13.5"/></svg><span>학습</span></a><a href="../search.html" data-tab="search" data-search-open><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m15.5 15.5 4.5 4.5"/></svg><span>검색</span></a><a href="../me.html" data-tab="me"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><span>내 학습</span></a></nav>
+
+<script src="../assets/jlpt.js"></script>
+<script src="../assets/jlpt-calc.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+/* 계정 층 스타일 — account.js가 백엔드가 있을 때만 불러온다(정적 배포에서는 요청 0). 토큰은 site.css의 --lab-* */
+.lab-acct{position:relative;flex:none;display:flex;align-items:center;margin-left:4px}
+.lab-acct[hidden]{display:none}
+.lab-acct-login{font:600 13.5px/1 var(--lab-sans);color:var(--lab-paper);background:var(--lab-ink);border:0;border-radius:var(--lab-r-pill);padding:9px 14px;cursor:pointer;white-space:nowrap;min-height:36px}
+.lab-acct-login:hover{background:color-mix(in srgb,var(--lab-ink) 86%,var(--lab-accent))}
+.lab-acct-btn{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--lab-rule);background:var(--lab-paper);color:var(--lab-ink);border-radius:var(--lab-r-pill);padding:3px 11px 3px 3px;cursor:pointer;font:600 13px/1 var(--lab-mono);min-height:36px}
+.lab-acct-btn:hover{border-color:var(--lab-rule-strong)}
+.lab-acct-btn[aria-expanded="true"]{box-shadow:0 0 0 2px var(--lab-accent-soft)}
+.lab-av{--av:#1F3A68;display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--av);color:#fff;font:700 13px/1 var(--lab-sans);flex:none}
+.lab-av.lg{width:40px;height:40px;font-size:17px}
+.lab-av.sm{width:22px;height:22px;font-size:11px}
+.lab-acct-menu{position:absolute;right:0;top:calc(100% + 8px);width:min(280px,calc(100vw - 32px));background:var(--lab-paper);border:1px solid var(--lab-rule);border-radius:var(--lab-r-lg);box-shadow:var(--lab-shadow-float);padding:8px;z-index:60;font-family:var(--lab-sans);display:flex;flex-direction:column}
+.lab-acct-menu[hidden]{display:none}
+.lab-acct-who{display:flex;gap:10px;align-items:center;padding:8px 8px 10px}
+.lab-acct-who b{display:block;font-size:15px;color:var(--lab-ink)}
+.lab-acct-who small{display:block;font-size:12px;color:var(--lab-muted);margin-top:3px}
+.lab-acct-bal{display:flex;justify-content:space-between;align-items:baseline;margin:0 4px 6px;padding:10px 12px;border-radius:var(--lab-r);background:var(--lab-sunk);font-size:13px;color:var(--lab-muted)}
+.lab-acct-bal b{font:700 18px/1 var(--lab-mono);color:var(--lab-ink)}
+.lab-acct-menu a,.lab-acct-menu button{display:flex;align-items:center;min-height:40px;padding:0 12px;border-radius:var(--lab-r-sm);font-size:14px;color:var(--lab-ink);text-decoration:none;background:none;border:0;text-align:left;cursor:pointer;font-family:inherit}
+.lab-acct-menu a:hover,.lab-acct-menu button:hover:not([disabled]){background:color-mix(in srgb,var(--lab-ink) 6%,transparent)}
+.lab-acct-menu .lab-acct-attend{margin:0 4px 6px;justify-content:center;background:var(--lab-accent-soft);color:var(--lab-accent);font-weight:600}
+.lab-acct-menu .lab-acct-attend[disabled]{opacity:.65;cursor:default}
+.lab-acct-menu [data-acct="logout"]{color:var(--lab-warn);border-top:1px solid var(--lab-rule);border-radius:0 0 var(--lab-r-sm) var(--lab-r-sm);margin-top:4px}
+@media (max-width:420px){
+  html.has-acct .lab-brand{font-size:0;gap:0}
+  html.has-acct .lab-nav-in{gap:6px}
+  .lab-acct-pts{display:none}
+  .lab-acct-btn{padding:3px}
+  .lab-acct-login{padding:9px 11px;font-size:13px}
+}
+@media (max-width:360px){ html.has-acct .lab-links a{padding:6px 5px} }
+
+/* 로그인 시트 */
+.acct-sheet{position:fixed;inset:0;z-index:90;background:rgba(10,12,16,.45);display:grid;place-items:center;padding:16px;font-family:var(--lab-sans)}
+.acct-sheet[hidden]{display:none}
+html.acct-sheet-open{overflow:hidden}
+.acct-sheet-card{width:min(420px,100%);max-height:calc(100dvh - 32px);overflow:auto;background:var(--lab-paper);color:var(--lab-ink);border-radius:var(--lab-r-lg);box-shadow:var(--lab-shadow-float);border:1px solid var(--lab-rule)}
+.acct-sheet-h{display:flex;justify-content:space-between;align-items:center;padding:16px 16px 0 20px}
+.acct-sheet-h h2{margin:0;font-size:19px}
+.acct-x{width:40px;height:40px;border:0;background:none;color:var(--lab-muted);border-radius:var(--lab-r);cursor:pointer;display:grid;place-items:center}
+.acct-x svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
+.acct-sheet-b{padding:8px 20px 20px}
+.acct-why{margin:6px 0 16px;padding-left:18px;color:var(--lab-muted);font-size:14px;line-height:1.6}
+.acct-why b{color:var(--lab-ink)}
+.acct-reason{margin:0 0 6px;padding:10px 12px;border-radius:var(--lab-r);background:var(--lab-accent-soft);color:var(--lab-accent);font-size:14px}
+.acct-providers{display:flex;flex-direction:column;gap:10px;align-items:stretch}
+.acct-google{min-height:44px;display:flex;justify-content:center}
+.acct-loading,.acct-off{font-size:13px;color:var(--lab-muted);margin:0;text-align:center}
+.acct-kakao{min-height:44px;border-radius:var(--lab-r-pill);border:1px solid var(--lab-rule);background:#FEE500;color:#191600;font:600 14px var(--lab-sans);opacity:.55;cursor:not-allowed}
+.acct-kakao small{font-weight:500;margin-left:4px}
+.acct-dev{border:1px dashed var(--lab-rule-strong);border-radius:var(--lab-r);padding:10px 12px}
+.acct-dev label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
+.acct-dev label small{font-weight:400;color:var(--lab-muted)}
+.acct-dev div{display:flex;gap:8px}
+.acct-dev input{flex:1;min-width:0;font:16px var(--lab-sans);padding:8px 10px;border:1px solid var(--lab-rule-strong);border-radius:var(--lab-r-sm);background:var(--lab-ground);color:var(--lab-ink)}
+.acct-dev button{border:0;border-radius:var(--lab-r-sm);background:var(--lab-ink);color:var(--lab-paper);font:600 14px var(--lab-sans);padding:0 14px;min-height:40px;cursor:pointer}
+.acct-fine{font-size:12.5px;color:var(--lab-muted);line-height:1.6;margin:14px 0 0}
+.acct-fine a{color:inherit}
+.acct-err{margin:10px 0 0;padding:8px 10px;border-radius:var(--lab-r-sm);background:var(--lab-warn-soft);color:var(--lab-warn);font-size:13.5px}
+@media (max-width:560px){
+  .acct-sheet{place-items:end stretch;padding:0}
+  .acct-sheet-card{width:100%;border-radius:var(--lab-r-lg) var(--lab-r-lg) 0 0;padding-bottom:env(safe-area-inset-bottom,0px);max-height:92dvh}
+}
+
+/* 기록 올리기 묻기 */
+.acct-import{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:80;width:min(460px,calc(100vw - 32px));background:var(--lab-paper);color:var(--lab-ink);border:1px solid var(--lab-rule);border-radius:var(--lab-r-lg);box-shadow:var(--lab-shadow-float);padding:14px 16px;font:14px/1.55 var(--lab-sans)}
+.acct-import b{display:block;font-size:15px}
+.acct-import p{margin:6px 0 10px;color:var(--lab-muted);font-size:13.5px}
+.acct-import div{display:flex;flex-wrap:wrap;gap:8px}
+.acct-import button{min-height:40px;border-radius:var(--lab-r-pill);border:1px solid var(--lab-rule-strong);background:none;color:var(--lab-ink);padding:0 14px;font:600 13.5px var(--lab-sans);cursor:pointer}
+.acct-import button.go{background:var(--lab-ink);color:var(--lab-paper);border-color:var(--lab-ink)}
+@media (max-width:760px){ .acct-import{bottom:calc(72px + env(safe-area-inset-bottom,0px))} }

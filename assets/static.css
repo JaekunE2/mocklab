@@ -1,0 +1,147 @@
+/* 정적 글 페이지(레슨·강의·VOCA Day)와 안내 문서(소개·문의·약관·개인정보) — st-, doc- 접두어
+   teps.css · lessons.css 위에 얹어 쓴다(안내 문서는 site.css만으로도 동작). */
+.st-main{padding-top:clamp(20px,3vw,36px)}
+.st-page .tp-crumb{flex-wrap:wrap;row-gap:2px}
+.st-page .tp-crumb [aria-current]{color:var(--lab-ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:min(52ch,60vw)}
+.st-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.st-actions .tp-btn{min-height:42px}
+.st-dim{font:500 12px var(--lab-mono);color:var(--lab-muted);margin-left:2px}
+.st-actions .tp-btn.primary .st-dim{color:inherit;opacity:.75}
+.st-note{margin-top:14px}
+.st-opts .ls-opt{cursor:default}
+.st-opts .ls-opt:hover{background:none;border-color:transparent}
+.st-ans{margin-top:6px}
+
+/* 허브(목록 페이지 아래 정적 링크) */
+.st-hub{margin-top:40px;padding-top:24px;border-top:1px solid var(--lab-rule)}
+.st-hub-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 14px;margin-bottom:14px}
+.st-hub-h h2{margin:0;font-size:clamp(18px,2vw,21px);letter-spacing:-.02em}
+.st-hub-h span{font-size:12.5px;color:var(--lab-muted)}
+.st-hub-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px}
+.st-hub-col{background:var(--lab-paper);border:1px solid var(--lab-rule);border-radius:var(--lab-r-lg);padding:14px 16px;border-top:3px solid var(--c)}
+.st-hub-col h3{margin:0 0 8px;font-size:14.5px;display:flex;gap:8px;align-items:baseline}
+.st-hub-col h3 span{font:500 11px var(--lab-mono);color:var(--lab-faint);letter-spacing:.04em;text-transform:uppercase}
+.st-hub-col ol{margin:0;padding-left:18px;display:grid;gap:5px;font-size:14px;line-height:1.5}
+.st-hub-col li::marker{color:var(--lab-faint);font-size:12px}
+.st-hub a{color:var(--lab-ink);text-decoration:none;text-underline-offset:3px}
+.st-hub a:hover{text-decoration:underline;color:var(--lab-accent)}
+.st-hub-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:8px}
+.st-hub-list a{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:11px 14px;background:var(--lab-paper);border:1px solid var(--lab-rule);border-radius:var(--lab-r);font-size:14.5px;height:100%}
+.st-hub-list a:hover{border-color:var(--c);text-decoration:none}
+.st-hub-list small{font:12px var(--lab-mono);color:var(--lab-muted)}
+.st-k{font:600 11.5px var(--lab-sans);color:var(--c);min-width:2.6em}
+
+/* Day 띠 */
+.st-days{display:grid;gap:10px;margin-top:8px}
+.st-days-row{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:10px;align-items:start}
+.st-days-k{font:600 12px var(--lab-sans);color:var(--lab-muted);padding-top:7px}
+.st-days ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:5px}
+.st-days a,.st-days [aria-current]{display:grid;place-items:center;min-width:34px;height:34px;padding:0 6px;border-radius:var(--lab-r-sm);border:1px solid var(--lab-rule);background:var(--lab-paper);font:500 13px var(--lab-mono);color:var(--lab-ink);text-decoration:none}
+.st-days a:hover{border-color:var(--lab-accent);color:var(--lab-accent);text-decoration:none}
+.st-days [aria-current]{background:var(--lab-ink);border-color:var(--lab-ink);color:var(--lab-ground)}
+.st-voca .st-days{margin-top:28px;padding-top:20px;border-top:1px solid var(--lab-rule)}
+
+/* VOCA Day 단어표 */
+.st-voca{max-width:1000px;margin:0 auto}
+.st-head{margin:14px 0 22px}
+.st-vt-wrap{background:var(--lab-paper);border:1px solid var(--lab-rule);border-radius:var(--lab-r-lg);overflow:hidden}
+.st-vt{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.55}
+.st-vt thead th{text-align:left;font:600 12px var(--lab-sans);color:var(--lab-muted);background:var(--lab-sunk);padding:9px 12px;border-bottom:1px solid var(--lab-rule)}
+.st-vt td,.st-vt tbody th{padding:11px 12px;border-bottom:1px solid var(--lab-rule);vertical-align:top;text-align:left;font-weight:400}
+.st-vt tbody tr:last-child>*{border-bottom:0}
+.st-vt small{display:block;color:var(--lab-muted);font-size:12.5px;margin-top:2px}
+.st-no{font:12px var(--lab-mono);color:var(--lab-faint);width:2.5em}
+.st-w{width:18%}
+.st-w span{font:600 15.5px var(--lab-sans);color:var(--lab-ink);overflow-wrap:anywhere}
+.st-ko{width:30%}
+.st-tip{color:var(--lab-sec-v)!important}
+.st-ex span{font-family:var(--lab-serif);font-size:15px}
+@media (max-width:720px){
+  .st-vt thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .st-vt,.st-vt tbody,.st-vt tr,.st-vt td,.st-vt tbody th{display:block;width:auto}
+  .st-vt tr{display:grid;grid-template-columns:2.2em minmax(0,1fr);padding:12px 14px;border-bottom:1px solid var(--lab-rule);gap:2px 4px}
+  .st-vt tbody tr:last-child{border-bottom:0}
+  .st-vt td,.st-vt tbody th{padding:0;border:0}
+  .st-no{grid-row:span 3;padding-top:3px!important}
+  .st-ex{margin-top:6px}
+}
+
+/* 강의 원고 */
+.st-lec .lp-head{margin-bottom:14px}
+.st-lede{margin:10px 0 0;color:var(--lab-muted);max-width:70ch;font-size:15.5px;line-height:1.7}
+.st-ai{margin-top:12px;max-width:none}
+.st-prac{max-width:none}
+.st-transcript{margin-top:40px;max-width:760px}
+.st-scene{padding:16px 0 6px;border-top:1px solid var(--lab-rule)}
+.st-scene h3{margin:0 0 10px;font-size:16px;letter-spacing:-.01em;display:flex;gap:10px;align-items:baseline}
+.st-n{font:600 12px var(--lab-mono);color:var(--c)}
+.st-t{margin-left:auto;font:12px var(--lab-mono);color:var(--lab-faint);font-weight:400}
+.st-scene p{margin:0 0 8px;font-size:15px;line-height:1.8}
+.st-scene p.st-en{font-family:var(--lab-serif);font-size:15.5px;padding-left:12px;border-left:2px solid var(--c);color:var(--lab-ink)}
+.st-lq{margin:12px 0 8px}
+
+/* 안내 문서 */
+.doc{max-width:720px;margin:0 auto;padding-inline:16px;padding-block:clamp(40px,6vw,72px) 0;font-size:15.5px;line-height:1.8}
+.doc,.doc *{box-sizing:border-box}
+.doc-eyebrow{display:inline-flex;align-items:center;gap:8px;font:500 12.5px var(--lab-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--lab-muted)}
+.doc-eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--lab-omr);box-shadow:0 0 0 3px var(--lab-omr-soft)}
+.doc h1{font-size:clamp(30px,4.6vw,44px);line-height:1.15;margin:12px 0 14px;letter-spacing:-.03em}
+.doc h2{font-size:18px;margin:44px 0 10px;padding-top:20px;border-top:1px solid var(--lab-rule);letter-spacing:-.015em}
+.doc h3{font-size:15.5px;margin:22px 0 6px}
+.doc > p:first-of-type{font-size:clamp(16px,1.7vw,18px);color:var(--lab-muted)}
+.doc p,.doc li{max-width:68ch}
+.doc .meta{color:var(--lab-muted);font:13px var(--lab-mono);margin:0}
+.doc ul{padding:0;list-style:none;display:grid;gap:10px}
+.doc ul li{display:grid;grid-template-columns:14px 1fr;gap:8px}
+.doc ul li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--lab-omr);margin-top:11px}
+.doc ol{padding-left:22px;display:grid;gap:6px}
+.doc a{color:var(--lab-accent);text-underline-offset:3px;text-decoration-thickness:1px;overflow-wrap:anywhere}
+.doc a:hover{text-decoration-thickness:2px}
+.doc-table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.6;margin:8px 0}
+.doc-table th,.doc-table td{border:1px solid var(--lab-rule);padding:8px 10px;text-align:left;vertical-align:top}
+.doc-table th{background:var(--lab-sunk);font-weight:600;font-size:13px}
+.doc-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.doc-card{background:var(--lab-paper);border:1px solid var(--lab-rule);border-radius:var(--lab-r-lg);padding:18px 20px;margin:16px 0}
+.doc-card p{margin:4px 0}
+.doc-card .big{font-size:18px;font-weight:600}
+.st-todo{display:inline-block;background:var(--lab-warn-soft);color:var(--lab-warn);border-radius:var(--lab-r-xs);padding:0 6px;font-size:.92em}
+.st-draft{max-width:720px;margin:20px auto 0;padding:10px 14px;border:1px dashed var(--lab-warn);border-radius:var(--lab-r);background:var(--lab-warn-soft);color:var(--lab-warn);font-size:13.5px}
+.st-draft code{font-family:var(--lab-mono);font-size:12.5px}
+.doc-404{text-align:left}
+.doc-404 .code{font:600 clamp(56px,10vw,96px)/1 var(--lab-mono);letter-spacing:-.04em;color:var(--lab-omr)}
+.doc-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.doc-links a{display:inline-flex;align-items:center;padding:9px 14px;border:1px solid var(--lab-rule-strong);border-radius:var(--lab-r);background:var(--lab-paper);color:var(--lab-ink);text-decoration:none;font-size:14px}
+.doc-links a:hover{border-color:var(--lab-ink)}
+.doc-links a.primary{background:var(--lab-ink);color:var(--lab-ground);border-color:var(--lab-ink)}
+body.doc-body{margin:0;background:var(--lab-ground);color:var(--lab-ink);font-family:var(--lab-sans);font-size:15.5px;line-height:1.8;-webkit-font-smoothing:antialiased}
+.st-about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.st-about-grid>div{background:var(--lab-paper);border:1px solid var(--lab-rule);border-radius:var(--lab-r-lg);padding:16px 18px}
+.st-about-grid h3{margin:0 0 6px;font-size:15px;letter-spacing:-.01em}
+.st-about-grid p{margin:0;font-size:14px;line-height:1.75;color:var(--lab-muted)}
+.st-about + .st-hub{margin-top:28px}
+
+/* 추가 단어장 Day 페이지·허브 (VOCA, 2026-10-02) */
+.st-pnote{max-width:72ch;background:var(--lab-accent-soft);border-radius:var(--lab-r);padding:10px 14px;margin:10px 0 0}
+.st-pnote b{font-family:var(--lab-serif);color:var(--lab-accent);margin-right:6px}
+.st-resp b{font:600 11px var(--lab-mono);color:var(--lab-sec-l);margin-right:4px}
+.st-vt tr.st-pair1>*{border-top:2px solid var(--lab-rule-strong)}
+.st-decks{display:grid;gap:22px}
+.st-deck h3{margin:0 0 4px;font-size:16px;letter-spacing:-.015em}
+.st-deck h3 small{font:500 12.5px var(--lab-sans);color:var(--lab-muted);margin-left:6px}
+.st-deck .tp-hint{margin:0 0 6px}
+
+/* [kh-deck] 한국사 카드 Day 표: # · 항목 · 구분 · 시기 · 설명 */
+.st-vt-kh .st-w{width:22%}
+.st-vt-kh .st-w span{word-break:keep-all}
+.st-vt-kh .st-pos{width:9%;font-size:13px;color:var(--lab-muted);white-space:nowrap}
+.st-vt-kh .st-yr{width:12%;font:500 13.5px var(--lab-mono);white-space:nowrap}
+.st-vt-kh .st-ko{width:auto;word-break:keep-all}
+@media (max-width:720px){
+  .st-vt-kh tr{grid-template-columns:2.2em auto minmax(0,1fr)}
+  .st-vt-kh .st-no{grid-row:span 3}
+  .st-vt-kh .st-w{grid-column:2 / -1;width:auto}
+  .st-vt-kh .st-pos,.st-vt-kh .st-yr{width:auto;align-self:baseline}
+  .st-vt-kh .st-pos::after{content:" ·";color:var(--lab-faint)}
+  .st-vt-kh .st-ko{grid-column:2 / -1;margin-top:4px}
+}
+/* [/kh-deck] */

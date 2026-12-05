@@ -1,0 +1,389 @@
+{
+ "schema": "mocklab-exam/1",
+ "id": "m1",
+ "exam": "ejum1",
+ "exam_name": "EJU 数学 コース1",
+ "title": "EJU 数学 コース1 모의고사 제1회",
+ "lang": "ja",
+ "letters": "1234",
+ "timing": {
+  "mode": "total",
+  "minutes": 80
+ },
+ "scoring": {
+  "type": "estimate-eju",
+  "scaled": [
+   {
+    "sec": "M",
+    "max": 200,
+    "name": "数学"
+   }
+  ],
+  "range": "0–200"
+ },
+ "notice": "解答記号 A, B, C …의 기호 하나에 ㊀(−)·⓪–⑨ 중 하나를 마킹해요. 분수는 기약분수로 부호는 분자에, 근호 안은 가장 작은 자연수로, 분모는 유리화해서 답해요(2018년 문제지 규칙). 같은 기호가 다시 나오면 같은 답이에요.",
+ "result_note": "점수는 묶음(공식 해답처럼 함께 맞아야 하는 칸)별 배점의 합이에요(100점 만점, 모의고사랩 배점). 추정 환산은 정답률을 0–200에 비례로 옮긴 비공식 참고값이에요.",
+ "sections": [
+  {
+   "id": "M",
+   "name": "数学 コース1",
+   "en": "",
+   "color": "g",
+   "minutes": 80,
+   "desc": "I·II(各 問1·問2) · III · IV",
+   "parts": [
+    {
+     "label": "I",
+     "directions": "",
+     "items": [
+      {
+       "n": 1,
+       "no": "I-1",
+       "label": "問1",
+       "type": "digits",
+       "tag": "2次関数",
+       "level": 2,
+       "body": "$a$ を定数とし，2次関数\n$$y = x^2 - 2(a+1)x + 3a^2 - 2a + 1 \\quad \\cdots\\cdots ①$$\nを考える。\n\n(1) ① のグラフの頂点の座標は\n$$\\left(a + \\bx{A},\\ \\bx{B}a^2 - \\bx{C}a\\right)$$\nである。$a$ がすべての実数値をとって変化するとき，頂点の $y$ 座標は $a = \\bx{D}$ のとき最小値 $\\bx{EF}$ をとる。\n\n(2) $0 \\leqq x \\leqq 2$ における ① の最小値を $m$ とする。\n$-1 \\leqq a \\leqq 1$ のとき，$m = \\bx{B}a^2 - \\bx{C}a$ である。\n$a > 1$ のとき，$m = \\bx{G}a^2 - \\bx{H}a + 1$ である。\nまた，$a < -1$ のとき，$m = 3a^2 - 2a + 1$ である。\nよって，$m = -1$ となる $a$ の値は，小さい順に\n$$a = \\frac{\\bx{I} - \\sqrt{\\bx{J}}}{\\bx{K}},\\quad \\frac{\\bx{L} + \\sqrt{\\bx{M}}}{\\bx{N}}$$\nである。",
+       "blanks": {
+        "A": "1",
+        "B": "2",
+        "C": "4",
+        "D": "1",
+        "E": "-",
+        "F": "2",
+        "G": "3",
+        "H": "6",
+        "I": "2",
+        "J": "2",
+        "K": "2",
+        "L": "3",
+        "M": "3",
+        "N": "3"
+       },
+       "groups": [
+        [
+         "ABC",
+         2
+        ],
+        [
+         "DEF",
+         2
+        ],
+        [
+         "GH",
+         2
+        ],
+        [
+         "IJKLMN",
+         2
+        ]
+       ],
+       "pts": 8,
+       "e": "(1) 완전제곱(平方完成): $y = \\{x-(a+1)\\}^2 + 3a^2-2a+1-(a+1)^2 = \\{x-(a+1)\\}^2 + 2a^2-4a$.\n따라서 꼭짓점(頂点)은 $(a+1,\\ 2a^2-4a)$ → A=1, B=2, C=4.\n꼭짓점의 $y$좌표 $2a^2-4a = 2(a-1)^2-2$ 이므로 $a=1$ 일 때 최솟값 $-2$ → D=1, EF=−2.\n\n(2) 축(軸) $x=a+1$ 의 위치에 따라 경우를 나눈다.\n- $0\\leqq a+1\\leqq 2$, 즉 $-1\\leqq a\\leqq1$: 축이 구간 안 → $m = 2a^2-4a$.\n- $a+1>2$, 즉 $a>1$: 구간에서 감소 → $m=f(2)=4-4(a+1)+3a^2-2a+1 = 3a^2-6a+1$ → G=3, H=6.\n- $a<-1$: 구간에서 증가 → $m=f(0)=3a^2-2a+1$.\n\n$m=-1$ 풀기:\n- $-1\\leqq a\\leqq1$: $2a^2-4a+1=0 \\Rightarrow a=\\dfrac{2\\pm\\sqrt2}{2}$. 범위 안은 $\\dfrac{2-\\sqrt2}{2}\\ (\\approx0.29)$.\n- $a>1$: $3a^2-6a+2=0 \\Rightarrow a=\\dfrac{3\\pm\\sqrt3}{3}$. 범위 안은 $\\dfrac{3+\\sqrt3}{3}\\ (\\approx1.58)$.\n- $a<-1$: $3a^2-2a+2=0$ 의 판별식 $4-24<0$ → 해 없음.\n따라서 $a=\\dfrac{2-\\sqrt2}{2},\\ \\dfrac{3+\\sqrt3}{3}$ → IJK=2,2,2 / LMN=3,3,3."
+      },
+      {
+       "n": 2,
+       "no": "I-2",
+       "label": "問2",
+       "type": "digits",
+       "tag": "数と式・集合と命題",
+       "level": 2,
+       "body": "(1) $x = \\dfrac{2}{\\sqrt5 - \\sqrt3}$，$y = \\dfrac{2}{\\sqrt5 + \\sqrt3}$ とする。このとき\n$$x + y = \\bx{O}\\sqrt{\\bx{P}},\\qquad xy = \\bx{Q}$$\nであるから，\n$$x^2 + y^2 = \\bx{RS},\\qquad x^3 + y^3 = \\bx{TU}\\sqrt{\\bx{V}}$$\nである。\n\n(2) 次の [W]，[X]，[Y] に当てはまるものを，下の ⓪～③ の中から一つずつ選びなさい。ただし，同じものを繰り返し選んでもよい。\n\n(i) 実数 $x$ について，「$x^2 - 3x + 2 < 0$」は「$|x - 1| < 2$」であるための [W]。\n\n(ii) 実数 $x,\\ y$ について，「$x + y$ と $xy$ がともに有理数である」は「$x$ と $y$ がともに有理数である」ための [X]。\n\n(iii) 実数 $x,\\ y$ について，「$xy \\geqq 0$」は「$x \\geqq 0$」であるための [Y]。\n\n⓪ 必要十分条件である\n① 必要条件であるが，十分条件ではない\n② 十分条件であるが，必要条件ではない\n③ 必要条件でも十分条件でもない",
+       "blanks": {
+        "O": "2",
+        "P": "5",
+        "Q": "2",
+        "R": "1",
+        "S": "6",
+        "T": "2",
+        "U": "8",
+        "V": "5",
+        "W": "2",
+        "X": "1",
+        "Y": "3"
+       },
+       "groups": [
+        [
+         "OPQ",
+         2
+        ],
+        [
+         "RS",
+         2
+        ],
+        [
+         "TUV",
+         2
+        ],
+        [
+         "W",
+         2
+        ],
+        [
+         "X",
+         2
+        ],
+        [
+         "Y",
+         2
+        ]
+       ],
+       "pts": 12,
+       "e": "(1) 분모를 유리화(有理化)하면 $x=\\dfrac{2(\\sqrt5+\\sqrt3)}{5-3}=\\sqrt5+\\sqrt3$, $y=\\sqrt5-\\sqrt3$.\n$x+y=2\\sqrt5$ (O=2, P=5), $xy=5-3=2$ (Q=2).\n$x^2+y^2=(x+y)^2-2xy=20-4=16$ → RS=16.\n$x^3+y^3=(x+y)^3-3xy(x+y)=40\\sqrt5-12\\sqrt5=28\\sqrt5$ → TU=28, V=5.\n\n(2) 「p は q であるための ○○条件」: p⇒q 이면 p는 충분조건(十分条件), q⇒p 이면 p는 필요조건(必要条件).\n(i) $x^2-3x+2<0 \\iff 1<x<2$, $|x-1|<2 \\iff -1<x<3$. $(1,2)\\subset(-1,3)$ 이므로 p⇒q 참, 역은 거짓(반례 $x=0$). → 충분조건이지만 필요조건 아님 → W=②.\n(ii) $x,y$ 가 유리수면 $x+y$, $xy$ 도 유리수 → q⇒p 참. 역은 거짓: $x=1+\\sqrt2,\\ y=1-\\sqrt2$ 는 $x+y=2$, $xy=-1$ 이 유리수지만 $x,y$ 는 무리수. → 필요조건이지만 충분조건 아님 → X=①.\n(iii) $xy\\geqq0 \\Rightarrow x\\geqq0$ 은 거짓(반례 $x=y=-1$), $x\\geqq0\\Rightarrow xy\\geqq0$ 도 거짓(반례 $x=1,y=-1$). → 둘 다 아님 → Y=③."
+      }
+     ]
+    },
+    {
+     "label": "II",
+     "directions": "",
+     "items": [
+      {
+       "n": 3,
+       "no": "II-1",
+       "label": "問1",
+       "type": "digits",
+       "tag": "図形と計量",
+       "level": 2,
+       "body": "$\\triangle ABC$ において，$AB = 3$，$CA = 5$，$\\angle BAC = 120^\\circ$ とする。\n\nこのとき，$BC = \\bx{A}$ であり，$\\triangle ABC$ の面積は\n$$\\frac{\\bx{BC}\\sqrt{\\bx{D}}}{\\bx{E}}$$\nである。また，$\\triangle ABC$ の外接円の半径は\n$$\\frac{\\bx{F}\\sqrt{\\bx{G}}}{\\bx{H}}$$\nであり，\n$$\\cos\\angle ABC = \\frac{\\bx{IJ}}{\\bx{KL}}$$\nである。\n\nさらに，$\\angle BAC$ の二等分線と辺 $BC$ の交点を $D$ とすると，\n$$AD = \\frac{\\bx{MN}}{\\bx{O}}$$\nである。",
+       "blanks": {
+        "A": "7",
+        "B": "1",
+        "C": "5",
+        "D": "3",
+        "E": "4",
+        "F": "7",
+        "G": "3",
+        "H": "3",
+        "I": "1",
+        "J": "1",
+        "K": "1",
+        "L": "4",
+        "M": "1",
+        "N": "5",
+        "O": "8"
+       },
+       "groups": [
+        [
+         "A",
+         2
+        ],
+        [
+         "BCDE",
+         2
+        ],
+        [
+         "FGH",
+         2
+        ],
+        [
+         "IJKL",
+         2
+        ],
+        [
+         "MNO",
+         2
+        ]
+       ],
+       "pts": 10,
+       "e": "코사인법칙(余弦定理): $BC^2=3^2+5^2-2\\cdot3\\cdot5\\cos120^\\circ=9+25+15=49$ → $BC=7$ (A=7).\n넓이(面積): $\\dfrac12\\cdot3\\cdot5\\sin120^\\circ=\\dfrac12\\cdot15\\cdot\\dfrac{\\sqrt3}{2}=\\dfrac{15\\sqrt3}{4}$ → B=1, C=5, D=3, E=4.\n사인법칙(正弦定理): $2R=\\dfrac{BC}{\\sin120^\\circ}=\\dfrac{7}{\\sqrt3/2}=\\dfrac{14}{\\sqrt3}$ → $R=\\dfrac{7}{\\sqrt3}=\\dfrac{7\\sqrt3}{3}$ (분모 유리화) → F=7, G=3, H=3.\n$\\cos\\angle ABC=\\dfrac{AB^2+BC^2-CA^2}{2\\cdot AB\\cdot BC}=\\dfrac{9+49-25}{42}=\\dfrac{33}{42}=\\dfrac{11}{14}$ → IJ=11, KL=14.\n각의 이등분선: $\\triangle ABD+\\triangle ADC=\\triangle ABC$ 에서 $\\dfrac12\\cdot3\\cdot AD\\sin60^\\circ+\\dfrac12\\cdot5\\cdot AD\\sin60^\\circ=\\dfrac{15\\sqrt3}{4}$\n→ $\\dfrac{8\\sqrt3}{4}AD=\\dfrac{15\\sqrt3}{4}$ → $AD=\\dfrac{15}{8}$ → MN=15, O=8."
+      },
+      {
+       "n": 4,
+       "no": "II-2",
+       "label": "問2",
+       "type": "digits",
+       "tag": "場合の数と確率",
+       "level": 3,
+       "body": "袋 X には赤玉 3 個と白玉 2 個，袋 Y には赤玉 1 個と白玉 4 個が入っている。さいころを 1 回投げ，1 または 2 の目が出たら袋 X を，それ以外の目が出たら袋 Y を選ぶ。\n\n(1) 選んだ袋から玉を 1 個取り出すとき，それが赤玉である確率は $\\dfrac{\\bx{P}}{\\bx{Q}}$ である。また，取り出した玉が赤玉であったとき，選んだ袋が袋 X である条件付き確率は $\\dfrac{\\bx{R}}{\\bx{S}}$ である。\n\n(2) (1) とは別に，さいころを 1 回投げて袋を選び，その袋から玉を 2 個同時に取り出し，取り出した赤玉の個数を $N$ とする。\n$N = 1$ となる確率は $\\dfrac{\\bx{T}}{\\bx{UV}}$ であり，$N = 1$ であったとき，選んだ袋が袋 X である条件付き確率は $\\dfrac{\\bx{W}}{\\bx{X}}$ である。\nまた，$N$ の期待値は $\\dfrac{\\bx{Y}}{\\bx{Z}}$ である。",
+       "blanks": {
+        "P": "1",
+        "Q": "3",
+        "R": "3",
+        "S": "5",
+        "T": "7",
+        "U": "1",
+        "V": "5",
+        "W": "3",
+        "X": "7",
+        "Y": "2",
+        "Z": "3"
+       },
+       "groups": [
+        [
+         "PQ",
+         2
+        ],
+        [
+         "RS",
+         2
+        ],
+        [
+         "TUV",
+         2
+        ],
+        [
+         "WX",
+         2
+        ],
+        [
+         "YZ",
+         2
+        ]
+       ],
+       "pts": 10,
+       "e": "袋 X 를 고를 확률 $\\dfrac13$, 袋 Y 는 $\\dfrac23$.\n(1) $P(\\text{赤})=\\dfrac13\\cdot\\dfrac35+\\dfrac23\\cdot\\dfrac15=\\dfrac{3}{15}+\\dfrac{2}{15}=\\dfrac13$ → P=1, Q=3.\n조건부확률(条件付き確率): $P_{\\text{赤}}(X)=\\dfrac{3/15}{5/15}=\\dfrac35$ → R=3, S=5.\n\n(2) 2개를 동시에 꺼내는 방법은 ${}_5\\mathrm{C}_2=10$ 가지.\n袋 X: $N=1$ 은 $3\\cdot2=6$ 가지 → $\\dfrac{6}{10}$. 袋 Y: $1\\cdot4=4$ 가지 → $\\dfrac{4}{10}$.\n$P(N=1)=\\dfrac13\\cdot\\dfrac{6}{10}+\\dfrac23\\cdot\\dfrac{4}{10}=\\dfrac{6}{30}+\\dfrac{8}{30}=\\dfrac{7}{15}$ → T=7, UV=15.\n$P_{N=1}(X)=\\dfrac{6/30}{14/30}=\\dfrac37$ → W=3, X=7.\n기댓값(期待値): 袋 X 에서 $E=2\\cdot\\dfrac35=\\dfrac65$ (또는 $0\\cdot\\frac1{10}+1\\cdot\\frac6{10}+2\\cdot\\frac3{10}$), 袋 Y 에서 $E=1\\cdot\\dfrac4{10}=\\dfrac25$.\n$E[N]=\\dfrac13\\cdot\\dfrac65+\\dfrac23\\cdot\\dfrac25=\\dfrac{6}{15}+\\dfrac{4}{15}=\\dfrac23$ → Y=2, Z=3."
+      }
+     ]
+    },
+    {
+     "label": "III",
+     "directions": "",
+     "items": [
+      {
+       "n": 5,
+       "no": "III",
+       "label": "III",
+       "type": "digits",
+       "tag": "整数の性質",
+       "level": 3,
+       "body": "(1) 437 と 323 の最大公約数は $\\bx{AB}$ である。\n\n(2) 方程式\n$$437x - 323y = 38 \\quad \\cdots\\cdots ①$$\nを満たす整数 $x,\\ y$ を考える。① の両辺を $\\bx{AB}$ で割ると $23x - 17y = 2$ となる。\n$23 \\cdot 3 - 17 \\cdot 4 = 1$ であることを用いると，① の整数解はすべて，$k$ を整数として\n$$x = 17k + \\bx{C},\\qquad y = 23k + \\bx{D}$$\nと表される。ただし，$0 \\leqq \\bx{C} < 17$ とする。\n① の整数解のうち，$x$ と $y$ がともに負であるもののうち，$x$ が最大であるものは\n$$x = \\bx{EFG},\\qquad y = \\bx{HIJ}$$\nである。\n\n(3) 437 を 5 進法で表すと $\\bx{KLMN}_{(5)}$ である。また，2 進法で表された数 $1011.01_{(2)}$ を 10 進法の既約分数で表すと $\\dfrac{\\bx{OP}}{\\bx{Q}}$ である。\n\n(4) 1 以上 437 以下の整数のうち，437 と互いに素であるものの個数は $\\bx{RST}$ である。",
+       "blanks": {
+        "A": "1",
+        "B": "9",
+        "C": "6",
+        "D": "8",
+        "E": "-",
+        "F": "1",
+        "G": "1",
+        "H": "-",
+        "I": "1",
+        "J": "5",
+        "K": "3",
+        "L": "2",
+        "M": "2",
+        "N": "2",
+        "O": "4",
+        "P": "5",
+        "Q": "4",
+        "R": "3",
+        "S": "9",
+        "T": "6"
+       },
+       "groups": [
+        [
+         "AB",
+         3
+        ],
+        [
+         "CD",
+         5
+        ],
+        [
+         "EFGHIJ",
+         6
+        ],
+        [
+         "KLMN",
+         5
+        ],
+        [
+         "OPQ",
+         5
+        ],
+        [
+         "RST",
+         6
+        ]
+       ],
+       "pts": 30,
+       "e": "(1) 유클리드 호제법(ユークリッドの互除法): $437=323\\cdot1+114$, $323=114\\cdot2+95$, $114=95\\cdot1+19$, $95=19\\cdot5$. → 최대공약수 19 → AB=19.\n(실제로 $437=19\\cdot23$, $323=17\\cdot19$.)\n\n(2) ① 을 19로 나누면 $23x-17y=2$. $23\\cdot3-17\\cdot4=1$ 의 양변에 2를 곱하면 $23\\cdot6-17\\cdot8=2$.\n빼면 $23(x-6)=17(y-8)$. 23과 17은 서로소(互いに素)이므로 $x-6=17k$, $y-8=23k$.\n→ $x=17k+6$, $y=23k+8$ (C=6, D=8; $0\\leqq6<17$ 만족).\n$x<0 \\iff 17k+6<0 \\iff k\\leqq-1$, $y<0 \\iff 23k+8<0 \\iff k\\leqq-1$. $x$ 는 $k$ 에 대해 증가하므로 최대는 $k=-1$: $x=-11$, $y=-15$ → EFG=−11, HIJ=−15.\n\n(3) $437=5\\cdot87+2$, $87=5\\cdot17+2$, $17=5\\cdot3+2$, $3$ → 아래에서부터 읽으면 $3222_{(5)}$ (검산 $3\\cdot125+2\\cdot25+2\\cdot5+2=437$) → KLMN=3222.\n$1011.01_{(2)}=8+2+1+\\dfrac14=\\dfrac{45}{4}$ → OP=45, Q=4.\n\n(4) $437=19\\cdot23$. 19의 배수 23개, 23의 배수 19개, 437의 배수 1개 → 서로소가 아닌 수 $23+19-1=41$개.\n$437-41=396$ → RST=396. (오일러 함수: $18\\cdot22=396$)"
+      }
+     ]
+    },
+    {
+     "label": "IV",
+     "directions": "",
+     "items": [
+      {
+       "n": 6,
+       "no": "IV",
+       "label": "IV",
+       "type": "digits",
+       "tag": "図形の性質",
+       "level": 3,
+       "body": "$\\triangle ABC$ において，辺 $AB$ を $2:1$ に内分する点を $D$，辺 $AC$ を $1:3$ に内分する点を $E$ とし，線分 $BE$ と線分 $CD$ の交点を $P$ とする。また，直線 $AP$ と辺 $BC$ の交点を $F$ とする。\n\n(1) メネラウスの定理により\n$$BP : PE = \\bx{A} : \\bx{B},\\qquad CP : PD = \\bx{C} : \\bx{D}$$\nであり，チェバの定理により $BF : FC = \\bx{E} : \\bx{F}$ である。\nまた，$\\triangle PBC$ の面積は $\\triangle ABC$ の面積の $\\dfrac{\\bx{G}}{\\bx{HI}}$ 倍である。\n\n(2) 以下，$AB = 6$，$AC = 8$ とする。\n3 点 $B,\\ C,\\ D$ を通る円を $O$ とし，円 $O$ と直線 $AC$ の交点のうち $C$ でないものを $G$ とすると，$AG = \\bx{J}$ であり，$EG = \\bx{K}$ である。\nまた，点 $A$ から円 $O$ に引いた接線の長さは $\\bx{L}\\sqrt{\\bx{M}}$ である。\n\n(3) さらに $BC = 11$ とする。このとき\n$$\\cos\\angle BAC = \\frac{\\bx{NO}}{\\bx{PQ}}$$\nであるから，$\\angle BAC$ は [R]。[R] に当てはまるものを，次の ⓪～② の中から一つ選びなさい。\n\n⓪ 鋭角である　① 直角である　② 鈍角である\n\nまた，$\\triangle PBC$ の面積は\n$$\\frac{\\bx{S}\\sqrt{\\bx{TU}}}{\\bx{V}}$$\nである。",
+       "blanks": {
+        "A": "2",
+        "B": "3",
+        "C": "9",
+        "D": "1",
+        "E": "1",
+        "F": "6",
+        "G": "3",
+        "H": "1",
+        "I": "0",
+        "J": "3",
+        "K": "1",
+        "L": "2",
+        "M": "6",
+        "N": "-",
+        "O": "7",
+        "P": "3",
+        "Q": "2",
+        "R": "2",
+        "S": "9",
+        "T": "3",
+        "U": "9",
+        "V": "8"
+       },
+       "groups": [
+        [
+         "AB",
+         3
+        ],
+        [
+         "CD",
+         3
+        ],
+        [
+         "EF",
+         3
+        ],
+        [
+         "GHI",
+         3
+        ],
+        [
+         "J",
+         3
+        ],
+        [
+         "K",
+         2
+        ],
+        [
+         "LM",
+         3
+        ],
+        [
+         "NOPQ",
+         3
+        ],
+        [
+         "R",
+         3
+        ],
+        [
+         "STUV",
+         4
+        ]
+       ],
+       "pts": 30,
+       "e": "(1) $\\triangle ABE$ 와 직선 $DC$ 에 메넬라우스 정리(メネラウスの定理):\n$\\dfrac{AD}{DB}\\cdot\\dfrac{BP}{PE}\\cdot\\dfrac{EC}{CA}=1 \\Rightarrow \\dfrac21\\cdot\\dfrac{BP}{PE}\\cdot\\dfrac34=1 \\Rightarrow \\dfrac{BP}{PE}=\\dfrac23$ → $BP:PE=2:3$.\n$\\triangle ACD$ 와 직선 $BE$: $\\dfrac{AE}{EC}\\cdot\\dfrac{CP}{PD}\\cdot\\dfrac{DB}{BA}=1 \\Rightarrow \\dfrac13\\cdot\\dfrac{CP}{PD}\\cdot\\dfrac13=1 \\Rightarrow CP:PD=9:1$.\n체바의 정리(チェバの定理): $\\dfrac{AD}{DB}\\cdot\\dfrac{BF}{FC}\\cdot\\dfrac{CE}{EA}=1 \\Rightarrow 2\\cdot\\dfrac{BF}{FC}\\cdot3=1 \\Rightarrow BF:FC=1:6$.\n넓이비(面積比): $BP:PE=2:3$ 이므로 $\\triangle PBC=\\dfrac25\\triangle EBC$, $EC:CA=3:4$ 이므로 $\\triangle EBC=\\dfrac34\\triangle ABC$.\n→ $\\triangle PBC=\\dfrac25\\cdot\\dfrac34\\triangle ABC=\\dfrac{3}{10}\\triangle ABC$ → G=3, HI=10.\n\n(2) $AD=4$, $AB=6$, $AE=2$, $AC=8$. 방멱의 정리(方べきの定理): $AD\\cdot AB=AG\\cdot AC \\Rightarrow 24=8\\,AG \\Rightarrow AG=3$ → J=3.\n$E$ 는 $AE=2$, $G$ 는 $AG=3$ (같은 반직선 위) → $EG=1$ → K=1.\n접선의 길이 $t$: $t^2=AD\\cdot AB=24 \\Rightarrow t=2\\sqrt6$ → L=2, M=6.\n\n(3) 코사인법칙: $\\cos\\angle BAC=\\dfrac{36+64-121}{2\\cdot6\\cdot8}=\\dfrac{-21}{96}=-\\dfrac{7}{32}$ → NO=−7, PQ=32 (부호는 분자에).\n$\\cos<0$ 이므로 둔각(鈍角) → R=②.\n$\\sin\\angle BAC=\\sqrt{1-\\dfrac{49}{1024}}=\\dfrac{\\sqrt{975}}{32}=\\dfrac{5\\sqrt{39}}{32}$.\n$\\triangle ABC=\\dfrac12\\cdot6\\cdot8\\cdot\\dfrac{5\\sqrt{39}}{32}=\\dfrac{15\\sqrt{39}}{4}$, $\\triangle PBC=\\dfrac{3}{10}\\cdot\\dfrac{15\\sqrt{39}}{4}=\\dfrac{9\\sqrt{39}}{8}$ → S=9, TU=39, V=8."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

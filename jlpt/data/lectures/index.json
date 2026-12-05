@@ -1,0 +1,318 @@
+{
+ "subject": "jlpt",
+ "lectures": [
+  {
+   "id": "jlpt-listening",
+   "subject": "jlpt",
+   "title": "聴解 즉시응답·통합이해 전략",
+   "sec": "L",
+   "order": 1,
+   "level": "기본",
+   "lesson_id": "jlpt-listening-strategy",
+   "summary": "聴解 다섯 대문의 흐름(질문이 먼저인지, 인쇄돼 있는지)을 잡고, 即時応答은 메모 없이 정형 표현·경어·억양·축약형으로 의도를 읽어 첫 판단으로, 統合理解는 선택지를 먼저 읽고 화자별·항목별 표로 메모해 두 사람의 선택을 따로 푸는 법을 새로 쓴 예로 연습해요.",
+   "duration": 415.4,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "flow",
+     "title": "聴解 다섯 대문의 흐름"
+    },
+    {
+     "id": "memo",
+     "title": "메모 정책은 정반대"
+    },
+    {
+     "id": "sokuji-tips",
+     "title": "即時応答 요령"
+    },
+    {
+     "id": "sokuji-ex1",
+     "title": "예: 완곡한 거절"
+    },
+    {
+     "id": "sokuji-ex2",
+     "title": "예: 경어로 주체 찾기"
+    },
+    {
+     "id": "sokuji-ex3",
+     "title": "예: 축약형과 억양"
+    },
+    {
+     "id": "quiz1",
+     "title": "퀴즈: 즉시응답 듣기"
+    },
+    {
+     "id": "tougou-tips",
+     "title": "統合理解 요령"
+    },
+    {
+     "id": "tougou-ex",
+     "title": "統合理解 미니 예"
+    },
+    {
+     "id": "quiz2",
+     "title": "퀴즈: 質問2"
+    },
+    {
+     "id": "review",
+     "title": "틀린 문제 복습법"
+    },
+    {
+     "id": "outro",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "jlpt-n2-grammar",
+   "subject": "jlpt",
+   "title": "N2 빈출 문법 20",
+   "sec": "V",
+   "order": 2,
+   "level": "기본",
+   "lesson_id": "jlpt-grammar-traps",
+   "summary": "여러 학습 자료가 공통으로 꼽는 N2 문형 20개(공식 통계 아님)를 원인·이유, 역접·양보, 시점·계기, 범위·추가, 관점·대비, 결말·판단 6묶음으로. 문형마다 접속·뜻·새 예문·헷갈리는 짝을 함께 봐요.",
+   "duration": 399.5,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "about",
+     "title": "'빈출'의 뜻과 보는 법"
+    },
+    {
+     "id": "cause",
+     "title": "원인·이유 (1–4)"
+    },
+    {
+     "id": "contra",
+     "title": "역접·양보 (5–8)"
+    },
+    {
+     "id": "quiz1",
+     "title": "퀴즈 1"
+    },
+    {
+     "id": "time",
+     "title": "시점·계기 (9–11)"
+    },
+    {
+     "id": "range",
+     "title": "범위·추가 (12–14)"
+    },
+    {
+     "id": "view",
+     "title": "관점·대비 (15–16)"
+    },
+    {
+     "id": "end",
+     "title": "결말·판단 (17–20)"
+    },
+    {
+     "id": "pairs",
+     "title": "헷갈리는 짝 세 쌍"
+    },
+    {
+     "id": "quiz2",
+     "title": "퀴즈 2"
+    },
+    {
+     "id": "outro",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "jlpt-reading",
+   "subject": "jlpt",
+   "title": "読解 시간 배분",
+   "sec": "R",
+   "order": 1,
+   "level": "기본",
+   "lesson_id": "jlpt-reading-time",
+   "summary": "言語知識・読解 한 시간을 하나의 예산으로 보고, 読解 여섯 유형(短文·中文·長文·統合·主張·情報検索)별로 시간과 읽는 법을 정해요. 시각 메모, 마킹 시간, 질문 먼저 읽기 시연과 퀴즈 2개.",
+   "duration": 380.8,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "budget",
+     "title": "한 시간, 한 예산"
+    },
+    {
+     "id": "types",
+     "title": "読解 대문 유형"
+    },
+    {
+     "id": "plan",
+     "title": "시간 나누기: 예시"
+    },
+    {
+     "id": "clock",
+     "title": "분이 아니라 시각으로"
+    },
+    {
+     "id": "order",
+     "title": "푸는 순서"
+    },
+    {
+     "id": "approach",
+     "title": "유형별 접근"
+    },
+    {
+     "id": "demo",
+     "title": "시연: 질문 먼저"
+    },
+    {
+     "id": "quiz1",
+     "title": "퀴즈: 統合理解"
+    },
+    {
+     "id": "quiz2",
+     "title": "퀴즈: 情報検索"
+    },
+    {
+     "id": "speed",
+     "title": "느린 원인 찾기"
+    },
+    {
+     "id": "outro",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "jlpt-star",
+   "subject": "jlpt",
+   "title": "문법 ★ 배열(文の組み立て) 요령",
+   "sec": "V",
+   "order": 1,
+   "level": "기본",
+   "lesson_id": "jlpt-star-order",
+   "summary": "빈칸 4개 중 ★ 칸의 조각만 고르는 文の組み立て. 앞뒤 단서 → 확실한 짝(조사+동사·부사 호응·문형 덩어리·명사+の+명사) → 술어부터 거꾸로 → ★ 번호 확인, 네 단계를 새 예제 3개로 맞춰 봐요.",
+   "duration": 378.0,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "format",
+     "title": "문제 모양"
+    },
+    {
+     "id": "steps",
+     "title": "풀이 4단계"
+    },
+    {
+     "id": "pairs",
+     "title": "확실한 짝 네 가지"
+    },
+    {
+     "id": "ex1",
+     "title": "예제 1: 뒤 단서와 부사 호응"
+    },
+    {
+     "id": "ex2",
+     "title": "예제 2: 문형 덩어리와 조사+동사"
+    },
+    {
+     "id": "ex3",
+     "title": "예제 3: 술어부터 거꾸로"
+    },
+    {
+     "id": "quiz1",
+     "title": "퀴즈 1"
+    },
+    {
+     "id": "mistakes",
+     "title": "흔한 실수 두 가지"
+    },
+    {
+     "id": "quiz2",
+     "title": "퀴즈 2"
+    },
+    {
+     "id": "tips",
+     "title": "평소 공부와 시험장 조언"
+    },
+    {
+     "id": "outro",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "jlpt-structure",
+   "subject": "jlpt",
+   "title": "JLPT N1·N2 구성과 합격 기준",
+   "sec": "ALL",
+   "order": 1,
+   "level": "기본",
+   "lesson_id": "jlpt-overview",
+   "summary": "N1·N2 시험 시간, 세 득점 구분(각 0–60), 총점 합격점(N1 100·N2 90)과 구분별 기준점 19의 이중 조건, 척도 점수, 대문 구성과 聴解 형식, 2026년 시험일을 한 번에 잡아요.",
+   "duration": 375.6,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "time",
+     "title": "레벨과 시험 시간"
+    },
+    {
+     "id": "divisions",
+     "title": "세 득점 구분"
+    },
+    {
+     "id": "gates",
+     "title": "합격은 두 관문"
+    },
+    {
+     "id": "example",
+     "title": "총점이 높아도 불합격"
+    },
+    {
+     "id": "quiz1",
+     "title": "퀴즈: 합격일까?"
+    },
+    {
+     "id": "scaled",
+     "title": "척도 점수"
+    },
+    {
+     "id": "mondai",
+     "title": "대문 구성 한눈에"
+    },
+    {
+     "id": "listening",
+     "title": "聴解: 무엇이 인쇄되나"
+    },
+    {
+     "id": "quiz2",
+     "title": "퀴즈: 即時応答 체험"
+    },
+    {
+     "id": "schedule",
+     "title": "2026년 시험일"
+    },
+    {
+     "id": "plan",
+     "title": "공부 순서"
+    },
+    {
+     "id": "outro",
+     "title": "정리"
+    }
+   ]
+  }
+ ]
+}

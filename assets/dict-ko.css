@@ -1,0 +1,109 @@
+/* 한국사 용어 사전 페이지 (kh/dict.html) — dict.css 위에. 색은 --lab-* 토큰만 */
+.kd-filters{display:grid;gap:8px;margin:-6px 0 20px}
+.kd-frow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;min-width:0}
+.kd-chip{display:inline-flex;align-items:center;gap:5px;min-height:34px;padding:0 12px;border-radius:var(--lab-r-pill);border:1px solid var(--lab-rule-strong);
+  background:var(--lab-paper);color:var(--lab-ink);font:600 13px var(--lab-sans);cursor:pointer;white-space:nowrap}
+.kd-chip[style]{border-left:4px solid var(--c)}
+.kd-chip small{font-weight:500;color:var(--lab-muted);font-size:11.5px}
+.kd-chip:hover{border-color:var(--lab-accent)}
+.kd-chip[aria-pressed="true"]{background:var(--lab-ink);border-color:var(--lab-ink);color:var(--lab-paper)}
+.kd-chip[aria-pressed="true"] small{color:inherit;opacity:.75}
+.kd-opts{gap:14px}
+.kd-tog{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;cursor:pointer;min-height:34px}
+.kd-tog input{width:18px;height:18px;accent-color:var(--lab-accent)}
+.kd-view{display:inline-flex;margin-left:auto;border:1px solid var(--lab-rule-strong);border-radius:var(--lab-r-pill);overflow:hidden}
+.kd-view button{min-height:34px;padding:0 14px;border:0;background:var(--lab-paper);color:var(--lab-ink);font:600 13px var(--lab-sans);cursor:pointer}
+.kd-view button[aria-pressed="true"]{background:var(--lab-accent);color:var(--lab-paper)}
+.kd-list-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 0 10px}
+.kd-list-h h2{margin:0;font-size:16px}
+.kd-list-h span{font-size:12.5px;color:var(--lab-muted)}
+.kd-rows{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.kd-row{display:grid;gap:4px;width:100%;text-align:left;background:var(--lab-paper);border:1px solid var(--lab-rule);border-radius:var(--lab-r);padding:11px 14px;
+  color:var(--lab-ink);font:inherit;cursor:pointer;min-width:0}
+.kd-row:hover{border-color:var(--lab-accent)}
+.kd-row.is-sel{border-color:var(--lab-accent);box-shadow:0 0 0 2px var(--lab-accent-soft)}
+.kd-row-h{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 8px;min-width:0}
+.kd-row-h b{font:700 17px/1.3 var(--lab-serif);word-break:keep-all}
+.kd-hj{font-size:13px;color:var(--lab-muted)}
+.kd-hj.lg{font-size:17px}
+.kd-y{font:600 12px var(--lab-mono);color:var(--lab-muted);border:1px solid var(--lab-rule);border-radius:4px;padding:1px 6px;white-space:nowrap}
+.kd-row-d{font-size:13.5px;line-height:1.55;color:var(--lab-ink-2,var(--lab-ink));display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;word-break:keep-all}
+.kd-row-m,.kd-meta{display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin:0}
+.kd-c,.kd-e,.kd-core,.kd-in{font-size:11.5px;font-weight:700;border-radius:4px;padding:1px 7px;white-space:nowrap}
+.kd-c{color:var(--lab-accent);background:var(--lab-accent-soft)}
+.kd-e{color:var(--lab-ink);background:color-mix(in srgb,var(--c) 16%,var(--lab-paper))}
+.kd-core{color:var(--lab-paper);background:var(--lab-omr)}
+.kd-in{color:var(--lab-accent);border:1px solid var(--lab-accent)}
+.kd-card{margin-bottom:18px;scroll-margin-top:84px}
+.kd-card .dc-head .kd-add{margin-left:auto}
+.kd-d{font-weight:600}
+.kd-p{margin:0;font-size:14.5px;line-height:1.6;word-break:keep-all}
+.kd-conf h3{color:var(--lab-warn)}
+.kd-norel{font-size:13px;color:var(--lab-muted);align-self:center}
+.kd-a{display:inline-flex;align-items:center;text-decoration:none;font-family:var(--lab-sans)}
+.kd-more{display:flex;justify-content:center;margin-top:12px}
+.kd-more small{color:var(--lab-muted);font-weight:400}
+.kd-tl{list-style:none;margin:0;padding:0 0 0 4px;position:relative}
+.kd-tl::before{content:"";position:absolute;left:94px;top:0;bottom:0;width:2px;background:var(--lab-rule)}
+.kd-tl-era h3{margin:14px 0 8px 108px;font-size:15px;display:inline-block;padding:2px 10px;border-radius:var(--lab-r-pill);background:color-mix(in srgb,var(--c) 18%,var(--lab-paper))}
+.kd-tl-it{display:grid;grid-template-columns:86px minmax(0,1fr);gap:22px;align-items:start;padding:3px 0;position:relative}
+.kd-tl-it::before{content:"";position:absolute;left:89px;top:13px;width:12px;height:12px;border-radius:50%;background:var(--c);border:2px solid var(--lab-paper)}
+.kd-tl-y{font:600 12px var(--lab-mono);color:var(--lab-muted);text-align:right;padding-top:8px;overflow-wrap:anywhere}
+.kd-tl-b{display:grid;gap:2px;text-align:left;background:none;border:1px solid transparent;border-radius:var(--lab-r);padding:5px 10px;color:var(--lab-ink);font:inherit;cursor:pointer;min-width:0}
+.kd-tl-b:hover{border-color:var(--lab-rule);background:var(--lab-paper)}
+.kd-tl-b b{font:700 15.5px var(--lab-serif)}
+.kd-tl-b small{font-size:11.5px;color:var(--lab-accent);font-weight:700}
+.kd-tl-b span{font-size:13px;color:var(--lab-muted);line-height:1.5;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+.kd-links .tp-notes{margin:0}
+.kd-links a{color:var(--lab-ink);text-decoration-color:var(--lab-omr);text-underline-offset:3px}
+/* 시대별 정적 목록 kh/dict/<시대>.html */
+.kg-list{display:grid;gap:10px;margin:0;padding:0}
+.kg-it{background:var(--lab-paper);border:1px solid var(--lab-rule);border-radius:var(--lab-r);padding:12px 16px;scroll-margin-top:84px}
+.kg-it:target{border-color:var(--lab-accent);box-shadow:0 0 0 3px var(--lab-accent-soft)}
+.kg-it h3{margin:0 0 4px;font:700 17px var(--lab-serif);display:flex;flex-wrap:wrap;gap:4px 8px;align-items:baseline}
+.kg-it p{margin:3px 0 0;font-size:14px;line-height:1.6;word-break:keep-all}
+.kg-it .kg-pt{font-size:13px;color:var(--lab-muted)}
+.kg-it .kg-pt b{color:var(--lab-ink);font-size:12px}
+.kg-sub{margin:26px 0 10px;font-size:16px}
+.kg-nav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px;padding:0;list-style:none}
+@media (max-width:560px){
+  .kd-view{margin-left:0}
+  .kd-tl::before{left:64px}
+  .kd-tl-era h3{margin-left:78px}
+  .kd-tl-it{grid-template-columns:56px minmax(0,1fr);gap:20px}
+  .kd-tl-it::before{left:59px}
+  .kd-tl-y{font-size:11px}
+}
+@media (pointer:coarse){.kd-chip,.kd-view button,.kd-tog{min-height:40px}}
+.kd-add{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:var(--lab-r-pill);border:1px solid var(--lab-rule-strong);
+  background:var(--lab-paper);color:var(--lab-ink);font:600 13px var(--lab-sans);cursor:pointer;white-space:nowrap}
+.kd-add:hover{border-color:var(--lab-accent);color:var(--lab-accent)}
+.kd-add.on{background:var(--lab-accent-soft);border-color:transparent;color:var(--lab-accent)}
+@media (pointer:coarse){.kd-add{min-height:42px}}
+/* [kh-img] 문화유산 사진: 목록 작은 그림 · 자세히 큰 그림+출처 (dict-ko.js) */
+.kd-row.has-img{display:grid;grid-template-columns:44px 1fr;column-gap:12px}
+.kd-row.has-img > :not(.kd-thumb){grid-column:2}
+.kd-thumb{grid-row:1 / span 3;width:44px;height:44px;object-fit:cover;border-radius:6px;border:1px solid var(--lab-rule);background:var(--lab-paper)}
+.kd-fig{margin:6px 0 12px;display:grid;gap:6px;justify-items:start}
+.kd-fig img{display:block;max-width:100%;max-height:min(300px,45vh);width:auto;height:auto;border-radius:var(--lab-r-sm,6px);border:1px solid var(--lab-rule);background:var(--lab-paper);cursor:zoom-in}
+.kd-fig img:focus-visible{outline:2px solid var(--lab-accent);outline-offset:3px}
+.kd-fig figcaption{font-size:12px;line-height:1.5;color:var(--lab-faint)}
+.kd-fig figcaption a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+/* [/kh-img] */
+
+/* [ui-length] 시대별 용어 페이지: 시기로 바로 가기 · 좁은 화면에서 카드 여백 줄이기 */
+.kg-jump{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:-6px 0 14px;font:500 13px var(--lab-sans)}
+.kg-jump > span{color:var(--lab-muted);margin-right:2px;flex:none;white-space:nowrap}
+.kg-jump a{display:inline-flex;align-items:center;gap:4px;min-height:36px;padding:0 11px;border-radius:var(--lab-r-pill);border:1px solid var(--lab-rule);background:var(--lab-paper);color:var(--lab-ink);text-decoration:none}
+.kg-jump a small{font:12px var(--lab-mono);color:var(--lab-faint)}
+.kg-sub{scroll-margin-top:84px}
+@media (max-width:640px){
+  .kg-list{gap:8px}
+  .kg-it{padding:10px 12px}
+  .kg-it h3{font-size:16px}
+  .kg-it p{font-size:13.5px;line-height:1.55}
+  .kg-jump{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-16px;padding-right:16px}
+  .kg-jump::-webkit-scrollbar{display:none}
+  .kg-jump a{white-space:nowrap;flex:none}
+}
+/* [/ui-length] */

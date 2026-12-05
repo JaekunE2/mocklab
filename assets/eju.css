@@ -1,0 +1,180 @@
+/* EJU(日本留学試験) 플러그인 스타일 — eju.js와 짝. 색은 사이트 토큰(--lab-*)만 써서 라이트/다크 모두 따라간다. */
+:root{--eju-ja:"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic UI","Yu Gothic","Meiryo","Noto Sans JP","Noto Sans CJK JP",var(--lab-sans)}
+.ex-ja [lang="ja"],.eju-ja [lang="ja"],[lang="ja"].eju-ja{font-family:var(--eju-ja)}
+.ex-ja .tp-stem,.ex-ja .tp-opt,.ex-ja .tp-passage,.ex-ja .tp-doc,.ex-ja .tp-dir{font-family:var(--eju-ja);line-height:1.85}
+.ex-ja .tp-stem{font-size:16px}
+.ex-ja .tp-opt{font-size:15.5px}
+.ex-ja .tp-opt .let{font:500 15px/1 var(--lab-sans)}
+.ex-ja .tp-doc,.ex-ja .tp-passage{white-space:pre-line;word-break:normal;overflow-wrap:anywhere;line-break:strict}
+.ex-ja .tp-exp{white-space:pre-line}
+.ex-ja .tp-exp.eju-exp{white-space:normal}
+.ex-ja .tp-script{font-family:var(--eju-ja);white-space:pre-line}
+.ex-print > span{font-family:var(--eju-ja)}
+.ex-ja .ex-src.img img{background:#fff;border-radius:var(--lab-r-sm,6px);max-width:100%;height:auto}
+.ex-ja .ex-src-table td{font-family:var(--eju-ja)}
+/* 지문 속 밑줄 */
+.ex-ja u{text-underline-offset:4px;text-decoration-thickness:1.5px}
+
+/* ---------- 수학: 본문·빈칸 상자·KaTeX ---------- */
+.eju-mstem{align-items:flex-start}
+.eju-qno{min-width:auto;white-space:nowrap;padding-right:10px;font-family:var(--eju-ja)}
+.eju-mbody{flex:1;min-width:0;font-family:var(--eju-ja);font-size:16px;line-height:2.05;overflow-wrap:anywhere}
+.eju-mbody .ex-pts{display:block;margin-top:4px;font-size:12.5px;color:var(--lab-muted);font-family:var(--lab-sans)}
+.eju-bx{display:inline-block;min-width:1.6em;padding:0 .3em;margin:0 .15em;border:1.5px solid var(--lab-ink);font:600 .9em/1.45 var(--lab-sans);text-align:center;letter-spacing:.08em;vertical-align:baseline}
+.eju-tex{font-family:var(--lab-mono);font-size:.95em;color:var(--lab-ink)}
+.eju-tex.ok{font-family:inherit}
+.eju-tex.d{display:block;text-align:center;margin:6px 0;overflow-x:auto;overflow-y:hidden;max-width:100%}
+.eju-tex .katex{font-size:1.06em}
+.eju-tex .katex .boxed{border-width:1.5px;padding:0 .25em}
+.eju-mbody .katex-display{margin:.4em 0}
+/* 解答欄(마크시트) */
+.eju-sheet{margin:12px 0 4px;border:1px solid var(--lab-rule);border-radius:var(--lab-r,10px);background:var(--lab-paper);padding:10px 10px 6px}
+.eju-sheet-h{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;margin:0 2px 8px;font-size:12.5px;color:var(--lab-muted)}
+.eju-sheet-h b{color:var(--lab-ink);font-family:var(--eju-ja);font-size:13.5px}
+.eju-row{display:flex;align-items:center;gap:8px;padding:3px 4px;border-radius:8px;outline:none}
+.eju-row:focus-visible{box-shadow:0 0 0 2px var(--lab-accent)}
+.eju-row:focus-within{background:var(--lab-sunk)}
+.eju-row.ok .eju-L{background:var(--lab-ok);border-color:var(--lab-ok);color:var(--lab-paper)}
+.eju-row.bad{background:var(--lab-omr-soft)}
+.eju-L{flex:none;display:grid;place-items:center;width:26px;height:26px;border:1.5px solid var(--lab-ink);font:600 13px/1 var(--lab-sans)}
+.eju-bubs{display:grid;grid-template-columns:repeat(11,28px);gap:4px}
+.eju-bub{width:28px;height:28px;border-radius:50%;border:1.3px solid var(--lab-omr);background:none;color:var(--lab-omr-ink,var(--lab-omr));font:500 15px/1 var(--lab-sans);padding:0;cursor:pointer;display:grid;place-items:center}
+.eju-bub:not(:disabled):hover{background:var(--lab-omr-soft)}
+.eju-bub.on{background:var(--lab-ink);border-color:var(--lab-ink);color:var(--lab-paper)}
+.eju-bub.ans{box-shadow:0 0 0 2px var(--lab-paper),0 0 0 3.5px var(--lab-ok)}
+.eju-bub:disabled{cursor:default}
+.eju-row.ok .eju-bub.on{background:var(--lab-ok);border-color:var(--lab-ok)}
+@media (max-width:560px),(pointer:coarse){
+  .eju-row{align-items:flex-start;padding:4px 2px}
+  .eju-L{margin-top:6px}
+  .eju-bubs{grid-template-columns:repeat(6,40px);gap:5px}
+  .eju-bub{width:40px;height:40px;font-size:17px}
+}
+/* [eju-ui] 320px 화면: 6칸 줄은 문제 칸보다 넓어서(가로 넘침 9px) 4칸 × 3줄로 — 누르는 칸은 40px 그대로 */
+@media (max-width:350px){.eju-bubs{grid-template-columns:repeat(4,40px);gap:5px}.eju-bub{width:40px;height:40px}}
+/* 답안지(오른쪽/아래) 줄 */
+.eju-orow{display:flex;align-items:flex-start;gap:6px;flex-wrap:nowrap}
+.eju-orow .tp-onum{flex:none;min-width:44px;white-space:nowrap}
+.eju-ochips{display:flex;flex-wrap:wrap;gap:3px;min-width:0}
+.eju-ochips i{font:500 11px/1.2 var(--lab-sans);font-style:normal;padding:2px 4px;border:1px solid var(--lab-rule);border-radius:5px;color:var(--lab-muted);white-space:nowrap}
+.eju-ochips i b{font-weight:600;margin-left:3px;color:var(--lab-ink)}
+.eju-ochips i.on{border-color:var(--lab-ink);color:var(--lab-ink)}
+.eju-ochips i.ok{border-color:var(--lab-ok);background:var(--lab-ok-soft);color:var(--lab-ink)}
+.eju-ochips i.bad{border-color:var(--lab-omr);background:var(--lab-omr-soft);color:var(--lab-ink)}
+.eju-orow em{margin-left:auto;font:600 11.5px/1.6 var(--lab-sans);font-style:normal;color:var(--lab-muted);white-space:nowrap}
+/* 해설: 묶음별 정답 */
+.eju-groups{list-style:none;margin:8px 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.eju-groups li{display:flex;align-items:baseline;gap:6px;padding:4px 8px;border:1px solid var(--lab-rule);border-radius:8px;font-size:13px}
+.eju-groups li b{font:600 12px/1 var(--lab-sans);border:1.3px solid var(--lab-ink);padding:2px 4px}
+.eju-groups li span{font:600 15px/1 var(--lab-mono)}
+.eju-groups li small{color:var(--lab-muted)}
+.eju-groups li.ok{border-color:var(--lab-ok);background:var(--lab-ok-soft)}
+.eju-groups li.bad{border-color:color-mix(in srgb,var(--lab-omr) 55%,transparent);background:var(--lab-omr-soft)}
+.eju-sol{white-space:pre-line;margin-top:6px;line-height:1.75}
+
+/* ---------- 記述 ---------- */
+.eju-wdir{margin:0 0 4px;font-family:var(--eju-ja);line-height:1.8}
+.eju-themes{list-style:none;margin:10px 0;padding:0;display:grid;gap:10px}
+.eju-themes li{border:1px solid var(--lab-rule);border-radius:var(--lab-r,10px);padding:10px 12px;background:var(--lab-paper)}
+.eju-themes li.on{border-color:var(--lab-ink);box-shadow:inset 3px 0 0 var(--lab-ink)}
+.eju-theme{display:flex;align-items:center;gap:10px;width:100%;background:none;border:0;padding:4px 0;color:inherit;text-align:left;cursor:pointer;font:inherit;min-height:40px}
+.eju-theme:disabled{cursor:default}
+.eju-tno{display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--lab-ink);font:600 14px/1 var(--lab-sans)}
+li.on .eju-tno{background:var(--lab-ink);color:var(--lab-paper)}
+.eju-theme b{flex:1;font-size:15.5px}
+.eju-pick{font-size:12px;color:var(--lab-muted);white-space:nowrap}
+.eju-prompt{font-size:15px;line-height:1.85;margin-top:4px;color:var(--lab-ink)}
+.eju-write textarea{display:block;width:100%;box-sizing:border-box;min-height:300px;padding:12px;border:1px solid var(--lab-rule-strong);border-radius:var(--lab-r,10px);background:var(--lab-paper);color:var(--lab-ink);font:16px/1.9 var(--eju-ja);resize:vertical}
+.eju-write textarea:focus{outline:2px solid var(--lab-accent);outline-offset:1px}
+.eju-cc{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:8px 0;font-size:13px;color:var(--lab-muted)}
+.eju-cc b{font:600 18px/1 var(--lab-mono);color:var(--lab-ink)}
+.eju-cc-r{padding:2px 8px;border-radius:999px;border:1px solid var(--lab-rule)}
+.eju-cc-r.in{border-color:var(--lab-ok);background:var(--lab-ok-soft);color:var(--lab-ink)}
+.eju-cc-r.over{border-color:var(--lab-warn);background:var(--lab-warn-soft);color:var(--lab-ink)}
+.eju-cc .tp-btn{margin-left:auto}
+.eju-gk{--cols:20;display:grid;gap:0;border:1px solid var(--lab-rule-strong);background:var(--lab-paper);max-width:100%;overflow-x:auto;font-family:var(--eju-ja)}
+.eju-gk > div{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));border-bottom:1px solid var(--lab-rule)}
+.eju-gk > div:last-child{border-bottom:0}
+.eju-gk span{aspect-ratio:1;display:grid;place-items:center;border-right:1px solid var(--lab-rule);font-size:clamp(9px,2.6vw,15px);line-height:1;min-width:0;overflow:hidden}
+.eju-gk span:last-child{border-right:0}
+.eju-gk-n{font-size:12px;color:var(--lab-muted);margin:4px 0 0}
+.eju-rub{width:100%;border-collapse:collapse;margin:10px 0;font-size:13px}
+.eju-rub caption{text-align:left;font-weight:600;margin-bottom:4px;font-size:13px}
+.eju-rub caption a{font-weight:400;color:var(--lab-muted)}
+.eju-rub th,.eju-rub td{border:1px solid var(--lab-rule);padding:6px 8px;vertical-align:top;text-align:left}
+.eju-rub td[lang="ja"]{font-family:var(--eju-ja);line-height:1.7}
+.eju-rub tbody th{white-space:nowrap}
+.eju-rub td:nth-child(2){white-space:nowrap}
+.eju-h4{font-size:14px;margin:14px 0 6px}
+.eju-chk{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.eju-chk label{display:flex;gap:8px;align-items:flex-start;line-height:1.6;cursor:pointer;min-height:32px}
+.eju-chk input{margin-top:4px;width:18px;height:18px;flex:none}
+.eju-self{margin:12px 0;padding:10px 12px;border:1px dashed var(--lab-rule-strong);border-radius:var(--lab-r,10px)}
+.eju-self .tp-hint{display:block;margin:2px 0 8px}
+.eju-self-b{display:flex;flex-wrap:wrap;gap:6px}
+.eju-self-b .tp-btn{min-width:44px;justify-content:center}
+.eju-self-v{margin:8px 0 0}
+.eju-sample{border:1px solid var(--lab-rule);border-radius:8px;margin:6px 0;padding:6px 10px}
+.eju-sample summary{cursor:pointer;font-weight:600;font-size:13.5px;min-height:32px;display:flex;align-items:center}
+.eju-stext{font-family:var(--eju-ja);line-height:1.95;margin:8px 0;text-indent:1em}
+.eju-scom{white-space:pre-line;color:var(--lab-muted);font-size:13.5px;line-height:1.7}
+.eju-rules{margin:6px 0;padding-left:18px;line-height:1.7;font-size:13.5px}
+
+/* ---------- 결과: 원점수·추정 환산 ---------- */
+.eju-est{margin:18px 0 8px;padding:14px;border:1px solid var(--lab-rule);border-radius:var(--lab-r,10px)}
+.eju-est h3{margin:0 0 10px;font-size:15px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.eju-unoff{font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--lab-warn-soft);color:var(--lab-ink);border:1px solid var(--lab-warn)}
+.eju-tw{overflow-x:auto}
+.eju-est table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:0}
+.eju-est th,.eju-est td{padding:7px 6px;border-bottom:1px solid var(--lab-rule);text-align:left;vertical-align:baseline}
+.eju-est td small{color:var(--lab-muted)}
+.eju-est tfoot th,.eju-est tfoot td{border-bottom:0;font-weight:600}
+.eju-est .tp-note{margin:10px 0 0}
+@media (max-width:420px){.eju-est th:nth-child(4),.eju-est td:nth-child(4){display:none}}
+
+/* ---------- 듣기 연속 재생 막대 ---------- */
+.eju-flow{position:sticky;top:calc(var(--lab-nav-h,56px) + 6px);z-index:5;margin:0 0 14px;padding:10px 12px;border:1px solid var(--lab-rule-strong);border-radius:var(--lab-r,10px);background:var(--lab-paper);box-shadow:var(--lab-shadow-sm)}
+.eju-flow-h{display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap}
+.eju-flow-h b{font-family:var(--eju-ja)}
+.eju-flow-h span{flex:1;min-width:0;font-size:13px;color:var(--lab-muted)}
+.eju-flow-p{margin:8px 0 4px}
+.eju-flow-n{margin:4px 0 0;font-size:12.5px;color:var(--lab-muted);line-height:1.6}
+.eju-flowing [data-play]{display:none}
+.tp-q.eju-now{box-shadow:inset 3px 0 0 var(--lab-accent);background:color-mix(in srgb,var(--lab-accent) 6%,transparent);border-radius:8px}
+@media (max-height:500px){.eju-flow{position:static}}
+.eju-wcard .tp-bar i{background:var(--lab-muted)}
+/* 좁은 화면: KaTeX 긴 수식(근호·분수 SVG)이 문제지 칸을 넓히지 않게 — 수식 블록 안에서만 가로 스크롤 */
+.ex-ja .tp-layout > .tp-main,.ex-ja .tp-paper,.ex-ja .tp-q,.eju-mstem,.eju-mbody{min-width:0;max-width:100%}
+@media (max-width:899px){.ex-ja .tp-layout{grid-template-columns:minmax(0,1fr)}}
+.eju-tex.d{width:100%;contain:inline-size}
+
+/* ---------- [eju-ui] EJU 페이지 다듬기: 일본어 조판 · 루비 · 마크 칸 ----------
+   .eju-pg = EJU 소개·레슨·사전·강의 페이지의 <main>. 글 속 일본어에는 lang="ja"(직접, 또는 eju-lang.js·lecture-player.js가 붙임) */
+.eju-pg :lang(ja),.ex-ja :lang(ja){font-family:var(--eju-ja);line-break:strict;word-break:normal}
+.eju-pg h1,.eju-pg h2,.eju-pg h3,.eju-pg .tp-lede,.eju-pg .tp-hint,.eju-pg .tp-eyebrow,.eju-pg .tp-notes li,.eju-pg .lp-card-t,.eju-pg .lp-card-s{word-break:keep-all;overflow-wrap:anywhere}
+.eju-pg h1 :lang(ja),.eju-pg h2 :lang(ja),.eju-pg h3 :lang(ja),.eju-pg .lp-card-t :lang(ja),.ex-ja .tp-opt :lang(ja),.ex-ja .tp-opt[lang="ja"]{word-break:keep-all}
+@supports (word-break:auto-phrase){
+  .eju-pg h1 :lang(ja),.eju-pg h2 :lang(ja),.eju-pg h3 :lang(ja),.eju-pg .lp-card-t :lang(ja),.ex-ja .tp-opt :lang(ja),.ex-ja .tp-opt[lang="ja"]{word-break:auto-phrase}
+}
+.eju-pg ruby,.ex-ja ruby{ruby-position:over;ruby-align:center}
+.eju-pg rt,.ex-ja rt{font-size:.55em;line-height:1;color:var(--lab-muted);font-weight:400;letter-spacing:0}
+/* 마크 칸: 숫자는 같은 너비로, 다크 모드에서 빈 칸 테두리가 배경에 묻히지 않게 */
+.eju-bub{font-variant-numeric:tabular-nums;font-family:var(--lab-sans)}
+.eju-bub:focus-visible{outline:2px solid var(--lab-accent);outline-offset:2px}
+.eju-L{font-family:var(--lab-sans)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .eju-bub:not(.on){border-color:color-mix(in srgb,var(--lab-omr) 80%,var(--lab-ink))}}
+:root[data-theme="dark"] .eju-bub:not(.on){border-color:color-mix(in srgb,var(--lab-omr) 80%,var(--lab-ink))}
+/* 휴대폰 답안지 막대: EJU 시험 이름(「EJU 数学 コース1 모의고사 제1회」)이 길어 말줄임되던 것을 두 줄까지 보여 줌 */
+@media (max-width:899px){.ex-ja .tp-side-title small{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.25;word-break:keep-all}}
+/* 聴解(선택지가 소리로만): 번호만 있는 답 칸을 엄지로 누르기 쉽게 44px로 */
+.ex-ja .tp-opts.bare{gap:10px}
+.ex-ja .tp-opts.bare .tp-opt{min-width:44px;min-height:44px;padding:4px;justify-content:center;align-items:center}
+/* [/eju-ui] */
+
+/* [choose-sections] 실전 시작 전 영역 고르기(理科 3과목 중 2과목) — exam-core.js chooseHTML */
+.tp-choose{border:1px solid var(--lab-line,#d8d8d8);border-radius:12px;padding:10px 12px 8px;margin:10px 0 12px;display:flex;flex-wrap:wrap;gap:6px 10px}
+.tp-choose legend{font-weight:700;font-size:.92rem;padding:0 4px}
+.tp-choose-o{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;border:1px solid var(--lab-line,#d8d8d8);border-radius:10px;cursor:pointer;font-size:1rem}
+.tp-choose-o input{width:20px;height:20px;accent-color:var(--lab-accent,#3b5bdb)}
+.tp-choose-o:has(input:checked){border-color:var(--lab-accent,#3b5bdb);background:color-mix(in srgb,var(--lab-accent,#3b5bdb) 10%,transparent)}
+.tp-choose .tp-hint{flex-basis:100%;margin:2px 0 0}

@@ -1,0 +1,379 @@
+{
+ "subject": "kh",
+ "lectures": [
+  {
+   "id": "kh-goryeo-early",
+   "subject": "kh",
+   "title": "고려의 건국과 통치 체제",
+   "sec": "T",
+   "order": 4,
+   "level": "기초",
+   "lesson_id": "kh-goryeo-politics",
+   "summary": "918년 왕건의 건국과 936년 후삼국 통일, 태조·광종·성종의 정책, 2성 6부와 도병마사·식목도감, 5도 양계, 과거와 음서까지.",
+   "duration": 418.1,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "found",
+     "title": "후삼국 통일까지"
+    },
+    {
+     "id": "taejo",
+     "title": "태조 왕건의 정책"
+    },
+    {
+     "id": "gwangjong",
+     "title": "광종의 왕권 강화"
+    },
+    {
+     "id": "try1",
+     "title": "직접 풀어 보기 ①"
+    },
+    {
+     "id": "seongjong",
+     "title": "성종의 체제 정비"
+    },
+    {
+     "id": "central",
+     "title": "중앙 정치 기구"
+    },
+    {
+     "id": "dodang",
+     "title": "고려만의 기구와 대간"
+    },
+    {
+     "id": "local",
+     "title": "지방 제도"
+    },
+    {
+     "id": "officials",
+     "title": "과거와 음서"
+    },
+    {
+     "id": "try2",
+     "title": "직접 풀어 보기 ②"
+    },
+    {
+     "id": "wrap",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "kh-goryeo-foreign",
+   "subject": "kh",
+   "title": "고려의 대외 관계: 거란에서 왜구까지",
+   "sec": "T",
+   "order": 5,
+   "level": "기초",
+   "lesson_id": "kh-goryeo-foreign",
+   "summary": "서희의 담판(993)과 귀주 대첩(1019), 별무반과 동북 9성, 몽골 침입과 강화 천도·삼별초, 고려 말 홍건적·왜구까지 세력별로 정리.",
+   "duration": 430.0,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "flow",
+     "title": "큰 흐름"
+    },
+    {
+     "id": "khitan1",
+     "title": "거란 1차 침입과 서희"
+    },
+    {
+     "id": "khitan23",
+     "title": "거란 2차·3차 침입"
+    },
+    {
+     "id": "try1",
+     "title": "직접 풀어 보기 ①"
+    },
+    {
+     "id": "jurchen",
+     "title": "여진 정벌과 금"
+    },
+    {
+     "id": "northmap",
+     "title": "지도로 보는 북쪽 국경"
+    },
+    {
+     "id": "mongol",
+     "title": "몽골의 침입과 항쟁"
+    },
+    {
+     "id": "sambyeol",
+     "title": "개경 환도와 삼별초"
+    },
+    {
+     "id": "traps",
+     "title": "이름이 겹치는 함정"
+    },
+    {
+     "id": "late",
+     "title": "홍건적과 왜구"
+    },
+    {
+     "id": "try2",
+     "title": "직접 풀어 보기 ②"
+    },
+    {
+     "id": "wrap",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "kh-goryeo-late",
+   "subject": "kh",
+   "title": "고려 후기의 변화와 고려 문화",
+   "sec": "T",
+   "order": 6,
+   "level": "기초",
+   "lesson_id": "kh-goryeo-politics",
+   "summary": "이자겸의 난·묘청의 서경 천도 운동, 무신 정권과 하층민 봉기, 원 간섭기와 공민왕의 개혁, 불교·인쇄술·역사서·청자·건축까지.",
+   "duration": 433.4,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "flow",
+     "title": "지배층의 흐름"
+    },
+    {
+     "id": "munbeol",
+     "title": "문벌 귀족 사회의 동요"
+    },
+    {
+     "id": "mushin",
+     "title": "무신 정권"
+    },
+    {
+     "id": "revolts",
+     "title": "하층민의 봉기"
+    },
+    {
+     "id": "try1",
+     "title": "직접 풀어 보기 ①"
+    },
+    {
+     "id": "yuan",
+     "title": "원 간섭기"
+    },
+    {
+     "id": "gongmin",
+     "title": "공민왕의 개혁"
+    },
+    {
+     "id": "culture1",
+     "title": "불교 · 인쇄술 · 역사서"
+    },
+    {
+     "id": "culture2",
+     "title": "고려청자"
+    },
+    {
+     "id": "culture3",
+     "title": "건축과 석탑"
+    },
+    {
+     "id": "try2",
+     "title": "직접 풀어 보기 ②"
+    },
+    {
+     "id": "wrap",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "kh-north-south",
+   "subject": "kh",
+   "title": "남북국 시대: 통일 신라와 발해",
+   "sec": "T",
+   "order": 3,
+   "level": "기초",
+   "lesson_id": "kh-north-south",
+   "summary": "신문왕의 개혁(관료전 687·녹읍 폐지 689·국학·9주 5소경), 698년 발해 건국과 무왕·문왕·선왕, 집사부와 3성 6부 비교, 신라 하대와 후삼국까지.",
+   "duration": 392.3,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "sinmun",
+     "title": "신문왕의 개혁"
+    },
+    {
+     "id": "nokup",
+     "title": "녹읍과 관료전"
+    },
+    {
+     "id": "local",
+     "title": "9주 5소경과 남북국 지도"
+    },
+    {
+     "id": "try1",
+     "title": "직접 풀어 보기 ①"
+    },
+    {
+     "id": "balhae",
+     "title": "발해의 건국"
+    },
+    {
+     "id": "bkings",
+     "title": "발해의 왕들"
+    },
+    {
+     "id": "system",
+     "title": "통치 체제 비교"
+    },
+    {
+     "id": "decline",
+     "title": "신라 하대의 혼란"
+    },
+    {
+     "id": "later3",
+     "title": "후삼국과 통일"
+    },
+    {
+     "id": "try2",
+     "title": "직접 풀어 보기 ②"
+    },
+    {
+     "id": "wrap",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "kh-prehistory",
+   "subject": "kh",
+   "title": "선사 시대와 고조선",
+   "sec": "T",
+   "order": 1,
+   "level": "기초",
+   "lesson_id": "kh-prehistory",
+   "summary": "도구로 나누는 네 시대, 계급과 국가의 등장, 고조선의 건국부터 멸망(기원전 108)까지, 그리고 여러 나라의 풍습을 한 번에 잡아요.",
+   "duration": 390.2,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "ages",
+     "title": "도구로 나누는 네 시대"
+    },
+    {
+     "id": "class",
+     "title": "계급과 국가의 등장"
+    },
+    {
+     "id": "try1",
+     "title": "직접 풀어 보기 ①"
+    },
+    {
+     "id": "founding",
+     "title": "고조선의 건국"
+    },
+    {
+     "id": "range",
+     "title": "고조선의 범위"
+    },
+    {
+     "id": "law",
+     "title": "8조법"
+    },
+    {
+     "id": "wiman",
+     "title": "위만 조선과 멸망"
+    },
+    {
+     "id": "states",
+     "title": "여러 나라의 성장"
+    },
+    {
+     "id": "try2",
+     "title": "직접 풀어 보기 ②"
+    },
+    {
+     "id": "wrap",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "kh-three-kingdoms",
+   "subject": "kh",
+   "title": "삼국의 성립과 발전",
+   "sec": "T",
+   "order": 2,
+   "level": "기초",
+   "lesson_id": "kh-three-kingdoms",
+   "summary": "전성기는 백제(4세기) → 고구려(5세기) → 신라(6세기). 왕별 핵심 업적, 한강 쟁탈, 나당 동맹부터 기벌포까지 삼국 통일 과정을 정리해요.",
+   "duration": 397.4,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "central",
+     "title": "중앙 집권으로 가는 길"
+    },
+    {
+     "id": "peaks",
+     "title": "전성기의 순서"
+    },
+    {
+     "id": "goguryeo",
+     "title": "고구려"
+    },
+    {
+     "id": "baekje",
+     "title": "백제"
+    },
+    {
+     "id": "silla",
+     "title": "신라"
+    },
+    {
+     "id": "gaya",
+     "title": "가야"
+    },
+    {
+     "id": "hangang",
+     "title": "한강을 둘러싼 다툼"
+    },
+    {
+     "id": "try1",
+     "title": "직접 풀어 보기 ①"
+    },
+    {
+     "id": "unify",
+     "title": "삼국 통일 과정"
+    },
+    {
+     "id": "war",
+     "title": "나당 전쟁"
+    },
+    {
+     "id": "try2",
+     "title": "직접 풀어 보기 ②"
+    },
+    {
+     "id": "wrap",
+     "title": "정리"
+    }
+   ]
+  }
+ ]
+}

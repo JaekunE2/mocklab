@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 700" role="img" aria-label="고조선의 문화 범위" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+<title>고조선의 문화 범위</title>
+<defs><clipPath id="land"><polygon points="600,185.0 572.0,215.0 548.0,235.0 512.0,260.0 488.0,315.0 464.0,335.0 424.0,360.0 420.0,380.0 416.0,392.5 424.0,405.0 440.0,420.0 464.0,440.0 478.0,462.5 488.0,480.0 496.0,502.5 496.0,530.0 503.2,547.5 496.0,575.0 482.0,596.0 466.0,607.5 436.0,612.5 428.0,615.0 412.0,625.0 390.0,635.0 380.0,635.0 374.0,610.0 372.0,590.0 376.0,580.0 384.0,552.5 380.0,535.0 366.0,512.5 394.0,502.5 388.0,495.0 384.0,480.0 376.0,465.0 348.0,450.0 322.0,452.5 310.0,442.5 328.0,425.0 328.0,415.0 320.0,400.0 328.0,380.0 336.0,370.0 316.0,367.5 294.0,357.5 238.0,366.0 212.0,382.5 184.0,407.5 170.0,410.0 180.0,385.0 196.0,355.0 208.0,330.0 210.0,315.0 196.0,302.5 166.0,307.5 152.0,320.0 120.0,345.0 112.0,352.5 104.0,355.0 76.0,380.0 48.0,395.0 28.0,402.5 24.0,435.0 40.0,450.0 76.0,465.0 92.0,495.0 116.0,485.0 132.0,467.5 150.0,459.0 176.0,472.5 200.0,475.0 228.0,480.0 216.0,505.0 180.0,512.5 136.0,545.0 104.0,570.0 92.0,600.0 96.0,620.0 132.0,655.0 156.0,700.0 0,700.0 0,0 600,0"/></clipPath></defs>
+<rect x="0" y="0" width="600" height="700" rx="14" fill="#e7f0f6"/>
+<polygon points="600,185.0 572.0,215.0 548.0,235.0 512.0,260.0 488.0,315.0 464.0,335.0 424.0,360.0 420.0,380.0 416.0,392.5 424.0,405.0 440.0,420.0 464.0,440.0 478.0,462.5 488.0,480.0 496.0,502.5 496.0,530.0 503.2,547.5 496.0,575.0 482.0,596.0 466.0,607.5 436.0,612.5 428.0,615.0 412.0,625.0 390.0,635.0 380.0,635.0 374.0,610.0 372.0,590.0 376.0,580.0 384.0,552.5 380.0,535.0 366.0,512.5 394.0,502.5 388.0,495.0 384.0,480.0 376.0,465.0 348.0,450.0 322.0,452.5 310.0,442.5 328.0,425.0 328.0,415.0 320.0,400.0 328.0,380.0 336.0,370.0 316.0,367.5 294.0,357.5 238.0,366.0 212.0,382.5 184.0,407.5 170.0,410.0 180.0,385.0 196.0,355.0 208.0,330.0 210.0,315.0 196.0,302.5 166.0,307.5 152.0,320.0 120.0,345.0 112.0,352.5 104.0,355.0 76.0,380.0 48.0,395.0 28.0,402.5 24.0,435.0 40.0,450.0 76.0,465.0 92.0,495.0 116.0,485.0 132.0,467.5 150.0,459.0 176.0,472.5 200.0,475.0 228.0,480.0 216.0,505.0 180.0,512.5 136.0,545.0 104.0,570.0 92.0,600.0 96.0,620.0 132.0,655.0 156.0,700.0 0,700.0 0,0 600,0" fill="#f7f3e8" stroke="#9aa5ad" stroke-width="1.2" stroke-linejoin="round"/>
+<ellipse cx="382.0" cy="681.0" rx="13" ry="7" fill="#f7f3e8" stroke="#9aa5ad" stroke-width="1"/>
+<ellipse cx="492.0" cy="630.0" rx="4" ry="9" fill="#f7f3e8" stroke="#9aa5ad" stroke-width="1"/>
+<ellipse cx="554.8" cy="475.0" rx="3.5" ry="3" fill="#f7f3e8" stroke="#9aa5ad" stroke-width="1"/>
+<polygon points="504.0,700.0 508.0,680.0 520.0,672.5 540.0,655.0 560.0,652.5 600,655.0 600,700.0" fill="#f7f3e8" stroke="#9aa5ad" stroke-width="1"/>
+<polygon points="556.0,647.5 572.0,627.5 600,612.5 600,650.0" fill="#f7f3e8" stroke="#9aa5ad" stroke-width="1"/>
+<g clip-path="url(#land)">
+<polygon points="100.0,225.0 200,190.0 320,200.0 380.0,250 392.0,325.0 380.0,390.0 360.0,435.0 300.0,435.0 160,420.0 100.0,350 72.0,275.0" fill="#eeb48a" fill-opacity="0.45" stroke="#b5642b" stroke-width="2" stroke-dasharray="7 5"/>
+</g>
+<polyline points="294.0,357.5 320.0,330.0 340.0,315.0 368.0,295.0 396.0,275.0 424.0,270.0 444.0,250.0" fill="none" stroke="#6aa6cf" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="444.0,250.0 476.0,237.5 508.0,227.5 520.0,205.0 536.0,220.0 548.0,235.0" fill="none" stroke="#6aa6cf" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="328.0,412.5 350.0,399.0 364.0,382.5 384.0,362.5" fill="none" stroke="#6aa6cf" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="382.0,465.0 394.0,470.0 402.0,473.5 414.0,472.5 424.0,475.0 436.0,492.5 448.0,497.5 460.0,490.0" fill="none" stroke="#6aa6cf" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="414.0,472.5 428.0,457.5 432.0,440.0" fill="none" stroke="#6aa6cf" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="388.0,550.0 398.0,535.0 404.0,526.5 418.0,522.5 424.0,535.0 424.0,555.0" fill="none" stroke="#6aa6cf" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="478.0,595.0 470.0,580.0 456.0,570.0 456.0,552.5 452.0,530.0 464.0,510.0" fill="none" stroke="#6aa6cf" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="204.0,307.5 220.0,270.0 256.0,220.0 268.0,175.0" fill="none" stroke="#6aa6cf" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="420.0,235.0 392.0,190.0 382.0,157.5 356.0,120.0 316.0,85.0 360.0,70.0 384.0,62.5 452.0,50.0 500.0,30.0 560,0" fill="none" stroke="#6aa6cf" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="224.0" y="280.0" font-size="12" fill="#3d78a6" font-style="italic">요하</text>
+<text x="358.0" y="370.0" font-size="12" fill="#3d78a6" font-style="italic">대동강</text>
+<text x="308.0" y="310.0" font-size="12" fill="#3d78a6" font-style="italic">압록강</text>
+<text x="372.0" y="455.0" font-size="12" fill="#3d78a6" font-style="italic">한강</text>
+<text x="212.0" y="250.0" font-size="17" font-weight="700" fill="#2b3037" text-anchor="middle" stroke="#f7f3e8" stroke-width="3" paint-order="stroke">고조선 문화 범위</text>
+<text x="360.0" y="605.0" font-size="13" font-weight="700" fill="#2b3037" text-anchor="middle" stroke="#f7f3e8" stroke-width="3" paint-order="stroke">한반도 남부</text>
+<text x="420.0" y="85.0" font-size="15" font-weight="700" fill="#2b3037" text-anchor="middle" stroke="#f7f3e8" stroke-width="3" paint-order="stroke">만주</text>
+<rect x="14" y="606" width="232" height="80" rx="8" fill="#ffffff" fill-opacity="0.85" stroke="#9aa5ad"/>
+<text x="26" y="626" font-size="13" font-weight="700" fill="#2b3037">범례</text>
+<rect x="26" y="634" width="20" height="13" rx="2" fill="#eeb48a" fill-opacity="0.45" stroke="#b5642b" stroke-dasharray="4 3"/>
+<text x="54" y="645" font-size="12.5" fill="#2b3037">비파형 동검 · 탁자식 고인돌 ·</text>
+<text x="54" y="667" font-size="12.5" fill="#2b3037">미송리식 토기가 함께 나오는 범위</text>
+<text x="586" y="686" font-size="11.5" fill="#5b6470" text-anchor="end">자체 제작 개념도 · 경계는 대략적</text>
+<text x="586" y="24" font-size="15" font-weight="700" fill="#2b3037" text-anchor="end">고조선의 문화 범위</text>
+</svg>

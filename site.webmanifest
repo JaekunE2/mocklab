@@ -1,0 +1,128 @@
+{
+ "id": "./",
+ "name": "모의고사랩",
+ "short_name": "모의고사랩",
+ "description": "TEPS·대학원 영어 등 실제 시험 형식 그대로 푸는 무료 모의고사. 타이머·OMR·채점·해설, 청해 음성, 단어장, 레슨, 영상 강의.",
+ "lang": "ko",
+ "dir": "ltr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "display_override": [
+  "standalone",
+  "minimal-ui"
+ ],
+ "background_color": "#F4F4EF",
+ "theme_color": "#F4F4EF",
+ "categories": [
+  "education"
+ ],
+ "prefer_related_applications": false,
+ "icons": [
+  {
+   "src": "assets/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "모의고사 고르기",
+   "short_name": "모의고사",
+   "url": "exams.html",
+   "icons": [
+    {
+     "src": "assets/shortcut-exams.png",
+     "sizes": "96x96",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "TEPS VOCA 단어장",
+   "short_name": "VOCA",
+   "url": "teps/voca.html",
+   "icons": [
+    {
+     "src": "assets/shortcut-voca.png",
+     "sizes": "96x96",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "TEPS 영상 강의",
+   "short_name": "강의",
+   "url": "teps/lectures.html",
+   "icons": [
+    {
+     "src": "assets/shortcut-lectures.png",
+     "sizes": "96x96",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "내 학습 기록",
+   "short_name": "내 학습",
+   "url": "me.html",
+   "icons": [
+    {
+     "src": "assets/shortcut-me.png",
+     "sizes": "96x96",
+     "type": "image/png"
+    }
+   ]
+  }
+ ],
+ "screenshots": [
+  {
+   "src": "assets/screens/narrow-1-home.png",
+   "sizes": "780x1688",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "홈: 시험 고르기와 학습 진행"
+  },
+  {
+   "src": "assets/screens/narrow-2-test.png",
+   "sizes": "780x1688",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "TEPS 실전 모의고사: 타이머와 OMR 답안지"
+  },
+  {
+   "src": "assets/screens/narrow-3-voca.png",
+   "sizes": "780x1688",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "TEPS VOCA: 단어 카드와 게임"
+  },
+  {
+   "src": "assets/screens/wide-1-home.png",
+   "sizes": "1280x800",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "모의고사랩 홈"
+  },
+  {
+   "src": "assets/screens/wide-2-lecture.png",
+   "sizes": "1280x800",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "TEPS 영상 강의 플레이어"
+  }
+ ]
+}

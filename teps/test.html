@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>TEPS 모의고사 풀기 — 모의고사랩</title>
+<meta name="description" content="TEPS 실전 모의고사 실행 화면. 청해 음성 1회 재생, 어휘·문법·독해 통합 65분, OMR 답안지와 자동 채점.">
+<link rel="canonical" href="https://jaekune2.github.io/mocklab/teps/test">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="모의고사랩">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://jaekune2.github.io/mocklab/teps/test">
+<meta property="og:title" content="TEPS 모의고사 풀기 — 모의고사랩">
+<meta property="og:description" content="TEPS 실전 모의고사 실행 화면. 청해 음성 1회 재생, 어휘·문법·독해 통합 65분, OMR 답안지와 자동 채점.">
+<meta property="og:image" content="https://jaekune2.github.io/mocklab/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="모의고사랩 — 실제 시험처럼 마음껏 푸는 모의고사">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TEPS 모의고사 풀기 — 모의고사랩">
+<meta name="twitter:description" content="TEPS 실전 모의고사 실행 화면. 청해 음성 1회 재생, 어휘·문법·독해 통합 65분, OMR 답안지와 자동 채점.">
+<meta name="theme-color" content="#F4F4EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111419" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="모의고사랩">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="모의고사랩">
+<meta name="format-detection" content="telephone=no">
+<meta name="google-adsense-account" content="ca-pub-5502039335259677">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5502039335259677" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="../assets/teps.css"><meta name="robots" content="noindex">
+<link rel="stylesheet" href="../assets/mobile.css">
+<script src="../assets/app.js" data-root="../" defer></script>
+<script src="../assets/nav.js" data-root="../" defer></script><!-- [ia-nav] 과목 전환·통합 검색·최근 본 -->
+</head>
+
+<body>
+<header class="lab-nav" data-subject="teps">
+  <div class="lab-nav-in">
+    <button class="lab-back" type="button" aria-label="뒤로" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <a class="lab-brand" href="../index.html" aria-label="모의고사랩 홈"><span class="lab-brand-mark" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i></span><span class="lab-brand-t">모의고사랩</span></a>
+    <!-- [ia-nav] 과목 전환(시트) · 주요 메뉴 3개 · 검색 — tools/subjects.py + assets/nav.js (docs/IA.md) -->
+    <a class="lab-subj" href="../subjects.html" data-subj-open aria-haspopup="dialog" title="과목 바꾸기"><i class="lab-dot c-l" aria-hidden="true"></i><span class="lab-subj-n">TEPS</span><svg class="lab-subj-c" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 6.5 8 10l3.5-3.5"/></svg></a>
+    <nav class="lab-links" aria-label="주요 메뉴">
+      <a href="../exams.html" data-nav="exams">모의고사</a>
+      <a href="../teps/learn.html" data-nav="learn">학습</a>
+      <a href="../me.html" data-nav="me">내 학습</a>
+    </nav>
+    <a class="lab-search-btn" href="../search.html" data-search-open role="button" aria-label="검색 (단축키 /)"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.4 10.4l3.3 3.3"/></svg><span class="lab-search-ph">시험·레슨·단어 검색</span><kbd>/</kbd></a>
+    <!-- [/ia-nav] -->
+    <div class="lab-acct" id="lab-acct" hidden></div><!-- 계정 메뉴: assets/account.js가 백엔드(/api)가 있을 때만 채운다 -->
+  </div>
+</header>
+
+
+<main class="tp-wrap run">
+  <div class="tp-runhead">
+    <div>
+      <nav class="tp-crumb" aria-label="위치"><a href="index.html">TEPS</a><span aria-hidden="true">/</span><span>모의고사</span></nav>
+      <h1 class="tp-h1" id="tp-title">TEPS 모의고사</h1>
+    </div>
+  </div>
+  <p class="tp-hint lk-hint">모르는 단어는 <b>우클릭</b>(모바일은 길게 누르기)하면 뜻이 나와요. <span class="lk-desk">구절은 드래그한 뒤 우클릭하세요.</span><span class="lk-touch">구절은 길게 눌러 선택한 뒤 <b>뜻 보기</b>를 누르세요.</span> <span class="tr-hint">오답 같은 선택지는 오른쪽 <b>✕</b>로 줄을 그어 둘 수 있어요<span class="lk-desk">(키보드: 선택지로 이동한 뒤 X)</span><span class="lk-touch">(a·b·c·d 동그라미를 길게 눌러도 돼요)</span>.</span></p>
+  <div id="app"><p class="tp-hint">시험을 불러오는 중…</p></div>
+  <div class="lab-offline tp-offline" id="tp-offline" hidden>
+    <button type="button" data-offline aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19.5h14"/></svg><span>오프라인 저장</span></button>
+    <span class="lab-offline-s">청해 음성까지 받아 두면 인터넷 없이도 실전을 풀 수 있어요.</span>
+  </div>
+</main>
+<template id="tp-ad-result"></template>
+<footer class="lab-foot">
+  <div class="lab-foot-in">
+    <div class="lab-foot-brand"><span class="lab-brand-mark" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i></span>모의고사랩</div>
+    <div class="lab-foot-navs">
+    <nav aria-label="학습 자료">
+      <a href="../exams.html">모의고사 라이브러리</a>
+      <a href="../subjects.html">전체 과목</a><!-- [ia-nav] -->
+      
+      <a href="../teps/lessons.html">TEPS 레슨</a>
+      <a href="../teps/lectures.html">TEPS 영상 강의</a>
+      <a href="../teps/dictation.html">TEPS 청해 받아쓰기</a>
+      <a href="../teps/voca.html">TEPS VOCA</a>
+      <a href="../me.html">내 학습</a>
+    </nav>
+    <nav aria-label="사이트 정보">
+      <a href="../about.html">소개</a>
+      <a href="../contact.html">문의</a>
+      <a href="../terms.html">이용약관</a>
+      <a href="../privacy.html"><b>개인정보처리방침</b></a>
+    </nav>
+    </div>
+    <p class="lab-foot-note">모의고사랩의 모든 문항·지문·음성은 자체 제작한 연습용이며 실제 시험 문항이 아닙니다. TEPS는 서울대학교 TEPS관리위원회의 시험이며, 모의고사랩은 시험 주관 기관과 관계없는 비공식 연습 사이트입니다. 로그인하지 않으면 학습 기록은 이용자의 브라우저에만 저장됩니다. 커뮤니티 모의고사는 이용자가 만든 것으로, 운영자가 내용의 정확성을 확인하지 않습니다.</p>
+    <p class="lab-foot-copy">© 2026 모의고사랩</p>
+  </div>
+</footer>
+<script src="../assets/account.js" data-root="../" defer></script>
+
+
+<script src="../assets/result-extras.js"></script><!-- 결과 화면: 영역별 분석·결과 카드 -->
+<script src="../assets/exam-core.js"></script>
+<script src="../assets/teps-score.js"></script><!-- 점수 규칙(점수 계산기와 공용)·목표·세부 능력 -->
+<script src="../assets/teps.js"></script>
+<script src="../assets/lookup.js" data-gloss="data/gloss.json" data-root="main" defer></script>
+<script>
+/* 이 회차를 오프라인으로 저장(청해 음성·문항·사전·이 페이지) — 시작 화면에서만 보인다(#app 안에 .tp-intro가 있을 때) */
+document.addEventListener("DOMContentLoaded", function () {
+  var A = window.MocklabApp, box = document.getElementById("tp-offline");
+  if (!A || A.swOff || !("caches" in window) || !("serviceWorker" in navigator)) return;
+  var tid = (new URLSearchParams(location.search).get("t") || "t1").replace(/[^a-z0-9]/gi, "");
+  var btn = box.querySelector("[data-offline]"), lab = btn.querySelector("span"), note = box.querySelector(".lab-offline-s");
+  var mb = function (b) { return (b / 1048576).toFixed(0) + "MB"; };
+  fetch("data/audio/" + tid + "/manifest.json").then(function (r) { return r.json(); }).then(function (m) {
+    var urls = Object.keys(m.files || {}).map(function (f) { return "data/" + f; });
+    if (!urls.length) return;
+    urls = urls.concat(["data/" + tid + ".json", "data/audio/" + tid + "/manifest.json", "data/gloss.json", location.pathname]);
+    function paint(saved) {
+      btn.setAttribute("aria-pressed", saved ? "true" : "false");
+      lab.textContent = saved ? "오프라인 저장됨" : "오프라인 저장";
+      note.textContent = saved ? "청해 음성 " + (urls.length - 4) + "개를 이 기기에 받아 두었어요. 인터넷 없이도 풀 수 있어요." : "청해 음성 " + (urls.length - 4) + "개(약 " + Math.round((urls.length - 4) * 1.1) + "MB)까지 받아 두면 인터넷 없이도 실전을 풀 수 있어요.";
+    }
+    Promise.resolve(A.ready).then(function (reg) { if (!reg) return; return A.offlineState(urls).then(function (st) { paint(st.saved === st.total); box.hidden = false; }); });
+    btn.addEventListener("click", function () {
+      if (btn.getAttribute("aria-pressed") === "true") {
+        if (!confirm("저장한 이 회차의 청해 음성을 지울까요? (풀이 기록은 그대로예요)")) return;
+        A.removeOffline(urls.filter(function (u) { return /\.mp3$/.test(u); })).then(function () { paint(false); A.toast("저장한 음성을 지웠어요."); });
+        return;
+      }
+      btn.disabled = true;
+      A.saveOffline(urls, function (d, t, b) { lab.textContent = "저장 중 " + d + "/" + t; note.textContent = mb(b) + " 받음"; })
+        .then(function (r) { paint(true); A.toast("오프라인 저장 완료 · " + mb(r.bytes)); })
+        .catch(function (e) { paint(false); A.toast("저장하지 못했어요. " + (e && e.message || "")); })
+        .then(function () { btn.disabled = false; });
+    });
+  }).catch(function () {});
+});
+</script>
+</body>
+</html>

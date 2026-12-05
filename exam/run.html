@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>모의고사 풀기 — 모의고사랩</title>
+<meta name="description" content="모의고사랩 범용 시험 실행 화면. 제한 시간, OMR 답안지, 문항별 배점 채점, 등급, 해설과 유형별 정답률.">
+<link rel="canonical" href="https://jaekune2.github.io/mocklab/exam/run">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="모의고사랩">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://jaekune2.github.io/mocklab/exam/run">
+<meta property="og:title" content="모의고사 풀기 — 모의고사랩">
+<meta property="og:description" content="모의고사랩 범용 시험 실행 화면. 제한 시간, OMR 답안지, 문항별 배점 채점, 등급, 해설과 유형별 정답률.">
+<meta property="og:image" content="https://jaekune2.github.io/mocklab/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="모의고사랩 — 실제 시험처럼 마음껏 푸는 모의고사">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="모의고사 풀기 — 모의고사랩">
+<meta name="twitter:description" content="모의고사랩 범용 시험 실행 화면. 제한 시간, OMR 답안지, 문항별 배점 채점, 등급, 해설과 유형별 정답률.">
+<meta name="theme-color" content="#F4F4EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111419" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="모의고사랩">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="모의고사랩">
+<meta name="format-detection" content="telephone=no">
+<meta name="google-adsense-account" content="ca-pub-5502039335259677">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5502039335259677" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="../assets/teps.css"><link rel="stylesheet" href="../assets/exam.css"><meta name="robots" content="noindex">
+<link rel="stylesheet" href="../assets/mobile.css">
+<script src="../assets/app.js" data-root="../" defer></script>
+<script src="../assets/nav.js" data-root="../" defer></script><!-- [ia-nav] 과목 전환·통합 검색·최근 본 -->
+</head>
+
+<body>
+<header class="lab-nav" data-subject="">
+  <div class="lab-nav-in">
+    <button class="lab-back" type="button" aria-label="뒤로" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <a class="lab-brand" href="../index.html" aria-label="모의고사랩 홈"><span class="lab-brand-mark" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i></span><span class="lab-brand-t">모의고사랩</span></a>
+    <!-- [ia-nav] 과목 전환(시트) · 주요 메뉴 3개 · 검색 — tools/subjects.py + assets/nav.js (docs/IA.md) -->
+    <a class="lab-subj" href="../subjects.html" data-subj-open aria-haspopup="dialog" title="과목 바꾸기"><i class="lab-dot c-none" aria-hidden="true"></i><span class="lab-subj-n">과목</span><svg class="lab-subj-c" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 6.5 8 10l3.5-3.5"/></svg></a>
+    <nav class="lab-links" aria-label="주요 메뉴">
+      <a href="../exams.html" aria-current="page" data-nav="exams">모의고사</a>
+      <a href="../teps/learn.html" data-nav="learn">학습</a>
+      <a href="../me.html" data-nav="me">내 학습</a>
+    </nav>
+    <a class="lab-search-btn" href="../search.html" data-search-open role="button" aria-label="검색 (단축키 /)"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.4 10.4l3.3 3.3"/></svg><span class="lab-search-ph">시험·레슨·단어 검색</span><kbd>/</kbd></a>
+    <!-- [/ia-nav] -->
+    <div class="lab-acct" id="lab-acct" hidden></div><!-- 계정 메뉴: assets/account.js가 백엔드(/api)가 있을 때만 채운다 -->
+  </div>
+</header>
+
+
+<main class="tp-wrap run ex-run">
+  <div class="tp-runhead">
+    <div>
+      <nav class="tp-crumb" aria-label="위치"><a href="../exams.html">모의고사 라이브러리</a><span aria-hidden="true">/</span><span id="ex-crumb">모의고사</span></nav>
+      <h1 class="tp-h1" id="tp-title">모의고사</h1>
+    </div>
+  </div>
+  <div id="app"><p class="tp-hint">시험을 불러오는 중…</p></div>
+</main>
+<footer class="lab-foot">
+  <div class="lab-foot-in">
+    <div class="lab-foot-brand"><span class="lab-brand-mark" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i></span>모의고사랩</div>
+    <div class="lab-foot-navs">
+    <nav aria-label="학습 자료">
+      <a href="../exams.html">모의고사 라이브러리</a>
+      <a href="../subjects.html">전체 과목</a><!-- [ia-nav] -->
+      
+      <a href="../teps/lessons.html">TEPS 레슨</a>
+      <a href="../teps/lectures.html">TEPS 영상 강의</a>
+      <a href="../teps/dictation.html">TEPS 청해 받아쓰기</a>
+      <a href="../teps/voca.html">TEPS VOCA</a>
+      <a href="../me.html">내 학습</a>
+    </nav>
+    <nav aria-label="사이트 정보">
+      <a href="../about.html">소개</a>
+      <a href="../contact.html">문의</a>
+      <a href="../terms.html">이용약관</a>
+      <a href="../privacy.html"><b>개인정보처리방침</b></a>
+    </nav>
+    </div>
+    <p class="lab-foot-note">모의고사랩의 모든 문항·지문·음성은 자체 제작한 연습용이며 실제 시험 문항이 아닙니다. TEPS는 서울대학교 TEPS관리위원회의 시험이며, 모의고사랩은 시험 주관 기관과 관계없는 비공식 연습 사이트입니다. 로그인하지 않으면 학습 기록은 이용자의 브라우저에만 저장됩니다. 커뮤니티 모의고사는 이용자가 만든 것으로, 운영자가 내용의 정확성을 확인하지 않습니다.</p>
+    <p class="lab-foot-copy">© 2026 모의고사랩</p>
+  </div>
+</footer>
+<script src="../assets/account.js" data-root="../" defer></script>
+
+
+<script src="../assets/result-extras.js"></script><!-- 결과 화면: 영역별 분석·결과 카드 -->
+<script src="../assets/exam-core.js"></script>
+<script>(function () {
+  var q = new URLSearchParams(location.search), my = q.get("src") === "user" || q.get("e") === "my";
+  /* [eju] EJU 시험(e=eju…)과 맞춤 모의고사(EJU 문항이 섞일 수 있음): 숫자 마킹·記述·듣기 연속 재생·추정 환산 부품(eju.js)을 먼저 싣고 시작 */
+  if ((/^(eju|jlpt)/.test(q.get("e") || "") || q.get("e") === "practice") && !window.__ejuLoading) {   // [jlpt] JLPT도 eju.js(듣기 연속 재생·일본어 문제지)를 씀
+    window.__ejuLoading = 1;
+    var lk = document.createElement("link"); lk.rel = "stylesheet"; lk.href = "../assets/eju.css"; document.head.appendChild(lk);
+    /* [jlpt] JLPT 부품(★ 文の組み立て·득점 구분 채점·합격 판정): jlpt.js를 eju.js 다음에 */
+    var jl = document.createElement("link"); jl.rel = "stylesheet"; jl.href = "../assets/jlpt.css"; document.head.appendChild(jl);
+    var es = document.createElement("script"); es.src = "../assets/eju.js";
+    es.onload = es.onerror = function () { var js = document.createElement("script"); js.src = "../assets/jlpt.js"; js.onload = js.onerror = function () { start(); }; document.body.appendChild(js); };
+    /* [/jlpt] */
+    document.body.appendChild(es);
+    return;
+  }
+  start();
+  function start() {
+  /* [/eju] */
+  /* practice> 맞춤 모의고사(?e=practice&t=<id>): 브라우저에 저장된 시험 → practice.js가 실행기 설정을 준다 */
+  if (q.get("e") === "practice") {
+    var s = document.createElement("script");
+    s.src = "../assets/practice.js";
+    s.onload = function () { ExamCore.Runner.boot(MocklabPractice.runnerOptions()); };
+    s.onerror = function () { document.getElementById("app").innerHTML = '<div class="tp-stage"><b>맞춤 모의고사를 불러오지 못했어요.</b></div>'; };
+    document.body.appendChild(s);
+    return;
+  }
+  /* <practice */
+  /* [community-hook] 커뮤니티 모의고사(?src=community&id=<id>): 백엔드에서 받고, 결과 화면에 좋아요·별점·순위표 띠(community-run.js) */
+  if (q.get("src") === "community" || q.get("e") === "community") {
+    var cid = (q.get("id") || q.get("t") || "").replace(/[^a-z0-9-]/g, "");
+    var cs = document.createElement("script");
+    cs.src = "../assets/community-run.js"; cs.defer = true;
+    document.body.appendChild(cs);
+    ExamCore.Runner.boot({ base: "data/", communityApi: "../api/community/data/", home: "../community/exam.html?id=" + cid, homeLabel: "모의고사 정보로" });
+    return;
+  }
+  /* [/community-hook] */
+  ExamCore.Runner.boot(my ? { base: "data/", userApi: "../api/my-exams/", home: "../agent.html", homeLabel: "Agent 창으로" }
+                          : { base: "data/", home: /^eju/.test(q.get("e") || "") ? "../eju/index.html" : /^jlpt/.test(q.get("e") || "") ? "../jlpt/index.html" : "../exams.html", homeLabel: /^eju/.test(q.get("e") || "") ? "EJU 시험 목록" : /^jlpt/.test(q.get("e") || "") ? "JLPT 시험 목록" : "모의고사 라이브러리" });   // [eju] 돌아갈 곳 · [jlpt]
+  }   // [eju] start()
+})();</script>
+</body>
+</html>

@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<title>TEPS 실전 모의고사 — 모의고사랩</title>
+<meta name="description" content="2026년 뉴텝스 형식 그대로 푸는 무료 TEPS 모의고사. 청해 40문항(음성 1회 재생)과 어휘·문법·독해 통합 65분, 영역별 추정 점수와 해설.">
+<link rel="canonical" href="https://jaekune2.github.io/mocklab/teps/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="모의고사랩">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://jaekune2.github.io/mocklab/teps/">
+<meta property="og:title" content="TEPS 실전 모의고사 — 모의고사랩">
+<meta property="og:description" content="2026년 뉴텝스 형식 그대로 푸는 무료 TEPS 모의고사. 청해 40문항(음성 1회 재생)과 어휘·문법·독해 통합 65분, 영역별 추정 점수와 해설.">
+<meta property="og:image" content="https://jaekune2.github.io/mocklab/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="모의고사랩 — 실제 시험처럼 마음껏 푸는 모의고사">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TEPS 실전 모의고사 — 모의고사랩">
+<meta name="twitter:description" content="2026년 뉴텝스 형식 그대로 푸는 무료 TEPS 모의고사. 청해 40문항(음성 1회 재생)과 어휘·문법·독해 통합 65분, 영역별 추정 점수와 해설.">
+<meta name="theme-color" content="#F4F4EF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111419" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="모의고사랩">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="모의고사랩">
+<meta name="format-detection" content="telephone=no">
+<meta name="google-adsense-account" content="ca-pub-5502039335259677">
+<link rel="preload" href="../assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5502039335259677" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="../assets/teps.css">
+<link rel="stylesheet" href="../assets/mobile.css">
+<script src="../assets/app.js" data-root="../" defer></script>
+<script src="../assets/nav.js" data-root="../" defer></script><!-- [ia-nav] 과목 전환·통합 검색·최근 본 -->
+</head>
+
+<body>
+<header class="lab-nav" data-subject="teps">
+  <div class="lab-nav-in">
+    <button class="lab-back" type="button" aria-label="뒤로" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <a class="lab-brand" href="../index.html" aria-label="모의고사랩 홈"><span class="lab-brand-mark" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i></span><span class="lab-brand-t">모의고사랩</span></a>
+    <!-- [ia-nav] 과목 전환(시트) · 주요 메뉴 3개 · 검색 — tools/subjects.py + assets/nav.js (docs/IA.md) -->
+    <a class="lab-subj" href="../subjects.html" data-subj-open aria-haspopup="dialog" title="과목 바꾸기"><i class="lab-dot c-l" aria-hidden="true"></i><span class="lab-subj-n">TEPS</span><svg class="lab-subj-c" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 6.5 8 10l3.5-3.5"/></svg></a>
+    <nav class="lab-links" aria-label="주요 메뉴">
+      <a href="../exams.html" data-nav="exams">모의고사</a>
+      <a href="../teps/learn.html" data-nav="learn">학습</a>
+      <a href="../me.html" data-nav="me">내 학습</a>
+    </nav>
+    <a class="lab-search-btn" href="../search.html" data-search-open role="button" aria-label="검색 (단축키 /)"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.4 10.4l3.3 3.3"/></svg><span class="lab-search-ph">시험·레슨·단어 검색</span><kbd>/</kbd></a>
+    <!-- [/ia-nav] -->
+    <div class="lab-acct" id="lab-acct" hidden></div><!-- 계정 메뉴: assets/account.js가 백엔드(/api)가 있을 때만 채운다 -->
+  </div>
+</header>
+<nav class="lab-subnav" aria-label="TEPS 메뉴" data-subject="teps"><div class="lab-subnav-in"><a class="lab-subnav-t" href="../teps/index.html"><i class="lab-dot c-l" aria-hidden="true"></i>TEPS</a><div class="lab-subnav-l"><a href="../teps/index.html" data-sn="hub" aria-current="page">개요</a><a href="../exams.html?subject=teps" data-sn="exams">모의고사<small>5</small></a><a href="../teps/learn.html" data-sn="learn">학습</a><a href="../practice/?exam=teps" data-sn="practice">맞춤 연습</a></div></div></nav>
+
+<main class="tp-wrap">
+  <div class="tp-eyebrow">서울대학교 TEPS관리위원회 시험 대비 · 비공식 연습용</div>
+  <h1 class="tp-h1">TEPS 실전 모의고사</h1>
+  <p class="tp-lede">2026년부터 바뀐 형식 그대로 풀어 보세요. 청해 40문항을 먼저 듣고, 어휘·문법·독해 95문항을 65분 안에 원하는 순서로 풉니다. 청해 음성은 실제처럼 한 번만 재생되고, 채점하면 영역별 추정 점수와 문항별 해설·스크립트가 나옵니다.</p>
+  <dl class="tp-stats">
+    <div><dt>문항</dt><dd>135</dd></div>
+    <div><dt>시간</dt><dd>105<small>분</small></dd></div>
+    <div><dt>만점</dt><dd>600</dd></div>
+    <div><dt>청해 재생</dt><dd>1<small>회</small></dd></div>
+  </dl>
+
+  
+
+  <div class="tp-grid">
+    <article class="tp-test" aria-labelledby="t1h">
+      <div class="tp-test-top"><div><div class="tp-test-no">TEST 01</div><h2 id="t1h">실전 모의고사 제1회</h2></div><span class="tp-chip">135문항 · 105분</span></div>
+      <div class="tp-mini" aria-hidden="true"><i class="l" style="flex:40"></i><i class="v" style="flex:30"></i><i class="g" style="flex:30"></i><i class="r" style="flex:35"></i></div>
+      <div class="tp-mini-legend" aria-label="구성"><span style="--c:var(--lab-sec-l)">청해 40</span><span style="--c:var(--lab-sec-v)">어휘 30</span><span style="--c:var(--lab-sec-g)">문법 30</span><span style="--c:var(--lab-sec-r)">독해 35</span></div>
+      <p class="tp-hint">공식 샘플 문항의 길이·구성에 맞춰 새로 만든 문항입니다.</p>
+      <div class="tp-test-actions">
+        <a class="tp-btn primary" href="test.html?t=t1">실전 모드로 풀기</a>
+        <a class="tp-btn" href="test.html?t=t1&amp;mode=practice&amp;sec=L">영역 연습</a>
+      </div>
+      <p class="tp-last" data-last="t1">아직 푼 기록이 없어요</p>
+    </article>
+    <article class="tp-test" aria-labelledby="t2h">
+      <div class="tp-test-top"><div><div class="tp-test-no">TEST 02</div><h2 id="t2h">실전 모의고사 제2회</h2></div><span class="tp-chip">135문항 · 105분</span></div>
+      <div class="tp-mini" aria-hidden="true"><i class="l" style="flex:40"></i><i class="v" style="flex:30"></i><i class="g" style="flex:30"></i><i class="r" style="flex:35"></i></div>
+      <div class="tp-mini-legend" aria-label="구성"><span style="--c:var(--lab-sec-l)">청해 40</span><span style="--c:var(--lab-sec-v)">어휘 30</span><span style="--c:var(--lab-sec-g)">문법 30</span><span style="--c:var(--lab-sec-r)">독해 35</span></div>
+      <p class="tp-hint">공식 샘플 문항의 길이·구성에 맞춰 새로 만든 문항입니다.</p>
+      <div class="tp-test-actions">
+        <a class="tp-btn primary" href="test.html?t=t2">실전 모드로 풀기</a>
+        <a class="tp-btn" href="test.html?t=t2&amp;mode=practice&amp;sec=L">영역 연습</a>
+      </div>
+      <p class="tp-last" data-last="t2">아직 푼 기록이 없어요</p>
+    </article>
+    <article class="tp-test" aria-labelledby="t3h">
+      <div class="tp-test-top"><div><div class="tp-test-no">TEST 03</div><h2 id="t3h">실전 모의고사 제3회</h2></div><span class="tp-chip">135문항 · 105분</span></div>
+      <div class="tp-mini" aria-hidden="true"><i class="l" style="flex:40"></i><i class="v" style="flex:30"></i><i class="g" style="flex:30"></i><i class="r" style="flex:35"></i></div>
+      <div class="tp-mini-legend" aria-label="구성"><span style="--c:var(--lab-sec-l)">청해 40</span><span style="--c:var(--lab-sec-v)">어휘 30</span><span style="--c:var(--lab-sec-g)">문법 30</span><span style="--c:var(--lab-sec-r)">독해 35</span></div>
+      <p class="tp-hint">어휘를 조금 더 어렵게 낸 회차입니다. 청해에 영국·호주식 표현이 고루 섞여 있어요.</p>
+      <div class="tp-test-actions">
+        <a class="tp-btn primary" href="test.html?t=t3">실전 모드로 풀기</a>
+        <a class="tp-btn" href="test.html?t=t3&amp;mode=practice&amp;sec=L">영역 연습</a>
+      </div>
+      <p class="tp-last" data-last="t3">아직 푼 기록이 없어요</p>
+    </article>
+    <article class="tp-test" aria-labelledby="t4h">
+      <div class="tp-test-top"><div><div class="tp-test-no">TEST 04</div><h2 id="t4h">실전 모의고사 제4회</h2></div><span class="tp-chip">135문항 · 105분</span></div>
+      <div class="tp-mini" aria-hidden="true"><i class="l" style="flex:40"></i><i class="v" style="flex:30"></i><i class="g" style="flex:30"></i><i class="r" style="flex:35"></i></div>
+      <div class="tp-mini-legend" aria-label="구성"><span style="--c:var(--lab-sec-l)">청해 40</span><span style="--c:var(--lab-sec-v)">어휘 30</span><span style="--c:var(--lab-sec-g)">문법 30</span><span style="--c:var(--lab-sec-r)">독해 35</span></div>
+      <p class="tp-hint">독해에 연구 결과의 한계를 짚는 지문이 많은 회차입니다. 청해는 공항 안내·안전 브리핑처럼 세부를 놓치기 쉬운 담화가 들어 있어요.</p>
+      <div class="tp-test-actions">
+        <a class="tp-btn primary" href="test.html?t=t4">실전 모드로 풀기</a>
+        <a class="tp-btn" href="test.html?t=t4&amp;mode=practice&amp;sec=L">영역 연습</a>
+      </div>
+      <p class="tp-last" data-last="t4">아직 푼 기록이 없어요</p>
+    </article>
+    <article class="tp-test" aria-labelledby="t5h">
+      <div class="tp-test-top"><div><div class="tp-test-no">TEST 05</div><h2 id="t5h">실전 모의고사 제5회</h2></div><span class="tp-chip">135문항 · 105분</span></div>
+      <div class="tp-mini" aria-hidden="true"><i class="l" style="flex:40"></i><i class="v" style="flex:30"></i><i class="g" style="flex:30"></i><i class="r" style="flex:35"></i></div>
+      <div class="tp-mini-legend" aria-label="구성"><span style="--c:var(--lab-sec-l)">청해 40</span><span style="--c:var(--lab-sec-v)">어휘 30</span><span style="--c:var(--lab-sec-g)">문법 30</span><span style="--c:var(--lab-sec-r)">독해 35</span></div>
+      <p class="tp-hint">500점 이상 목표로 조금 더 어렵게 낸 회차입니다. 간접 응답·학술 어휘·추론 문항이 늘었어요.</p>
+      <div class="tp-test-actions">
+        <a class="tp-btn primary" href="test.html?t=t5">실전 모드로 풀기</a>
+        <a class="tp-btn" href="test.html?t=t5&amp;mode=practice&amp;sec=L">영역 연습</a>
+      </div>
+      <p class="tp-last" data-last="t5">아직 푼 기록이 없어요</p>
+    </article>
+    <section class="tp-flow" aria-labelledby="flowh">
+      <h2 id="flowh">이렇게 진행돼요</h2>
+      <ol>
+        <li><i>1</i><div><b>실전 모드</b>청해 음성이 쉬지 않고 이어지고, 답은 답안지에 마킹해요. 청해가 끝나면 65분 타이머가 시작돼요.</div></li>
+        <li><i>2</i><div><b>영역 연습</b>영역을 골라 문항마다 바로 정답을 확인해요. 청해는 몇 번이든 다시 들을 수 있어요.</div></li>
+        <li><i>3</i><div><b>기록</b>학습 기록은 이 브라우저에만 저장돼요.</div></li>
+      </ol>
+    </section>
+  </div>
+
+  <!-- practice> 맞춤 모의고사 입구 -->
+  <a class="tp-vid tp-prc" href="../practice/" aria-labelledby="prch">
+    <span class="tp-vid-play" aria-hidden="true" style="background:var(--lab-omr)"><svg class="tp-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="margin-left:0;width:24px;height:24px"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".9" fill="currentColor"/></svg></span>
+    <span class="tp-vid-b"><span class="tp-test-no">PERSONALIZED PRACTICE</span><b id="prch">맞춤 모의고사</b><span class="tp-hint">다섯 회차 675문항에서 약점 유형·틀린 문항·원하는 파트만 골라 짧게 풀어요. 청해는 실제처럼 한 번만 들려줘요.</span></span>
+    <span class="tp-voca-prog" data-prc-prog></span>
+  </a>
+  <!-- <practice -->
+
+  <!-- [daily-plan] 학습 플랜 · 매일 TEPS 입구 -->
+  <a class="tp-vid tp-prc" href="plan.html" aria-labelledby="planh">
+    <span class="tp-vid-play" aria-hidden="true" style="background:var(--lab-sec-r)"><svg class="tp-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="margin-left:0;width:24px;height:24px"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16M8 14l2 2 4-4"/></svg></span>
+    <span class="tp-vid-b"><span class="tp-test-no">STUDY PLAN</span><b id="planh">시험일까지 학습 플랜</b><span class="tp-hint">시험일·목표 점수·하루 공부 시간을 넣으면 레슨·VOCA·실전 모의고사·복습의 날을 날짜별 체크리스트로 나눠 드려요. 인쇄도 돼요.</span></span>
+    <span class="tp-voca-prog" data-plan-prog></span>
+  </a>
+  <a class="tp-vid tp-prc" href="daily.html" aria-labelledby="dailyh">
+    <span class="tp-vid-play" aria-hidden="true" style="background:var(--lab-sec-l)"><svg class="tp-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="margin-left:0;width:24px;height:24px"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg></span>
+    <span class="tp-vid-b"><span class="tp-test-no">DAILY TEPS</span><b id="dailyh">매일 TEPS 6문항</b><span class="tp-hint">청해 2·어휘 1·문법 1·독해 2문항을 하루 한 세트로. 이미 푼 회차에서 먼저 골라 실전 회차를 아끼고, 정답과 해설은 바로 봐요.</span></span>
+    <span class="tp-voca-prog" data-daily-prog></span>
+  </a>
+  <!-- [/daily-plan] -->
+
+  <!-- [teps-score] 점수 계산기·목표 점수 입구 -->
+  <a class="tp-vid tp-prc" href="score.html" aria-labelledby="scoreh">
+    <span class="tp-vid-play" aria-hidden="true" style="background:var(--lab-sec-g)"><svg class="tp-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="margin-left:0;width:24px;height:24px"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2M12 12h2M16 12h0M8 16h2M12 16h2M16 16h0"/></svg></span>
+    <span class="tp-vid-b"><span class="tp-test-no">SCORE CALCULATOR</span><b id="scoreh">점수 계산기 · 목표 점수</b><span class="tp-hint">영역별로 맞힌 개수를 넣으면 추정 점수와 등급이 나와요. 목표 점수를 정하면 영역별로 몇 문항을 맞혀야 하는지 알려 드려요.</span></span>
+  </a>
+  <!-- [/teps-score] -->
+
+  <a class="tp-voca" href="voca.html" aria-labelledby="vocah">
+    <div class="tp-voca-b">
+      <div class="tp-test-no">TEPS VOCA</div>
+      <h2 id="vocah">TEPS VOCA 80일</h2>
+      <p class="tp-hint">구어 표현·연어·학술어를 하루 한 Day씩. 플래시카드로 외우고 발음을 듣고, 4가지 퀴즈와 미니 게임 6종(스피드·짝맞추기·철자·단어 비·기억력 카드·서바이벌)으로 확인해요. 헷갈린 단어는 복습함이 알맞은 날에 다시 꺼내 줘요. 청해 구어 표현·혼동 어휘·구동사 단어장과 영어 사전도 함께 쓸 수 있어요.</p>
+      <div class="tp-mini-legend" aria-label="분야"><span style="--c:var(--lab-sec-l)">구어·관용구</span><span style="--c:var(--lab-sec-v)">연어·빈출어</span><span style="--c:var(--lab-sec-r)">학술어·사회</span><span style="--c:var(--lab-sec-g)">학술어·과학</span></div>
+    </div>
+    <div class="tp-voca-side">
+      <div class="tp-voca-days" data-voca-days aria-hidden="true"></div>
+      <div class="tp-voca-foot"><span class="tp-voca-prog" data-voca-prog>아직 학습 기록이 없어요</span><span class="tp-btn primary">단어 학습<svg class="tp-ic" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+    </div>
+  </a>
+
+  <a class="tp-lsn" href="lessons.html" aria-labelledby="lsnh">
+    <div class="tp-lsn-b">
+      <div class="tp-test-no">TEPS LESSONS</div>
+      <h2 id="lsnh">파트별 풀이 전략 레슨</h2>
+      <p class="tp-hint">강의·유튜브에서 공통으로 강조하는 요령을 파트별로 짧게 정리했어요. 청해 응답 고르기 함정, 문법 빈출 포인트, 독해 빈칸·흐름, 65분 시간 배분까지. 레슨마다 새로 만든 예제와 확인 문제가 있어요.</p>
+    </div>
+    <ul class="tp-lsn-secs" aria-label="영역">
+      <li style="--c:var(--lab-omr)"><b>공통</b><span>시간 배분 · 점수대별 계획</span></li>
+      <li style="--c:var(--lab-sec-l)"><b>청해</b><span>Part 1–5</span></li>
+      <li style="--c:var(--lab-sec-v)"><b>어휘</b><span>구어 · 연어 · 단어 암기법</span></li>
+      <li style="--c:var(--lab-sec-g)"><b>문법</b><span>빈출 포인트 · 오류 찾기</span></li>
+      <li style="--c:var(--lab-sec-r)"><b>독해</b><span>빈칸 · 흐름 · 세부 · 추론</span></li>
+    </ul>
+    <div class="tp-voca-foot tp-lsn-foot"><span class="tp-voca-prog" data-lsn-prog>아직 읽은 레슨이 없어요</span><span class="tp-btn primary">레슨 보기<svg class="tp-ic" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+  </a>
+
+  <a class="tp-vid" href="lectures.html" aria-labelledby="vidh">
+    <span class="tp-vid-play" aria-hidden="true"><svg class="tp-ic" viewBox="0 0 16 16"><path d="M5 3v10l8-5z" fill="currentColor"/></svg></span>
+    <span class="tp-vid-b"><span class="tp-test-no">TEPS VIDEO LECTURES</span><b id="vidh">영상 강의</b><span class="tp-hint">레슨을 강의처럼 듣고 봐요. 내레이션·자막·움직이는 예문, 중간 퀴즈까지 한 편에 4–5분.</span></span>
+    <span class="tp-voca-prog" data-vid-prog></span>
+  </a>
+
+  <a class="tp-vid tp-dict" href="dictation.html" aria-labelledby="dtnh"><!-- [dictation] -->
+    <span class="tp-vid-play" aria-hidden="true"><svg class="tp-ic" style="margin-left:0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="6" y="2" width="4" height="8" rx="2"/><path d="M3.5 8a4.5 4.5 0 0 0 9 0M8 12.5V14"/></svg></span>
+    <span class="tp-vid-b"><span class="tp-test-no">TEPS DICTATION · SHADOWING</span><b id="dtnh">청해 받아쓰기·쉐도잉</b><span class="tp-hint">5회분 청해 200문항을 문장 단위로 끊어 들어요. 빈칸·전체 받아쓰기, 따라 말하기, 연속 듣기까지 0.8–1.5배속으로 연습해요.</span></span>
+    <span class="tp-voca-prog"></span>
+  </a>
+
+  <details class="tp-sec lab-fold" data-fold="teps-hub-1" data-fold-wide>
+    <summary class="tp-sec-h"><h2>2026년 TEPS 구성</h2><span>394회부터</span></summary>
+    <div class="lab-fold-b">
+    <div class="tp-table-wrap"><table class="tp-table stack">
+      <thead><tr><th>영역</th><th>문항</th><th>시간</th><th>만점</th><th>구성</th></tr></thead>
+      <tbody>
+        <tr><td><span class="sw" style="background:var(--lab-sec-l)"></span>청해<span class="en">Listening</span></td><td data-label="문항" class="num">40</td><td data-label="시간">약 40분</td><td data-label="만점" class="num">240</td><td data-label="구성">질문·선택지 모두 음성으로만 제시, 그림 없음</td></tr>
+        <tr><td><span class="sw" style="background:var(--lab-sec-v)"></span>어휘<span class="en">Vocabulary</span></td><td data-label="문항" class="num">30</td><td data-label="시간" rowspan="3">통합 65분<br>순서 자유</td><td data-label="만점" class="num">60</td><td data-label="구성">대화 빈칸 10 · 문장 빈칸 20</td></tr>
+        <tr><td><span class="sw" style="background:var(--lab-sec-g)"></span>문법<span class="en">Grammar</span></td><td data-label="문항" class="num">30</td><td data-label="만점" class="num">60</td><td data-label="구성">대화 빈칸 10 · 문장 빈칸 15 · 틀린 부분 찾기 5</td></tr>
+        <tr><td><span class="sw" style="background:var(--lab-sec-r)"></span>독해<span class="en">Reading</span></td><td data-label="문항" class="num">35</td><td data-label="만점" class="num">240</td><td data-label="구성">빈칸 10 · 흐름 2 · 1지문 1문항 13 · 1지문 2문항 10</td></tr>
+        <tr class="total"><td>합계</td><td data-label="문항" class="num">135</td><td data-label="시간">약 105분</td><td data-label="만점" class="num">600</td><td data-label="구성"></td></tr>
+      </tbody></table></div>
+    <p class="tp-hint">2026년 1월 시험(394회)부터 어휘·문법·독해가 통합 65분으로 바뀌었습니다. 시험 일정·규정은 TEPS관리위원회 공식 공지를 확인하세요.</p>
+    </div>
+  </details>
+
+  <details class="tp-sec lab-fold" data-fold="teps-hub-2" data-fold-wide>
+    <summary class="tp-sec-h"><h2>청해 파트별 진행</h2><span>Part I–V</span></summary>
+    <div class="lab-fold-b">
+    <div class="tp-table-wrap"><table class="tp-table stack">
+      <thead><tr><th>파트</th><th>번호</th><th>들려주는 내용</th><th>재생</th></tr></thead>
+      <tbody>
+        <tr><td>Part I</td><td data-label="번호" class="num">1–10</td><td data-label="들려주는 내용">한 사람의 말 한 문장 → 알맞은 응답 고르기</td><td data-label="재생">1회</td></tr>
+        <tr><td>Part II</td><td data-label="번호" class="num">11–20</td><td data-label="들려주는 내용">짧은 대화(3턴) → 이어질 응답 고르기</td><td data-label="재생">1회</td></tr>
+        <tr><td>Part III</td><td data-label="번호" class="num">21–30</td><td data-label="들려주는 내용">상황 안내 + 긴 대화 → 주제·세부·추론</td><td data-label="재생">1회</td></tr>
+        <tr><td>Part IV</td><td data-label="번호" class="num">31–36</td><td data-label="들려주는 내용">강의·안내방송·광고 등 담화 → 1문항</td><td data-label="재생">담화·질문 2회, 선택지 1회</td></tr>
+        <tr><td>Part V</td><td data-label="번호" class="num">37–40</td><td data-label="들려주는 내용">긴 담화 2개 → 각 2문항</td><td data-label="재생">담화·질문 2회, 선택지 1회</td></tr>
+      </tbody></table></div>
+    </div>
+  </details>
+
+  <details class="tp-sec lab-fold" data-fold="teps-hub-3" data-fold-wide>
+    <summary class="tp-sec-h"><h2>점수 등급</h2><span>0–600</span></summary>
+    <div class="lab-fold-b">
+    <ol class="tp-bands" aria-label="점수 등급표">
+      <li class="tp-band head" aria-hidden="true"><span>등급</span><span>점수</span><span>수준</span><span>자주 쓰이는 기준 (참고)</span><span>범위</span></li>
+      <li class="tp-band"><span class="g">1+급</span><span class="s">526–600</span><span class="lv">원어민 수준</span><span class="c"></span><span class="m"><i style="left:87.7%;width:12.3%"></i></span></li>
+      <li class="tp-band"><span class="g">1급</span><span class="s">453–525</span><span class="lv">원어민에 가까움</span><span class="c">외교관후보자 452</span><span class="m"><i style="left:75.5%;width:12.2%"></i></span></li>
+      <li class="tp-band"><span class="g">2+급</span><span class="s">387–452</span><span class="lv">상급</span><span class="c">외무영사직 385</span><span class="m"><i style="left:64.5%;width:11%"></i></span></li>
+      <li class="tp-band"><span class="g">2급</span><span class="s">327–386</span><span class="lv">중상급</span><span class="c">국가공무원 5·7급 340, 서울대 대학원 대체로 327(학과별 상이)</span><span class="m"><i style="left:54.5%;width:10%"></i></span></li>
+      <li class="tp-band"><span class="g">3+급</span><span class="s">268–326</span><span class="lv">중급</span><span class="c">7급 군무원 268</span><span class="m"><i style="left:44.7%;width:9.8%"></i></span></li>
+      <li class="tp-band"><span class="g">3급</span><span class="s">212–267</span><span class="lv">중하급</span><span class="c">9급 군무원 211</span><span class="m"><i style="left:35.3%;width:9.4%"></i></span></li>
+      <li class="tp-band"><span class="g">4+급 이하</span><span class="s">0–211</span><span class="lv">초급·기초</span><span class="c"></span><span class="m"><i style="left:0;width:35.3%"></i></span></li>
+    </ol>
+    <p class="tp-hint">등급표는 TEPS관리위원회 기준이며, 기관별 요구 점수는 해마다 바뀔 수 있으니 모집 공고를 확인하세요. 모의고사의 점수는 비공식 추정치입니다.</p>
+    </div>
+  </details>
+
+  <details class="tp-sec lab-fold" data-fold="teps-hub-4" data-fold-wide>
+    <summary class="tp-sec-h"><h2>알아 두세요</h2></summary>
+    <div class="lab-fold-b">
+    <ul class="tp-notes">
+      <li><span>모든 문항은 공식 샘플 문항의 <b>길이·구성·진행 방식만</b> 참고해 새로 쓴 것이며, 실제 기출 문항을 옮기지 않았습니다.</span></li>
+      <li><span>청해 음성은 상업적 이용이 허용된 AI 합성 음성으로 만들었습니다.</span></li>
+      <li><span>모의고사랩은 TEPS관리위원회와 관계없는 비공식 연습 사이트입니다.</span></li>
+    </ul>
+    </div>
+  </details>
+
+  
+</main>
+<footer class="lab-foot">
+  <div class="lab-foot-in">
+    <div class="lab-foot-brand"><span class="lab-brand-mark" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i></span>모의고사랩</div>
+    <div class="lab-foot-navs">
+    <nav aria-label="학습 자료">
+      <a href="../exams.html">모의고사 라이브러리</a>
+      <a href="../subjects.html">전체 과목</a><!-- [ia-nav] -->
+      
+      <a href="../teps/lessons.html">TEPS 레슨</a>
+      <a href="../teps/lectures.html">TEPS 영상 강의</a>
+      <a href="../teps/dictation.html">TEPS 청해 받아쓰기</a>
+      <a href="../teps/voca.html">TEPS VOCA</a>
+      <a href="../me.html">내 학습</a>
+    </nav>
+    <nav aria-label="사이트 정보">
+      <a href="../about.html">소개</a>
+      <a href="../contact.html">문의</a>
+      <a href="../terms.html">이용약관</a>
+      <a href="../privacy.html"><b>개인정보처리방침</b></a>
+    </nav>
+    </div>
+    <p class="lab-foot-note">모의고사랩의 모든 문항·지문·음성은 자체 제작한 연습용이며 실제 시험 문항이 아닙니다. TEPS는 서울대학교 TEPS관리위원회의 시험이며, 모의고사랩은 시험 주관 기관과 관계없는 비공식 연습 사이트입니다. 로그인하지 않으면 학습 기록은 이용자의 브라우저에만 저장됩니다. 커뮤니티 모의고사는 이용자가 만든 것으로, 운영자가 내용의 정확성을 확인하지 않습니다.</p>
+    <p class="lab-foot-copy">© 2026 모의고사랩</p>
+  </div>
+</footer>
+<script src="../assets/account.js" data-root="../" defer></script>
+<nav class="lab-tabbar" aria-label="빠른 이동"><a href="../index.html" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5h-5v5H5a1 1 0 0 1-1-1z"/></svg><span>홈</span></a><a href="../exams.html" aria-current="page" data-tab="exams"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2"/><circle cx="9.5" cy="9" r="1.6"/><circle cx="14.5" cy="9" r="1.6"/><circle cx="9.5" cy="14.5" r="1.6"/><path d="M13 14.5h3"/></svg><span>시험</span></a><a href="../teps/learn.html" data-tab="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C6.5 4.3 9.3 4.4 12 6c2.7-1.6 5.5-1.7 8-.5V19c-2.5-1.2-5.3-1.1-8 .5-2.7-1.6-5.5-1.7-8-.5z"/><path d="M12 6v13.5"/></svg><span>학습</span></a><a href="../search.html" data-tab="search" data-search-open><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m15.5 15.5 4.5 4.5"/></svg><span>검색</span></a><a href="../me.html" data-tab="me"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><span>내 학습</span></a></nav>
+
+<script>
+(function(){
+  try {
+    var h = JSON.parse(localStorage.getItem("mocklab-teps-v1")) || {history: []};
+    document.querySelectorAll("[data-last]").forEach(function(el){
+      var id = el.getAttribute("data-last");
+      var mine = h.history.filter(function(x){ return x.id === id; });
+      if (!mine.length) return;
+      var last = mine[mine.length - 1], best = Math.max.apply(null, mine.map(function(x){ return x.total; }));
+      el.classList.add("has");
+      el.innerHTML = "<span>풀이 <b>" + mine.length + "</b>번 · 최고 <b>" + (+best) + "</b>점</span>" +
+        '<span class="badge" title="최근 점수(추정)">최근 ' + (+last.total) + "</span>";
+      el.setAttribute("aria-label", "풀이 " + mine.length + "번, 최근 " + last.total + "점, 최고 " + best + "점 (추정)");
+    });
+  } catch (e) {}
+  // TEPS VOCA 진행(80일 OMR 점)
+  try {
+    var v = JSON.parse(localStorage.getItem("mocklab-voca-v1")) || {};
+    var days = v.days || {}, box = document.querySelector("[data-voca-days]"), html = "", started = 0, done = 0;
+    for (var d = 1; d <= 80; d++) {
+      var r = days[d], cls = "";
+      if (r && ((r.seen && r.seen.length) || r.quizBest != null)) { started++; cls = "on"; }
+      if (r && r.quizBest != null) { done++; cls = r.quizBest >= 90 ? "full" : "on"; }
+      html += '<i class="' + cls + '"></i>';
+    }
+    if (box) box.innerHTML = html;
+    var p = document.querySelector("[data-voca-prog]");
+    var srs = v.srs || {}, m = 0; for (var k in srs) if (srs[k] && srs[k].box >= 4) m++;
+    if (p && started) p.innerHTML = "학습한 Day <b>" + started + "</b> · 마스터 <b>" + m + "</b>단어";
+  } catch (e) {}
+  // practice> 맞춤 모의고사 진행
+  try {
+    var pr = JSON.parse(localStorage.getItem("mocklab-exam-practice-v1")) || {};
+    var pp = document.querySelector("[data-prc-prog]"), ph = Array.isArray(pr.history) ? pr.history : [];
+    if (pp && ph.length) pp.innerHTML = "맞춤 모의고사 <b>" + ph.length + "</b>번";
+  } catch (e) {}
+  // <practice
+  // [daily-plan] 학습 플랜 D-day · 매일 TEPS 연속 기록
+  try {
+    var pl = JSON.parse(localStorage.getItem("mocklab-teps-plan-v1"));
+    var pe = document.querySelector("[data-plan-prog]");
+    if (pe && pl && pl.inputs && pl.inputs.date) {
+      var td = new Date(); td.setHours(12, 0, 0, 0);
+      var dd = Math.round((new Date(pl.inputs.date + "T12:00:00") - td) / 864e5);
+      if (dd >= 0) pe.innerHTML = "시험까지 <b>" + (dd ? "D-" + dd : "D-day") + "</b>";
+    }
+    var dy = JSON.parse(localStorage.getItem("mocklab-teps-daily-v1")) || {}, dd2 = dy.days || {}, n = 0;
+    var ymd = function (d) { return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); };
+    var c = new Date(); if (!(dd2[ymd(c)] && dd2[ymd(c)].done)) c.setDate(c.getDate() - 1);
+    while (dd2[ymd(c)] && dd2[ymd(c)].done) { n++; c.setDate(c.getDate() - 1); }
+    var de = document.querySelector("[data-daily-prog]");
+    if (de && n) de.innerHTML = "연속 <b>" + n + "</b>일";
+  } catch (e) {}
+  // 영상 강의 진행
+  try {
+    var lv = JSON.parse(localStorage.getItem("mocklab-lectures-v1")) || {};
+    var nv = Object.keys(lv.done || {}).length, vp = document.querySelector("[data-vid-prog]");
+    if (vp && nv) vp.innerHTML = "다 본 강의 <b>" + nv + "</b>편";
+  } catch (e) {}
+  // TEPS 레슨 진행
+  try {
+    var ls = JSON.parse(localStorage.getItem("mocklab-lessons-v1")) || {};
+    var nd = Object.keys(ls.done || {}).length, lp = document.querySelector("[data-lsn-prog]");
+    if (lp && nd) lp.innerHTML = "완료한 레슨 <b>" + nd + "</b>개";
+  } catch (e) {}
+})();
+</script>
+</body>
+</html>

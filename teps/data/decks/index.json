@@ -1,0 +1,157 @@
+{
+ "decks": [
+  {
+   "id": "teps",
+   "title": "TEPS VOCA 80일",
+   "short": "TEPS 80일",
+   "kind": "teps",
+   "exams": [
+    "teps"
+   ],
+   "description": "TEPS 빈출 구어·연어·학술어를 핵심 30일 + 심화 30일 + 실전 20일로. 기본 단어장이에요.",
+   "url": "voca.json",
+   "words": 3225,
+   "days": 80
+  },
+  {
+   "id": "grad-academic",
+   "title": "대학원 영어 학술어휘",
+   "short": "학술어휘",
+   "kind": "academic",
+   "exams": [
+    "hanyang",
+    "teps"
+   ],
+   "description": "대학원 영어시험 독해 지문과 논문에 자주 나오는 학술 어휘. 하루 30단어씩, 자주 붙어 다니는 짝(연어)과 같은 계열 단어까지 함께 익혀요.",
+   "url": "decks/grad-academic.json",
+   "words": 600,
+   "days": 20
+  },
+  {
+   "id": "teps-spoken",
+   "title": "TEPS 청해 구어 표현",
+   "short": "구어 표현",
+   "kind": "spoken",
+   "exams": [
+    "teps"
+   ],
+   "description": "TEPS 청해 Part 1·2에 나오는 일상 구어 표현. 표현이 들어간 한 줄과 자연스러운 응답을 함께 익히고 ‘알맞은 응답 고르기’로 연습해요. TEPS 60일 단어장과 겹치지 않는 표현만 담았어요.",
+   "url": "decks/teps-spoken.json",
+   "words": 305,
+   "days": 11
+  },
+  {
+   "id": "confusables",
+   "title": "혼동 어휘",
+   "short": "혼동 어휘",
+   "kind": "confusable",
+   "exams": [
+    "teps",
+    "hanyang"
+   ],
+   "description": "affect·effect처럼 헷갈리는 단어 묶음. 둘을 가르는 기준과 예문으로 익히고 ‘둘 중 고르기’로 확인해요.",
+   "url": "decks/confusables.json",
+   "words": 325,
+   "days": 11,
+   "groups": 156
+  },
+  {
+   "id": "phrasal-verbs",
+   "title": "구동사 — 불변화사로 익히기",
+   "short": "구동사",
+   "kind": "phrasal",
+   "exams": [
+    "teps"
+   ],
+   "description": "up·out·off 같은 불변화사의 핵심 뜻으로 묶은 구동사. 하루에 불변화사 하나씩, 그림이 같은 표현을 모아 외워요.",
+   "url": "decks/phrasal-verbs.json",
+   "words": 260,
+   "days": 10
+  },
+  {
+   "id": "kh-core",
+   "title": "한국사 핵심 연표·인물",
+   "short": "한국사 핵심",
+   "kind": "history",
+   "exams": [
+    "kh"
+   ],
+   "description": "한국사능력검정시험(심화)에 자주 나오는 사건·인물·제도·문화유산을 시대 순으로 묶은 암기 카드예요. 시기와 한 줄 설명을 함께 외워요.",
+   "url": "decks/kh-core.json",
+   "words": 405,
+   "days": 21,
+   "lang": "ko"
+  },
+  {
+   "id": "eju-ja",
+   "title": "EJU 日本語 어휘·표현",
+   "short": "EJU 어휘",
+   "kind": "japanese",
+   "exams": [
+    "ejuja"
+   ],
+   "description": "EJU 読解·聴解·記述에 자주 나오는 아카데믹 일본어 어휘·접속 표현·문형·강의 표현이에요. 한자·읽기(후리가나)·뜻·새로 쓴 예문을 함께 외워요.",
+   "url": "decks/eju-ja.json",
+   "words": 296,
+   "days": 12,
+   "lang": "ja"
+  },
+  {
+   "id": "eju-sg",
+   "title": "EJU 総合科目 용어",
+   "short": "総合科目 용어",
+   "kind": "japanese",
+   "exams": [
+    "ejusg"
+   ],
+   "description": "EJU 総合科目(政治·経済·社会·地理·歴史)의 핵심 용어예요. 한자·읽기·한국어 뜻과, 용어를 설명하는 일본어 한 문장·시험 포인트를 함께 외워요.",
+   "url": "decks/eju-sg.json",
+   "words": 213,
+   "days": 11,
+   "lang": "ja"
+  },
+  {
+   "id": "jlpt-n2",
+   "title": "JLPT N2 핵심 어휘",
+   "short": "N2 어휘",
+   "kind": "japanese",
+   "exams": [
+    "jlptn2"
+   ],
+   "description": "JLPT N2 文字・語彙에 맞춘 어휘 카드예요. 한자어 명사·동사·형용사·부사·접사 복합어·관용 표현을 읽기(후리가나)·뜻·새로 쓴 예문과 함께 외워요.",
+   "url": "decks/jlpt-n2.json",
+   "words": 598,
+   "days": 20,
+   "lang": "ja"
+  },
+  {
+   "id": "jlpt-n1",
+   "title": "JLPT N1 핵심 어휘",
+   "short": "N1 어휘",
+   "kind": "japanese",
+   "exams": [
+    "jlptn1"
+   ],
+   "description": "JLPT N1 수준의 추상적·격식 어휘와 관용 표현 카드예요. 漢字読み 함정(長音·促音·특수한 읽기)과 用法 포인트를 팁으로 붙였어요.",
+   "url": "decks/jlpt-n1.json",
+   "words": 604,
+   "days": 21,
+   "lang": "ja"
+  },
+  {
+   "id": "jlpt-grammar",
+   "title": "JLPT N1·N2 문형",
+   "short": "문형",
+   "kind": "japanese",
+   "exams": [
+    "jlptn2",
+    "jlptn1"
+   ],
+   "description": "N2 80개·N1 70개 문형을 뜻·접속·예문과 헷갈리는 표현으로 정리했어요. 팁 줄에 '접속 ｜ 헷갈림'이 있어요.",
+   "url": "decks/jlpt-grammar.json",
+   "words": 150,
+   "days": 10,
+   "lang": "ja"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+/* 모의고사랩 맞춤 모의고사 (practice/) — platform.css(pf-*, me-*) 위에 얹는다 */
+.pr-wrap .pf-btn{cursor:pointer;justify-content:center;transition:transform var(--lab-dur) var(--lab-ease),box-shadow var(--lab-dur)}
+.pr-wrap .pf-btn:hover{box-shadow:0 8px 20px -10px color-mix(in srgb,var(--lab-ink) 70%,transparent)}
+.pr-wrap .pf-btn:active{transform:translateY(1px)}
+.pr-wrap .pf-btn:disabled{opacity:.45;cursor:default;box-shadow:none}
+.pr-wrap .pf-btn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.pr-wrap .me-chip{cursor:pointer}
+
+.pr-exams{display:flex;flex-wrap:wrap;gap:6px;margin:26px 0 0}
+
+/* 오늘의 추천 */
+.pr-hero{margin-top:18px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px 28px;align-items:center;background:var(--lab-paper);border:1px solid var(--lab-rule);border-left:4px solid var(--lab-omr);border-radius:var(--lab-r-lg);padding:20px clamp(18px,3vw,28px)}
+.pr-hero-b{display:grid;gap:4px;min-width:0}
+.pr-k{font:500 12.5px var(--lab-sans);color:var(--lab-muted)}
+.pr-hero h2{margin:0;font-size:clamp(20px,2.4vw,25px);letter-spacing:-.02em;line-height:1.3}
+.pr-hero p{margin:0;color:var(--lab-muted);font-size:14.5px;line-height:1.65}
+.pr-go{padding:12px 20px;font-size:15px}
+.pr-tiles{margin-top:12px}
+
+/* 모드 카드 */
+.pr-sec-h{margin-top:44px}
+.pr-modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pr-mode{display:flex;flex-direction:column;gap:12px;background:var(--lab-paper);border:1px solid var(--lab-rule);border-radius:var(--lab-r-lg);padding:18px 20px;min-width:0}
+.pr-mode > .pf-btn{margin-top:auto;align-self:flex-start;min-width:112px}
+.pr-mode-h{display:flex;gap:12px;align-items:flex-start}
+.pr-mode-h h3{margin:0;font-size:17px;letter-spacing:-.015em}
+.pr-mode-h p{margin:3px 0 0;color:var(--lab-muted);font-size:13.5px;line-height:1.6}
+.pr-ic{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--lab-accent-soft);color:var(--lab-accent)}
+.pr-ic svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.pr-seg{display:flex;flex-wrap:wrap;gap:4px}
+.pr-segb{border:1px solid var(--lab-rule-strong);background:transparent;color:var(--lab-ink);border-radius:var(--lab-r-pill);padding:5px 12px;font:500 13px var(--lab-sans);cursor:pointer;min-height:32px}
+.pr-segb:hover{border-color:var(--lab-ink)}
+.pr-segb[aria-pressed="true"]{background:var(--lab-ink);border-color:var(--lab-ink);color:var(--lab-ground)}
+.pr-note{margin:0;font-size:13px;color:var(--lab-muted)}
+.pr-note b{font-family:var(--lab-mono);color:var(--lab-ink)}
+.pr-err{color:var(--lab-warn)}
+
+/* 유형별 실력 */
+.pr-mastery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.pr-msec{background:var(--lab-paper);border:1px solid var(--lab-rule);border-radius:var(--lab-r-lg);padding:14px 18px 8px;min-width:0;--c:var(--lab-sec-g)}
+.pr-msec[data-c="L"]{--c:var(--lab-sec-l)}.pr-msec[data-c="V"]{--c:var(--lab-sec-v)}.pr-msec[data-c="R"]{--c:var(--lab-sec-r)}
+.pr-msec h3{margin:0 0 4px;font-size:14.5px;display:flex;align-items:center;gap:8px}
+.pr-msec h3 .dot{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.pr-mlist{list-style:none;margin:0;padding:0}
+.pr-mlist li{display:grid;grid-template-columns:minmax(0,1fr) minmax(70px,.9fr) 56px;grid-template-areas:"name bar val" "meta meta meta";gap:2px 12px;align-items:center;padding:10px 0;border-top:1px solid var(--lab-rule)}
+.pr-mlist li:first-child{border-top:0}
+.pr-mlist li:has(.pr-learn){grid-template-areas:"name bar val" "meta meta meta" "learn learn learn"}
+.pr-mname{grid-area:name;display:flex;flex-direction:column;min-width:0}
+.pr-mname b{font-size:14px;font-weight:600}
+.pr-mname small{font-size:12px;color:var(--lab-faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pr-mbar{grid-area:bar;position:relative;display:block;height:8px;border-radius:4px;background:var(--lab-sunk)}
+.pr-mbar i{display:block;height:100%;border-radius:4px;background:var(--c)}
+.pr-mbar em{position:absolute;top:-3px;width:2px;height:14px;margin-left:-1px;border-radius:1px;background:var(--lab-ink);opacity:.55}
+.pr-mval{grid-area:val;display:flex;align-items:center;justify-content:flex-end;gap:3px}
+.pr-mval b{font:600 14px var(--lab-mono)}
+.pr-tr{display:inline-grid;place-items:center;width:16px;height:16px;border-radius:50%}
+.pr-tr svg{width:11px;height:11px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.pr-tr.up{color:var(--lab-ok);background:var(--lab-ok-soft)}
+.pr-tr.down{color:var(--lab-warn);background:var(--lab-warn-soft)}
+.pr-mmeta{grid-area:meta;display:flex;align-items:center;gap:8px;font:12px var(--lab-mono);color:var(--lab-muted)}
+.pr-lv{font:600 11px var(--lab-sans);border-radius:var(--lab-r-pill);padding:1px 8px;background:var(--lab-sunk);color:var(--lab-muted)}
+.lv-strong .pr-lv{background:var(--lab-ok-soft);color:var(--lab-ok)}
+.lv-weak .pr-lv,.lv-focus .pr-lv{background:var(--lab-warn-soft);color:var(--lab-warn)}
+.pr-spark{color:var(--c);overflow:visible;margin-left:auto}
+.pr-mlist li.is-weak .pr-mname b::after{content:"약점";margin-left:6px;font:600 10.5px var(--lab-sans);color:var(--lab-omr);background:var(--lab-omr-soft);border-radius:var(--lab-r-pill);padding:1px 7px;vertical-align:1px}
+.pr-learn{grid-area:learn;display:flex;flex-wrap:wrap;gap:4px 6px;margin-top:4px}
+.pr-learn a{display:inline-flex;align-items:baseline;gap:5px;font-size:12.5px;color:var(--lab-accent);text-decoration:none;border:1px solid var(--lab-rule);border-radius:var(--lab-r-pill);padding:3px 10px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pr-learn a:hover{border-color:var(--lab-accent)}
+.pr-learn small{font:600 10.5px var(--lab-sans);color:var(--lab-muted)}
+.pr-legend{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center}
+.pr-legend span{display:inline-flex;align-items:center;gap:6px}
+.pr-k-bar{display:inline-block;width:18px;height:6px;border-radius:3px;background:var(--lab-sec-g)}
+.pr-k-raw{display:inline-block;width:2px;height:12px;background:var(--lab-ink);opacity:.55}
+.pr-empty{margin:0 0 12px}
+
+.pr-att li{grid-template-columns:42px minmax(0,1fr) auto auto}
+.pr-att a,.pr-att em{font-size:12.5px;white-space:nowrap}
+.pr-att a{color:var(--lab-accent)}
+.pr-att em{font-style:normal;color:var(--lab-faint);background:none;padding:0;font-weight:400}
+.pr-data p button{margin-top:4px}
+
+/* 내 학습 조각 */
+.pr-meweak{margin-top:0}
+
+@media (max-width:900px){
+  .pr-modes,.pr-mastery{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .pr-hero{grid-template-columns:1fr;border-left-width:1px;border-top:4px solid var(--lab-omr)}
+  .pr-go{width:100%}
+  .pr-mode > .pf-btn{align-self:stretch}
+  .pr-mlist li{grid-template-columns:minmax(0,1fr) 52px;grid-template-areas:"name val" "bar bar" "meta meta"}
+  .pr-mlist li:has(.pr-learn){grid-template-areas:"name val" "bar bar" "meta meta" "learn learn"}
+  .pr-mbar{margin:4px 0 2px}
+}
+@media (pointer:coarse){
+  .pr-segb{min-height:40px;padding-inline:14px}
+}
+/* 좁은 화면: 유형 설명·관련 강의 이름을 말줄임 대신 줄바꿈(모바일 잘림 점검 2026-10-03) */
+@media (max-width:900px){ .pr-mname small{white-space:normal;overflow:visible} .pr-learn a{white-space:normal;overflow:visible;overflow-wrap:anywhere} }
+
+/* [daily-plan] 난이도 필터 · TEPS 입구 링크 */
+.pr-links{display:flex;flex-wrap:wrap;gap:6px 16px;margin:12px 0 0;font-size:14px}
+.pr-links a{color:var(--lab-accent);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--lab-accent) 35%,transparent)}
+.pr-links a:hover{border-bottom-color:var(--lab-accent)}
+.pr-lvrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 14px}
+.pr-lvk{font:600 13px var(--lab-sans);color:var(--lab-muted)}
+
+/* [daily-plan] 매일 TEPS (teps/daily.html) */
+.dy-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
+.dy-hero{margin-top:14px}
+.dy-go{display:flex;flex-direction:column;gap:8px;align-items:stretch}
+.dy-go .me-chip{text-align:center;text-decoration:none}
+.dy-items{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.dy-items li{--c:var(--lab-sec-g);display:grid;gap:2px;background:var(--lab-paper);border:1px solid var(--lab-rule);border-top:3px solid var(--c);border-radius:var(--lab-r);padding:10px 12px;min-width:0}
+.dy-items li[data-c="L"]{--c:var(--lab-sec-l)}.dy-items li[data-c="V"]{--c:var(--lab-sec-v)}.dy-items li[data-c="R"]{--c:var(--lab-sec-r)}
+.dy-items b{font-size:14px}
+.dy-items span{font-size:13px;color:var(--lab-muted)}
+.dy-items small{font-size:12px;color:var(--lab-faint);overflow-wrap:anywhere}
+.dy-warn{color:var(--lab-warn)}
+.dy-warn b{font-family:var(--lab-mono)}
+.dy-toggle{display:flex;gap:10px;align-items:flex-start;background:var(--lab-paper);border:1px solid var(--lab-rule);border-radius:var(--lab-r);padding:12px 14px;cursor:pointer;max-width:72ch}
+.dy-toggle input{margin-top:4px;width:18px;height:18px;flex:none;accent-color:var(--lab-ink)}
+.dy-toggle span{display:grid;gap:2px}
+.dy-toggle small{font-size:13px;color:var(--lab-muted);line-height:1.6}
+.dy-cal{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(14,minmax(0,1fr));gap:4px}
+.dy-cal a{display:grid;justify-items:center;gap:3px;padding:6px 0;border-radius:var(--lab-r);text-decoration:none;color:var(--lab-muted)}
+.dy-cal a:hover{background:var(--lab-sunk)}
+.dy-cal i{width:16px;height:16px;border-radius:50%;border:1.5px solid var(--lab-rule-strong)}
+.dy-cal .open i{border-color:var(--lab-omr);background:var(--lab-omr-soft)}
+.dy-cal .done i{border-color:var(--lab-ok);background:var(--lab-ok)}
+.dy-cal .cur a{background:var(--lab-sunk);color:var(--lab-ink)}
+.dy-cal small{font:500 11px var(--lab-mono)}
+@media (max-width:600px){
+  .dy-tiles{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+  .dy-tiles div{padding:10px}
+  .dy-tiles b{font-size:22px}
+  .dy-tiles em{white-space:normal;overflow:visible}
+  .dy-items{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .dy-cal{grid-template-columns:repeat(7,minmax(0,1fr))}
+}

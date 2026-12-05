@@ -1,0 +1,306 @@
+{
+ "subject": "eju",
+ "lectures": [
+  {
+   "id": "eju-math-course",
+   "subject": "eju",
+   "title": "数学 コース1 vs コース2: 선택과 마크 요령",
+   "sec": "MA",
+   "order": 2,
+   "level": "기초",
+   "lesson_id": "eju-course2",
+   "summary": "어느 코스를 볼지는 지원 학부가 정해요. 2026 시라버스의 범위 차이(コース1 항목 1–7, コース2 1–20), 「解答コース」 마킹, 기호 하나 = 한 칸(㊀ ⓪ ① 순서), 이어지는 답과 80분 운영 요령을 정리해요.",
+   "duration": 368.1,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "who",
+     "title": "코스는 대학이 정해요"
+    },
+    {
+     "id": "range",
+     "title": "범위: 1–7 vs 1–20"
+    },
+    {
+     "id": "add",
+     "title": "コース2에 더해지는 13항목"
+    },
+    {
+     "id": "study",
+     "title": "공부 조언 (경향)"
+    },
+    {
+     "id": "course-mark",
+     "title": "解答コース 마킹"
+    },
+    {
+     "id": "quiz1",
+     "title": "퀴즈: 解答コース"
+    },
+    {
+     "id": "marks",
+     "title": "기호 하나 = 한 칸"
+    },
+    {
+     "id": "chain",
+     "title": "이어지는 답"
+    },
+    {
+     "id": "pace",
+     "title": "80분 운영 (예)"
+    },
+    {
+     "id": "quiz2",
+     "title": "퀴즈: 분수 마킹"
+    },
+    {
+     "id": "outro",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "eju-overview",
+   "subject": "eju",
+   "title": "EJU 한눈에: 과목·시간·점수 구조",
+   "sec": "ALL",
+   "order": 1,
+   "level": "기초",
+   "lesson_id": "eju-overview",
+   "summary": "日本語 125분(記述 30 → 読解 40 → 聴読解・聴解 약 55)의 흐름, 0–200·0–50 점수 범위와 척도 점수, 聴読解와 聴解의 차이, 数学 마크시트 칸 채우기, 2026년 일정을 한 번에 잡아요.",
+   "duration": 410.2,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "subjects",
+     "title": "과목은 네 가지"
+    },
+    {
+     "id": "terms",
+     "title": "日本語의 네 영역"
+    },
+    {
+     "id": "flow",
+     "title": "日本語 125분의 흐름"
+    },
+    {
+     "id": "scores",
+     "title": "점수 범위와 척도 점수"
+    },
+    {
+     "id": "kijutsu",
+     "title": "記述은 수준으로"
+    },
+    {
+     "id": "quiz1",
+     "title": "퀴즈: 読解 점수"
+    },
+    {
+     "id": "choudokkai",
+     "title": "聴読解: 보면서 듣기"
+    },
+    {
+     "id": "choukai",
+     "title": "聴解: 소리로만 (퀴즈)"
+    },
+    {
+     "id": "math",
+     "title": "数学 마크시트"
+    },
+    {
+     "id": "schedule",
+     "title": "2026년 일정"
+    },
+    {
+     "id": "outro",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "eju-reading-types",
+   "subject": "eju",
+   "title": "読解 유형별 풀이 전략",
+   "sec": "JA",
+   "order": 3,
+   "level": "기초",
+   "lesson_id": "eju-reading",
+   "summary": "読解 40분을 한 문항 약 1분 30초 페이스(공부 조언)로, 질문 먼저 읽고 근거 찾기. 主旨(しかし·つまり·〜のではないか 뒤), 下線部·指示語·空欄(앞뒤), 理由, 掲示·メール·グラフ(선택지 대조), 바꿔 말한 정답까지 유형별로 정리해요.",
+   "duration": 359.2,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "glance",
+     "title": "読解 한눈에"
+    },
+    {
+     "id": "pace",
+     "title": "40분 페이스 (조언)"
+    },
+    {
+     "id": "order",
+     "title": "질문 먼저 읽기"
+    },
+    {
+     "id": "shushi",
+     "title": "主旨: 신호 뒤를 읽기"
+    },
+    {
+     "id": "kasen",
+     "title": "下線部 · 指示語"
+    },
+    {
+     "id": "riyuu",
+     "title": "理由 · 空欄"
+    },
+    {
+     "id": "practical",
+     "title": "掲示 · メール · グラフ"
+    },
+    {
+     "id": "paraphrase",
+     "title": "정답은 바꿔 말한다"
+    },
+    {
+     "id": "quiz1",
+     "title": "퀴즈: 主旨"
+    },
+    {
+     "id": "quiz2",
+     "title": "퀴즈: 掲示"
+    },
+    {
+     "id": "outro",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "eju-rika-choice",
+   "subject": "eju",
+   "title": "理科 과목 선택 전략: 物理·化学·生物 중 두 과목",
+   "sec": "SC",
+   "order": 1,
+   "level": "기초",
+   "lesson_id": "eju-rika",
+   "summary": "物理·化学·生物 중 두 과목을 시험 당일 고르는 규칙, 답안지 앞뒷면 「解答科目」 마킹, 모집 요강에서 시작하는 선택, 계열별 흔한 조합과 과목 성격(경향), 80분 배분 예, 2026년 개정 시라버스를 정리해요.",
+   "duration": 357.6,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "rules",
+     "title": "공식 규칙 세 가지"
+    },
+    {
+     "id": "sheet",
+     "title": "답안지: 앞면과 뒷면"
+    },
+    {
+     "id": "require",
+     "title": "출발점은 모집 요강"
+    },
+    {
+     "id": "combos",
+     "title": "계열별 흔한 조합 (경향)"
+    },
+    {
+     "id": "character",
+     "title": "세 과목의 성격"
+    },
+    {
+     "id": "quiz1",
+     "title": "퀴즈: 답안 마킹"
+    },
+    {
+     "id": "time",
+     "title": "80분, 두 과목 나누기"
+    },
+    {
+     "id": "syllabus",
+     "title": "2026년 시라버스 변경"
+    },
+    {
+     "id": "quiz2",
+     "title": "퀴즈: 2026 개정"
+    },
+    {
+     "id": "study",
+     "title": "공부는 이렇게"
+    },
+    {
+     "id": "outro",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "eju-sogo-guide",
+   "subject": "eju",
+   "title": "総合科目 공략: 출제 범위와 시사 대비",
+   "sec": "SG",
+   "order": 1,
+   "level": "기초",
+   "lesson_id": "eju-sogo",
+   "summary": "2026 시라버스의 목적과 범위(政治・経済・社会 · 地理 · 근대화 이후 歴史), 「時事」 대신 国際情勢の変容·日本経済の現状을 대비하는 법, 흐름·인과 중심 공부법, 자료 읽기와 오답 기록을 정리해요. 시차·名目/実質 퀴즈 포함.",
+   "duration": 389.9,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "rules",
+     "title": "기본 규칙"
+    },
+    {
+     "id": "aim",
+     "title": "무엇을 재는 시험인가"
+    },
+    {
+     "id": "scope",
+     "title": "출제 범위 세 갈래"
+    },
+    {
+     "id": "news",
+     "title": "「時事」는 어떻게?"
+    },
+    {
+     "id": "quiz1",
+     "title": "퀴즈: 시차 계산"
+    },
+    {
+     "id": "flow",
+     "title": "암기보다 흐름과 인과"
+    },
+    {
+     "id": "method",
+     "title": "자료 읽기와 오답 기록"
+    },
+    {
+     "id": "count",
+     "title": "문제 수 감각 (예)"
+    },
+    {
+     "id": "quiz2",
+     "title": "퀴즈: 名目과 実質"
+    },
+    {
+     "id": "outro",
+     "title": "정리"
+    }
+   ]
+  }
+ ]
+}
