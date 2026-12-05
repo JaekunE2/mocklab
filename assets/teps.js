@@ -618,6 +618,7 @@
       <div class="tp-omr">${omrHTML(res.ans, { reveal: true })}</div></div></aside></div>`;
     const ad = document.getElementById("tp-ad-result");
     $("#app").innerHTML = $("#app").innerHTML.replace("{{AD_RESULT}}", ad ? ad.innerHTML : "");
+    if (window.MockRequest) window.MockRequest.mountResult($("#app").querySelector(".tp-result"), "teps", TID);   // [mock-request] 다음 회차 / 모의고사 더 요청하기
   }
 
   /* ---------- 연습 모드 ---------- */

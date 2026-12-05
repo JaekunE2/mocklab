@@ -1,0 +1,50 @@
+/* 모의고사 더 요청하기 — 결과 카드·허브 링크·요청 페이지 (assets/mock-request.js) */
+.mreq-card{margin-top:18px;padding:14px 16px;border:1px solid var(--lab-rule);border-radius:var(--lab-r);background:var(--lab-paper);display:grid;gap:8px;min-width:0}
+.mreq-card.all{border-color:var(--lab-accent);background:var(--lab-accent-soft)}
+.mreq-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;min-width:0}
+.mreq-top b{font-size:15px;line-height:1.4;overflow-wrap:anywhere}
+.mreq-k{font:600 11px var(--lab-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--lab-muted)}
+.mreq-card.all .mreq-k{color:var(--lab-accent)}
+.mreq-p{margin:0;font-size:13px;line-height:1.6;color:var(--lab-muted);overflow-wrap:anywhere}
+.mreq-acts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.mreq-more{font-size:13px;color:var(--lab-muted);text-decoration:underline;text-underline-offset:3px}
+.mreq-more:hover{color:var(--lab-ink)}
+
+.mreq-hub{margin:14px 0 0;font-size:13px;color:var(--lab-muted);text-align:right}
+.mreq-hub a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.mreq-hub a:hover{color:var(--lab-ink)}
+.mreq-hub.all{text-align:left;padding:10px 14px;border:1px solid var(--lab-accent);border-radius:var(--lab-r);background:var(--lab-accent-soft)}
+.mreq-hub.all a{color:var(--lab-accent);font-weight:600}
+
+/* request.html */
+.mreq-page{max-width:720px}
+.mreq-page .tp-h1{font-size:clamp(26px,4vw,38px)}
+.mreq-form{display:grid;gap:16px;margin-top:22px;padding:18px;border:1px solid var(--lab-rule);border-radius:var(--lab-r-lg,12px);background:var(--lab-paper)}
+.mreq-f{display:grid;gap:6px;min-width:0}
+.mreq-f[hidden],.mreq-prog[hidden],.mreq-out[hidden]{display:none}
+.mreq-f>span{font-size:13px;font-weight:600}
+.mreq-f>span small{font-weight:400;color:var(--lab-muted);margin-left:6px}
+.mreq-f select,.mreq-f input,.mreq-f textarea{width:100%;min-width:0;font:15px var(--lab-sans);color:var(--lab-ink);background:var(--lab-ground);border:1px solid var(--lab-rule-strong);border-radius:var(--lab-r-sm,6px);padding:9px 11px}
+.mreq-f textarea{min-height:120px;resize:vertical;line-height:1.6}
+.mreq-f select:focus,.mreq-f input:focus,.mreq-f textarea:focus{outline:2px solid var(--lab-accent);outline-offset:1px}
+.mreq-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:560px){.mreq-2{grid-template-columns:1fr}}
+.mreq-prog{margin:0;font-size:13px;color:var(--lab-muted);line-height:1.6}
+.mreq-prog b{color:var(--lab-accent)}
+.mreq-count{justify-self:end;font:12px var(--lab-mono);color:var(--lab-muted)}
+.mreq-note{margin:0;font-size:12.5px;color:var(--lab-muted);line-height:1.6}
+.mreq-send-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.mreq-out{margin:0;padding:10px 12px;border-radius:var(--lab-r-sm,6px);font-size:14px;line-height:1.6;background:var(--lab-sunk,transparent);overflow-wrap:anywhere}
+.mreq-out.ok{background:var(--lab-ok-soft);color:var(--lab-ink)}
+.mreq-out.err{background:var(--lab-omr-soft);color:var(--lab-omr-ink)}
+.mreq-out .tp-btn{margin-left:6px;vertical-align:middle}
+.mreq-sec{margin-top:30px}
+.mreq-sec h2{font-size:17px;margin:0 0 10px;display:flex;align-items:center;gap:10px}
+.mreq-sec h2 button{margin-left:auto}
+.mreq-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.mreq-list li{padding:10px 12px;border:1px solid var(--lab-rule);border-radius:var(--lab-r-sm,6px);min-width:0}
+.mreq-li-h{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;font-size:14px}
+.mreq-li-h span{font-size:12px;color:var(--lab-muted)}
+.mreq-via{margin-left:auto}
+.mreq-list p{margin:4px 0 0;font-size:13px;color:var(--lab-muted);overflow-wrap:anywhere}
+.mreq-list .mreq-empty{color:var(--lab-muted);font-size:13px;border-style:dashed}

@@ -1,0 +1,40 @@
+# Cloudflare Pages 응답 헤더 (build.py가 site/로 복사). 규칙은 최대 100개.
+# CSP(Content-Security-Policy)는 일부러 넣지 않았다: AdSense는 여러 Google 도메인에서
+# 스크립트·iframe·이미지를 불러오고 그 목록이 수시로 바뀌어, CSP가 광고를 깨뜨리기 쉽다. docs/DEPLOY.md 참고.
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Strict-Transport-Security: max-age=31536000
+
+# 한 요청이 여러 규칙에 걸리면 헤더가 합쳐지므로(값이 쉼표로 이어짐) 규칙끼리 겹치지 않게 썼다.
+# CSS·JS·아이콘: 파일 이름에 버전이 없으므로 1시간만 캐시
+/assets/*
+  Cache-Control: public, max-age=3600
+
+# 청해 음성(mp3): 내용이 바뀌면 다시 빌드·배포. 1주 캐시
+/teps/data/audio/*
+  Cache-Control: public, max-age=604800
+
+# 강의 음성(mp3)
+/teps/data/lectures/:id/audio.mp3
+  Cache-Control: public, max-age=604800
+
+# 그 밖의 HTML·JSON은 Pages 기본값(매번 ETag로 재검증)을 쓴다 → 고치면 바로 반영
+
+# 서비스 워커: 항상 새로 확인(오래 캐시하면 새 버전 배포가 늦게 퍼진다)
+/sw.js
+  Cache-Control: no-cache
+  Service-Worker-Allowed: /
+
+# 웹 앱 매니페스트
+/site.webmanifest
+  Content-Type: application/manifest+json; charset=utf-8
+  Cache-Control: no-cache
+
+# Android 앱(TWA) 연결 확인 파일 — config.json에 패키지 이름·서명 지문이 있을 때만 생성
+/.well-known/assetlinks.json
+  Content-Type: application/json
+  Access-Control-Allow-Origin: *

@@ -649,6 +649,9 @@ python tools/agent_server.py --port 5192   # 5191을 다른 서버가 쓰고 있
 
   /* ---------- 시작 ---------- */
   (async function init() {
+    /* [mock-request] request.html의 "Agent 창에서 바로 만들기": ?ask=<요청 문구>를 입력란에 미리 채운다(보내지는 않음) */
+    const ask = (new URLSearchParams(location.search).get("ask") || "").slice(0, 4000);
+    if (ask) { ui.input.value = ask; S.askPrefill = true; }
     typesLabel(); autosize();
     let st = null;
     try {
@@ -667,6 +670,6 @@ python tools/agent_server.py --port 5192   # 5191을 다른 서버가 쓰고 있
     $("#ag-cost-note").textContent = `시험 하나 = 기본 ${st.costs.base} + 문항당 ${st.costs.per_item} 크레딧, 문항 교체는 문항당 ${st.costs.regen_per_item}. 지금은 연습용 크레딧이라 결제는 없어요.`;
     const q = new URLSearchParams(location.search).get("c") || ls.get("mocklab-agent-conv");
     await loadSide();
-    if (q && /^[a-z0-9-]+$/.test(q)) await openConv(q, true); else hello();
+    if (q && /^[a-z0-9-]+$/.test(q) && !S.askPrefill) await openConv(q, true); else hello();   // [mock-request] ask가 있으면 새 대화로
   })();
 })();
