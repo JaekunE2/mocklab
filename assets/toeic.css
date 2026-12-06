@@ -1,0 +1,30 @@
+/* TOEIC 플러그인 스타일 — toeic.js와 짝. 색은 사이트 토큰(--lab-*)만 쓴다. */
+/* 직접 만든 글·표 자료(Part 3·4 그래픽, Part 6·7 지문)는 출처 줄을 숨김 — 사진(.img)만 만든 이·이용 조건을 보여 준다 */
+html.ex-toeic .ex-src:not(.img) .ex-credit{display:none}
+html.ex-toeic .ex-src:not(.img){max-width:72ch}
+html.ex-toeic .ex-src-text{font-family:var(--lab-serif,Georgia,"Times New Roman",serif);font-size:15.5px;line-height:1.75}
+html.ex-toeic .ex-src-table{width:100%;margin:2px 0}
+html.ex-toeic .ex-src-table tr:first-child td{font-weight:600;background:var(--lab-sunk)}
+html.ex-toeic .ex-src-table td:first-child{text-align:left}
+html.ex-toeic .ex-src figcaption:empty{display:none}
+html.ex-toeic .tp-script div{white-space:pre-line}
+/* Part 1 사진은 크게 */
+html.ex-toeic .ex-src.img img{max-height:420px;width:auto;max-width:100%;object-fit:contain}
+html.ex-toeic .tp-stem.ex-print{font-weight:500}
+/* 표가 좁은 화면에서 넘칠 때는 표 안에서만 가로 스크롤 */
+html.ex-toeic .ex-src-table{display:block;max-width:100%;overflow-x:auto}
+/* 결과: 추정 점수 */
+.to-est{margin:18px 0 6px;padding:14px 16px;border:1px solid var(--lab-rule);border-radius:var(--lab-r,10px);background:var(--lab-paper)}
+.to-est h3{margin:0 0 8px;font-size:16px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.to-unoff{font:600 11px/1 var(--lab-sans);padding:3px 6px;border-radius:5px;background:var(--lab-sunk);color:var(--lab-muted)}
+.to-total{margin:0 0 10px;display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.to-total b{font-size:34px;line-height:1.1}
+.to-total span{color:var(--lab-muted)}
+.to-total small{margin-left:10px;color:var(--lab-muted);font-size:13px}
+.to-tw{overflow-x:auto;max-width:100%}
+.to-est table{width:100%;border-collapse:collapse;font-size:14px;min-width:280px}
+.to-est th,.to-est td{padding:7px 8px;border-bottom:1px solid var(--lab-rule);text-align:left;vertical-align:top}
+.to-est thead th{font-size:12.5px;color:var(--lab-muted);font-weight:600}
+.to-est th small,.to-est td small{display:block;font-weight:400;font-size:11.5px;color:var(--lab-muted)}
+.to-est td small{display:inline}
+@media (max-width:420px){.to-est{padding:12px 10px}.to-est th,.to-est td{padding:6px 5px;font-size:13px}.to-total b{font-size:28px}}

@@ -5,6 +5,7 @@
  * - 우클릭(데스크톱)·길게 누르기(휴대폰): 누른 글자를 덮는 가장 긴 키 → 사전형 표제어. 조사·조동사(て·た·ない·ます…)는 키 밖이라 저절로 빠진다.
  *   한 글자 키는 한자만(히라가나 한 글자는 잡지 않음). 선택한 말이 있으면 그 말로 먼저 찾는다.
  * - 조회마다 window "mocklab:lookup" {word, found, key, ja:true} (시험 실행기가 풀이 기록에 사전 사용 횟수로 남김), 최근 조회 localStorage "mocklab-jadict-v1".recent
+ * - [dict-online] 사전에 있는 낱말에도 '인터넷 사전에서 보기' 단추, 선택한 말이 사전에 없으면 인터넷 사전 팝업(assets/dict-online.js)
  * - window.MocklabJa = { ready, items(), get(i), find(text, at), resolve(q), search(q, o), show(i, x, y), lookup(q, x, y), close() }
  */
 (function () {
@@ -193,11 +194,15 @@
     if (!/\/eju\/dict\.html$/.test(location.pathname)) { const a = el("a", "lkj-act", "사전에서 보기"); a.href = DICT_URL + "#q=" + encodeURIComponent(x.w); acts.appendChild(a); }
     if (x.deck) { const a = el("a", "lkj-act", "카드로 외우기"); a.href = SITE_ROOT + "teps/voca.html#/k/eju-ja"; acts.appendChild(a); }
     if (acts.childNodes.length) p.appendChild(acts);
+    else p.appendChild(acts);
+    attachOnline(p, x.w.replace(/[〜～]/g, ""), "ja", acts, "lkj-act");   // [dict-online]
   }
   function show(i, x, y, ids, raw) {
     if (!D || !get(i)) return null;
     try { if (window.MocklabLookup && window.MocklabLookup.close) window.MocklabLookup.close(); } catch (e) {}
     try { if (window.MocklabKo && window.MocklabKo.close) window.MocklabKo.close(); } catch (e) {}
+    try { if (window.MocklabOnline && window.MocklabOnline.closePop) window.MocklabOnline.closePop(); } catch (e) {}
+    lastX = x; lastY = y;
     render(i, ids, raw);
     pop.hidden = false; shownAt = Date.now();
     place(x, y);
@@ -218,6 +223,39 @@
     pop.style.left = left + "px"; pop.style.top = top + "px";
   }
   function close() { if (pop && !pop.hidden) pop.hidden = true; }
+  /* [dict-online] 인터넷 사전 조각(dict-online.js)을 늦게 불러온다: 우리 사전에 있어도 '인터넷 사전에서 보기', 선택한 말이 우리 사전에 없으면 인터넷 사전 팝업 */
+  let onlineP = null, lastX = null, lastY = null;
+  function loadOnline() {
+    if (window.MocklabOnline) return Promise.resolve(window.MocklabOnline);
+    if (!onlineP) onlineP = new Promise((res, rej) => {
+      const s = document.createElement("script");
+      s.id = "dol-js"; s.async = true; s.src = SITE_ROOT + "assets/dict-online.js";
+      s.onload = () => res(window.MocklabOnline); s.onerror = () => { onlineP = null; rej(new Error("dict-online")); };
+      document.head.appendChild(s);
+    });
+    return onlineP;
+  }
+  kick.then(() => { loadOnline().catch(() => {}); });
+  function attachOnline(p, term, lang, row, cls) {
+    loadOnline().then((O) => {
+      if (!O || !row.isConnected || p.hidden) return;
+      O.mount(p, { lang, term, auto: false, before: row, row, actClass: cls, onChange: () => place(lastX, lastY) });
+      place(lastX, lastY);
+    }, () => { /* 못 받아도 우리 사전 결과는 그대로 */ });
+  }
+  function selMiss(x, y, re, max) {
+    const sel = window.getSelection();
+    if (!sel || sel.isCollapsed || !sel.rangeCount) return null;
+    const t = sel.toString().replace(/\s+/g, " ").trim();
+    if (!t || t.length > max || !re.test(t)) return null;
+    for (const b of sel.getRangeAt(0).getClientRects()) if (x >= b.left - 2 && x <= b.right + 2 && y >= b.top - 2 && y <= b.bottom + 2) return t;
+    return null;
+  }
+  function showMiss(t, x, y, lang) {
+    close();
+    loadOnline().then((O) => { if (O) O.popup(lang, t, x, y); }, () => {});
+  }
+  /* [/dict-online] */
 
   /* ---------- 좌표 → 낱말 ---------- */
   function caretAt(x, y) {
@@ -298,7 +336,11 @@
     const t = targetEl(ev.target);
     if (!t) return;
     const r = lookupAt(t, ev.clientX, ev.clientY);
-    if (!r) return;
+    if (!r) {                                            // 선택한 말이 우리 사전에 없으면 인터넷 사전 [dict-online]
+      const m = selMiss(ev.clientX, ev.clientY, JA_CH, 24);
+      if (m) { ev.preventDefault(); showMiss(m, ev.clientX, ev.clientY, "ja"); }
+      return;
+    }
     ev.preventDefault();
     show(r.ids[0], ev.clientX, ev.clientY, r.ids, r.term);
   });

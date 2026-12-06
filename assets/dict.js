@@ -14,6 +14,16 @@
   const readJSON = (k) => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
   const L = () => window.MocklabLookup, MY = () => window.MocklabMyDeck;
 
+  /* [dict-online] 우리 사전 결과 아래에 '인터넷 사전에서 보기' 단추(+ 없을 때는 인터넷 사전 뜻) */
+  function onlineFor(term, auto) {
+    const O = window.MocklabOnline, card = res.querySelector(".dc-card");
+    if (!O || !card || !/[A-Za-z]/.test(term)) return;
+    const host = document.createElement("div");
+    host.className = "dol dc-online";
+    card.appendChild(host);
+    O.mount(host, { lang: "en", term, auto });
+  }
+
   /* 덱 이름 */
   let DECKS = { teps: { short: "TEPS 80일", title: "TEPS VOCA 80일" } };
   fetch("data/decks/index.json").then((r) => (r.ok ? r.json() : null)).then((x) => {
@@ -65,8 +75,8 @@
     }
     if (!o.noHash) { try { history.replaceState(null, "", "#q=" + encodeURIComponent(q)); } catch (e) {} }
     if (!o.noRecord) record(q, r && r.key, !!(r && !r.notFound && (r.e || r.parts)));
-    if (!r || r.notFound) return renderNone(q, words);
-    if (r.parts) return renderParts(q, r);
+    if (!r || r.notFound) { renderNone(q, words); return onlineFor(q, true); }
+    if (r.parts) { renderParts(q, r); return onlineFor(q, false); }
     let info = await idxFor(r.key);
     // 활용형이 사전에 따로 있으면(analyzed) 단어장·예문은 기본형(analyze) 쪽에 있다
     if (!info && !/\s/.test(r.key)) {
@@ -75,6 +85,7 @@
     }
     if (my !== gen) return;
     render(q, r, info);
+    onlineFor(r.key, false);
   }
   function record(term, key, found) {
     const d = readJSON("mocklab-dict-v1") || { v: 1, recent: [] };

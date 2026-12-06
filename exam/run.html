@@ -105,13 +105,15 @@
 <script>(function () {
   var q = new URLSearchParams(location.search), my = q.get("src") === "user" || q.get("e") === "my";
   /* [eju] EJU 시험(e=eju…)과 맞춤 모의고사(EJU 문항이 섞일 수 있음): 숫자 마킹·記述·듣기 연속 재생·추정 환산 부품(eju.js)을 먼저 싣고 시작 */
-  if ((/^(eju|jlpt)/.test(q.get("e") || "") || q.get("e") === "practice") && !window.__ejuLoading) {   // [jlpt] JLPT도 eju.js(듣기 연속 재생·일본어 문제지)를 씀
+  if ((/^(eju|jlpt|toeic)/.test(q.get("e") || "") || q.get("e") === "practice") && !window.__ejuLoading) {   // [toeic] TOEIC도 eju.js(듣기 연속 재생)를 씀   // [jlpt] JLPT도 eju.js(듣기 연속 재생·일본어 문제지)를 씀
     window.__ejuLoading = 1;
     var lk = document.createElement("link"); lk.rel = "stylesheet"; lk.href = "../assets/eju.css"; document.head.appendChild(lk);
     /* [jlpt] JLPT 부품(★ 文の組み立て·득점 구분 채점·합격 판정): jlpt.js를 eju.js 다음에 */
     var jl = document.createElement("link"); jl.rel = "stylesheet"; jl.href = "../assets/jlpt.css"; document.head.appendChild(jl);
+    var tq = /^toeic/.test(q.get("e") || "");   // [toeic]
+    if (tq) { jl.href = "../assets/toeic.css"; }
     var es = document.createElement("script"); es.src = "../assets/eju.js";
-    es.onload = es.onerror = function () { var js = document.createElement("script"); js.src = "../assets/jlpt.js"; js.onload = js.onerror = function () { start(); }; document.body.appendChild(js); };
+    es.onload = es.onerror = function () { var js = document.createElement("script"); js.src = tq ? "../assets/toeic.js" : "../assets/jlpt.js"; js.onload = js.onerror = function () { start(); }; document.body.appendChild(js); };
     /* [/jlpt] */
     document.body.appendChild(es);
     return;
@@ -140,7 +142,7 @@
   }
   /* [/community-hook] */
   ExamCore.Runner.boot(my ? { base: "data/", userApi: "../api/my-exams/", home: "../agent.html", homeLabel: "Agent 창으로" }
-                          : { base: "data/", home: /^eju/.test(q.get("e") || "") ? "../eju/index.html" : /^jlpt/.test(q.get("e") || "") ? "../jlpt/index.html" : "../exams.html", homeLabel: /^eju/.test(q.get("e") || "") ? "EJU 시험 목록" : /^jlpt/.test(q.get("e") || "") ? "JLPT 시험 목록" : "모의고사 라이브러리" });   // [eju] 돌아갈 곳 · [jlpt]
+                          : { base: "data/", home: /^eju/.test(q.get("e") || "") ? "../eju/index.html" : /^jlpt/.test(q.get("e") || "") ? "../jlpt/index.html" : /^toeic/.test(q.get("e") || "") ? "../toeic/index.html" : "../exams.html", homeLabel: /^eju/.test(q.get("e") || "") ? "EJU 시험 목록" : /^jlpt/.test(q.get("e") || "") ? "JLPT 시험 목록" : /^toeic/.test(q.get("e") || "") ? "TOEIC 시험 목록" : "모의고사 라이브러리" });   // [eju] 돌아갈 곳 · [jlpt]
   }   // [eju] start()
 })();</script>
 </body>

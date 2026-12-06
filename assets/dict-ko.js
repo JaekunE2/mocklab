@@ -74,12 +74,23 @@
     return `<li><button type="button" class="kd-row${F.sel === i ? " is-sel" : ""}${x.img ? " has-img" : ""}" data-i="${i}">${thumb(x) /* [kh-img] */}<span class="kd-row-h"><b>${esc(x.t)}</b>${x.h ? `<span class="kd-hj">${esc(x.h)}</span>` : ""}${x.y ? `<span class="kd-y">${esc(x.y)}</span>` : ""}</span>`
       + `<span class="kd-row-d">${esc(x.d)}</span><span class="kd-row-m">${chips(x)}${x.lv === 1 ? '<span class="kd-core">핵심</span>' : ""}${DK().has(x.t) ? '<span class="kd-in">카드에 있음</span>' : ""}</span></button></li>`;
   }
+  /* [dict-online] 인터넷 사전: 우리 사전에 없으면 자동 조회, 있어도 '인터넷 사전에서 보기' 단추 */
+  function onlineFor(host, term, auto) {
+    const O = window.MocklabOnline;
+    if (!O || !host || !term) return;
+    const box = document.createElement("div");
+    box.className = "dol dc-online";
+    host.appendChild(box);
+    O.mount(box, { lang: "ko", term, auto, delay: auto ? 700 : 0 });
+  }
   function renderList() {
     const ids = results();
     let h = `<div class="kd-list-h"><h2>${F.q.trim() ? `‘${esc(F.q.trim())}’ 찾은 결과` : F.v === "tl" ? "연표로 보기" : "용어 목록"}</h2><span>${ids.length}개${F.v === "tl" ? " · 시대·연도 순" : F.q.trim() ? "" : " · 시대·연도 순"}</span></div>`;
     if (!ids.length) {
       h += `<div class="dc-card dc-none"><h2>찾는 용어가 없어요</h2><p class="tp-hint">띄어쓰기·조사를 빼거나 초성(예: ㄷㄷㅂ)으로 찾아보세요. ‘설명까지 찾기’를 켜면 설명 속 낱말로도 찾아요. 거르기(시대·분류)가 켜져 있는지도 확인해 주세요.</p></div>`;
-      list.innerHTML = h; return;
+      list.innerHTML = h;
+      if (F.q.trim()) onlineFor(list.querySelector(".dc-none"), F.q.trim().replace(/\s+/g, " "), true);
+      return;
     }
     const shown = ids.slice(0, F.n);
     if (F.v === "tl") {
@@ -121,6 +132,7 @@
       ${same.length ? `<div class="dc-sec"><h3>같은 이름</h3><div class="dc-chips">${same.map((j) => `<button type="button" class="dc-chip" data-go="${j}">${esc(K().get(j).t)} · ${esc(M.eras[K().get(j).e])}</button>`).join("")}</div></div>` : ""}
       <div class="dc-sec"><h3>더 공부하기</h3><div class="dc-chips"><a class="dc-chip kd-a" href="lessons.html#/l/${lessonOf}">${esc(M.eras[x.e])} 레슨</a><a class="dc-chip kd-a" href="dict/${M.slugs[x.e]}.html#g-${encodeURIComponent(K().norm(x.t))}">${esc(M.eras[x.e])} 용어 목록</a><button type="button" class="dc-chip" data-tl="${x.e}">연표에서 보기</button></div></div>
     </article>`;
+    onlineFor(detail.querySelector(".dc-card"), x.t, false);
     const b = detail.querySelector("[data-add]");
     addBtn(b, x);
     b.addEventListener("click", () => { if (DK().has(x.t)) DK().remove(x.t); else DK().add(x, "kh/dict.html"); addBtn(b, x); renderMy(); renderList(); });

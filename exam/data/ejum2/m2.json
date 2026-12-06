@@ -186,7 +186,16 @@
         ]
        ],
        "pts": 10,
-       "e": "(1) $|\\vec b-\\vec a|^2=|\\vec a|^2-2\\vec a\\cdot\\vec b+|\\vec b|^2$ 에서 $25=25-2\\vec a\\cdot\\vec b+36$ → $\\vec a\\cdot\\vec b=18$ → AB=18.\n넓이 $=\\dfrac12\\sqrt{|\\vec a|^2|\\vec b|^2-(\\vec a\\cdot\\vec b)^2}=\\dfrac12\\sqrt{900-324}=\\dfrac12\\cdot24=12$ → CD=12.\n\n(2) 각의 이등분선의 성질: $AD:DB=OA:OB=5:6$. 따라서 $\\overrightarrow{OD}=\\dfrac{6\\vec a+5\\vec b}{11}$ → E=6, F=5, GH=11.\n\n(3) 내심 $I$ 는 선분 $OD$ 위에 있고, $\\angle OAB$ 의 이등분선이 $OD$ 를 $OI:ID=AO:AD$ 로 나눈다. $AD=5\\cdot\\dfrac{5}{11}=\\dfrac{25}{11}$ 이므로 $OI:ID=5:\\dfrac{25}{11}=11:5$.\n$\\overrightarrow{OI}=\\dfrac{11}{16}\\overrightarrow{OD}=\\dfrac{6\\vec a+5\\vec b}{16}$ → IJ=16.\n(공식: 각 꼭짓점의 위치벡터에 대변의 길이를 가중치로 → $\\dfrac{5\\cdot\\vec0+6\\vec a+5\\vec b}{5+6+5}$.)\n내접원의 반지름 $r$: 넓이 $=\\dfrac12r(5+6+5)=8r=12$ → $r=\\dfrac32$ → K=3, L=2.\n\n(4) $\\overrightarrow{IA}=\\vec a-\\overrightarrow{OI}=\\dfrac{10\\vec a-5\\vec b}{16}$, $\\overrightarrow{IB}=\\dfrac{-6\\vec a+11\\vec b}{16}$.\n$\\overrightarrow{IA}\\cdot\\overrightarrow{IB}=\\dfrac{-60|\\vec a|^2+(110+30)\\vec a\\cdot\\vec b-55|\\vec b|^2}{256}=\\dfrac{-1500+2520-1980}{256}=\\dfrac{-960}{256}=-\\dfrac{15}{4}$ → MNO=−15, P=4.\n($\\angle AIB=90^\\circ+\\dfrac12\\angle AOB$ 는 둔각이므로 내적이 음수인 것과 맞는다.)"
+       "e": "(1) $|\\vec b-\\vec a|^2=|\\vec a|^2-2\\vec a\\cdot\\vec b+|\\vec b|^2$ 에서 $25=25-2\\vec a\\cdot\\vec b+36$ → $\\vec a\\cdot\\vec b=18$ → AB=18.\n넓이 $=\\dfrac12\\sqrt{|\\vec a|^2|\\vec b|^2-(\\vec a\\cdot\\vec b)^2}=\\dfrac12\\sqrt{900-324}=\\dfrac12\\cdot24=12$ → CD=12.\n\n(2) 각의 이등분선의 성질: $AD:DB=OA:OB=5:6$. 따라서 $\\overrightarrow{OD}=\\dfrac{6\\vec a+5\\vec b}{11}$ → E=6, F=5, GH=11.\n\n(3) 내심 $I$ 는 선분 $OD$ 위에 있고, $\\angle OAB$ 의 이등분선이 $OD$ 를 $OI:ID=AO:AD$ 로 나눈다. $AD=5\\cdot\\dfrac{5}{11}=\\dfrac{25}{11}$ 이므로 $OI:ID=5:\\dfrac{25}{11}=11:5$.\n$\\overrightarrow{OI}=\\dfrac{11}{16}\\overrightarrow{OD}=\\dfrac{6\\vec a+5\\vec b}{16}$ → IJ=16.\n(공식: 각 꼭짓점의 위치벡터에 대변의 길이를 가중치로 → $\\dfrac{5\\cdot\\vec0+6\\vec a+5\\vec b}{5+6+5}$.)\n내접원의 반지름 $r$: 넓이 $=\\dfrac12r(5+6+5)=8r=12$ → $r=\\dfrac32$ → K=3, L=2.\n\n(4) $\\overrightarrow{IA}=\\vec a-\\overrightarrow{OI}=\\dfrac{10\\vec a-5\\vec b}{16}$, $\\overrightarrow{IB}=\\dfrac{-6\\vec a+11\\vec b}{16}$.\n$\\overrightarrow{IA}\\cdot\\overrightarrow{IB}=\\dfrac{-60|\\vec a|^2+(110+30)\\vec a\\cdot\\vec b-55|\\vec b|^2}{256}=\\dfrac{-1500+2520-1980}{256}=\\dfrac{-960}{256}=-\\dfrac{15}{4}$ → MNO=−15, P=4.\n($\\angle AIB=90^\\circ+\\dfrac12\\angle AOB$ 는 둔각이므로 내적이 음수인 것과 맞는다.)",
+       "source": {
+        "kind": "image",
+        "src": "img/m2-II1.svg",
+        "alt": "삼각형 OAB(OA=5, OB=6, AB=5)와 ∠AOB의 이등분선이 AB와 만나는 점 D, 내심 I를 나타낸 그림(대략적인 모양).",
+        "width": 380,
+        "height": 280,
+        "caption": "△OAB・点 D・内心 I（概形）",
+        "credit": "모의고사랩 자체 제작 그림(概形・가상의 자료)"
+       }
       },
       {
        "n": 4,
@@ -363,7 +372,16 @@
         ]
        ],
        "pts": 30,
-       "e": "(1) 접점을 $(t,\\ \\log t)$ 라 하면 접선은 $y=\\dfrac1t(x-t)+\\log t$. 원점을 지나므로 $0=-1+\\log t$ → $t=e$, 접점 $(e,1)$ → A=1. 접선 $y=\\dfrac{x}{e}$ → B=③.\n(⓪ 기울기를 $e$ 로 착각, ① $x=1$ 에서의 접선, ②·⑤ 원점을 지나지 않음, ④ 기울기 1 은 $x=1$ 에서의 값.)\n\n(2) $\\displaystyle\\int(\\log x)^2dx = x(\\log x)^2-\\int x\\cdot\\frac{2\\log x}{x}dx = x(\\log x)^2-2(x\\log x-x)$.\n$J(a)=\\Big[x(\\log x)^2-2x\\log x+2x\\Big]_1^a=a(\\log a)^2-2a\\log a+2a-2$ → C=2, D=2.\n$J(e)=e-2e+2e-2=e-2$ → E=2.\n$a\\to+0$ 일 때 $a(\\log a)^2\\to0$, $a\\log a\\to0$ 이므로 $J(a)\\to-2$ → FG=−2. (즉 $\\displaystyle\\int_0^1(\\log x)^2dx=2$.)\n\n(3) $D$ 는 $0\\leqq x\\leqq1$ 에서 $0\\leqq y\\leqq\\dfrac{x}{e}$, $1\\leqq x\\leqq e$ 에서 $\\log x\\leqq y\\leqq\\dfrac{x}{e}$ 인 부분.\n넓이 $=\\displaystyle\\int_0^e\\frac{x}{e}dx-\\int_1^e\\log x\\,dx=\\frac e2-\\Big[x\\log x-x\\Big]_1^e=\\frac e2-1$ → H=2, I=1.\n\n(4) 직선 아래 삼각형을 돌린 원뿔(반지름 1, 높이 $e$)에서 $1\\leqq x\\leqq e$ 의 곡선 아래 부분을 돌린 것을 뺀다.\n$V_x=\\dfrac13\\pi\\cdot1^2\\cdot e-\\pi\\displaystyle\\int_1^e(\\log x)^2dx=\\frac{\\pi e}{3}-\\pi(e-2)=\\frac{2}{3}\\pi(3-e)$ → J=2, K=3, L=3.\n\n(5) $y$ 로 보면 $0\\leqq y\\leqq1$ 에서 $ey\\leqq x\\leqq e^y$ (직선 $x=ey$, 곡선 $x=e^y$).\n$V_y=\\pi\\displaystyle\\int_0^1\\left(e^{2y}-e^2y^2\\right)dy=\\pi\\left(\\frac{e^2-1}{2}-\\frac{e^2}{3}\\right)=\\frac{\\pi}{6}(e^2-3)$ → M=6, N=3."
+       "e": "(1) 접점을 $(t,\\ \\log t)$ 라 하면 접선은 $y=\\dfrac1t(x-t)+\\log t$. 원점을 지나므로 $0=-1+\\log t$ → $t=e$, 접점 $(e,1)$ → A=1. 접선 $y=\\dfrac{x}{e}$ → B=③.\n(⓪ 기울기를 $e$ 로 착각, ① $x=1$ 에서의 접선, ②·⑤ 원점을 지나지 않음, ④ 기울기 1 은 $x=1$ 에서의 값.)\n\n(2) $\\displaystyle\\int(\\log x)^2dx = x(\\log x)^2-\\int x\\cdot\\frac{2\\log x}{x}dx = x(\\log x)^2-2(x\\log x-x)$.\n$J(a)=\\Big[x(\\log x)^2-2x\\log x+2x\\Big]_1^a=a(\\log a)^2-2a\\log a+2a-2$ → C=2, D=2.\n$J(e)=e-2e+2e-2=e-2$ → E=2.\n$a\\to+0$ 일 때 $a(\\log a)^2\\to0$, $a\\log a\\to0$ 이므로 $J(a)\\to-2$ → FG=−2. (즉 $\\displaystyle\\int_0^1(\\log x)^2dx=2$.)\n\n(3) $D$ 는 $0\\leqq x\\leqq1$ 에서 $0\\leqq y\\leqq\\dfrac{x}{e}$, $1\\leqq x\\leqq e$ 에서 $\\log x\\leqq y\\leqq\\dfrac{x}{e}$ 인 부분.\n넓이 $=\\displaystyle\\int_0^e\\frac{x}{e}dx-\\int_1^e\\log x\\,dx=\\frac e2-\\Big[x\\log x-x\\Big]_1^e=\\frac e2-1$ → H=2, I=1.\n\n(4) 직선 아래 삼각형을 돌린 원뿔(반지름 1, 높이 $e$)에서 $1\\leqq x\\leqq e$ 의 곡선 아래 부분을 돌린 것을 뺀다.\n$V_x=\\dfrac13\\pi\\cdot1^2\\cdot e-\\pi\\displaystyle\\int_1^e(\\log x)^2dx=\\frac{\\pi e}{3}-\\pi(e-2)=\\frac{2}{3}\\pi(3-e)$ → J=2, K=3, L=3.\n\n(5) $y$ 로 보면 $0\\leqq y\\leqq1$ 에서 $ey\\leqq x\\leqq e^y$ (직선 $x=ey$, 곡선 $x=e^y$).\n$V_y=\\pi\\displaystyle\\int_0^1\\left(e^{2y}-e^2y^2\\right)dy=\\pi\\left(\\frac{e^2-1}{2}-\\frac{e^2}{3}\\right)=\\frac{\\pi}{6}(e^2-3)$ → M=6, N=3.",
+       "source": {
+        "kind": "image",
+        "src": "img/m2-IV.svg",
+        "alt": "곡선 y=log x (x>0)의 대략적인 그래프. 접선과 영역은 적지 않았다.",
+        "width": 400,
+        "height": 280,
+        "caption": "曲線 C: y = log x（概形）",
+        "credit": "모의고사랩 자체 제작 그림(概形・가상의 자료)"
+       }
       }
      ]
     }

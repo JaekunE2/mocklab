@@ -941,12 +941,20 @@
        "era": "조선 후기",
        "field": "문화",
        "kind": "인물",
-       "question": "다음 자료의 (가) 인물로 옳은 것은?",
+       "question": "다음 지도를 만든 인물로 옳은 것은?",
        "source": {
-        "kind": "text",
-        "text": "(가)은/는 여러 지도와 자료를 모아 22첩의 목판으로 「대동여지도」를 만들었다. 산줄기와 물줄기를 자세히 그리고, 10리마다 점을 찍어 거리를 알 수 있게 하였다.",
-        "credit": "모의고사랩 작성(설명 자료)",
-        "label": "인물 카드"
+        "kind": "image",
+        "src": "img/daedong.webp",
+        "alt": "한반도 전체를 자세히 그린 옛 지도 사진",
+        "width": 713,
+        "height": 1200,
+        "credit": "사진 (위키미디어 공용)",
+        "license": "퍼블릭 도메인",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/deed.ko",
+        "reveal_credit": "김정호, 대동여지도 — 김정호, 퍼블릭 도메인, 위키미디어 공용(https://commons.wikimedia.org/wiki/File:Daedongyeojido-full.jpg)",
+        "href": "https://commons.wikimedia.org/wiki/File:Daedongyeojido-full.jpg",
+        "img_id": "daedong",
+        "label": "지도"
        },
        "options": [
         "정약용",

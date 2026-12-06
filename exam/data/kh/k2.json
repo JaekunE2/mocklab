@@ -519,12 +519,28 @@
        "field": "문화",
        "kind": "문화유산",
        "question": "다음 자료에서 설명하는 문화유산으로 옳은 것은?",
-       "source": {
-        "kind": "text",
-        "text": "고려 우왕 때 청주 흥덕사에서 금속 활자로 찍어 낸 불교 서적이다. 현재 남아 있는 금속 활자 인쇄본 가운데 가장 오래된 것으로 인정받아 세계 기록 유산에 올랐으며, 하권 한 권이 프랑스 국립 도서관에 소장되어 있다.",
-        "credit": "모의고사랩 작성(설명 자료)",
-        "label": "문화유산 설명"
-       },
+       "source": [
+        {
+         "kind": "image",
+         "src": "img/jikji.webp",
+         "alt": "한자가 인쇄된 옛 책의 펼친 면 사진",
+         "width": 500,
+         "height": 400,
+         "credit": "사진 프랑스 국립 도서관 소장본 (위키미디어 공용)",
+         "license": "퍼블릭 도메인",
+         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/deed.ko",
+         "reveal_credit": "『직지심체요절』 하권(프랑스 국립 도서관 소장) — 프랑스 국립 도서관 소장본, 퍼블릭 도메인, 위키미디어 공용(https://commons.wikimedia.org/wiki/File:Korean_book-Jikji-Selected_Teachings_of_Buddhist_Sages_and_Seon_Masters-1377.jpg)",
+         "href": "https://commons.wikimedia.org/wiki/File:Korean_book-Jikji-Selected_Teachings_of_Buddhist_Sages_and_Seon_Masters-1377.jpg",
+         "img_id": "jikji",
+         "label": "문화유산"
+        },
+        {
+         "kind": "text",
+         "text": "고려 우왕 때 청주 흥덕사에서 금속 활자로 찍어 낸 불교 서적이다. 현재 남아 있는 금속 활자 인쇄본 가운데 가장 오래된 것으로 인정받아 세계 기록 유산에 올랐으며, 하권 한 권이 프랑스 국립 도서관에 소장되어 있다.",
+         "credit": "모의고사랩 작성(설명 자료)",
+         "label": "문화유산 설명"
+        }
+       ],
        "options": [
         "『상정고금예문』",
         "『직지심체요절』",
@@ -1019,12 +1035,28 @@
        "field": "문화",
        "kind": "사료",
        "question": "다음 신문에 대한 설명으로 옳은 것은?",
-       "source": {
-        "kind": "text",
-        "text": "박문국에서 열흘마다 펴낸 신문으로, 순 한문으로 썼다. 정부의 소식과 외국 사정을 알리는 관보의 성격을 띠었으나, 정변으로 박문국이 불에 타면서 발행이 중단되었다.",
-        "credit": "모의고사랩 작성(설명 자료)",
-        "label": "신문 소개"
-       },
+       "source": [
+        {
+         "kind": "image",
+         "src": "img/hanseong-sunbo.webp",
+         "alt": "큰 한자 제호가 세로로 인쇄된 옛 신문 사진",
+         "width": 913,
+         "height": 1200,
+         "credit": "사진 작자 미상(『井上角五郎先生伝』 1943 수록) (위키미디어 공용)",
+         "license": "퍼블릭 도메인",
+         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/deed.ko",
+         "reveal_credit": "『한성순보』 창간호(1883) — 작자 미상(『井上角五郎先生伝』 1943 수록), 퍼블릭 도메인, 위키미디어 공용(https://commons.wikimedia.org/wiki/File:Hanseong_Sunbo_%E6%BC%A2%E5%9F%8E%E6%97%AC%E5%A0%B1%E7%AC%AC%E4%B8%80%E8%99%9F.jpg)",
+         "href": "https://commons.wikimedia.org/wiki/File:Hanseong_Sunbo_%E6%BC%A2%E5%9F%8E%E6%97%AC%E5%A0%B1%E7%AC%AC%E4%B8%80%E8%99%9F.jpg",
+         "img_id": "hanseong-sunbo",
+         "label": "신문"
+        },
+        {
+         "kind": "text",
+         "text": "박문국에서 열흘마다 펴낸 신문으로, 순 한문으로 썼다. 정부의 소식과 외국 사정을 알리는 관보의 성격을 띠었으나, 정변으로 박문국이 불에 타면서 발행이 중단되었다.",
+         "credit": "모의고사랩 작성(설명 자료)",
+         "label": "신문 소개"
+        }
+       ],
        "options": [
         "국채 보상 운동을 적극 지원하였다.",
         "우리나라 최초의 근대 신문이다.",

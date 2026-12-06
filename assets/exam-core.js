@@ -68,13 +68,20 @@
         if (s.zoom !== false && !/\.svg$/i.test(s.src || "")) body = `<span class="ex-zoomwrap">${body}<span class="ex-zoomhint" aria-hidden="true">크게 보기</span></span>`;
         /* [/kh-img] */
       }
-      if (s.text) body += `<blockquote class="ex-src-text">${blank(s.text)}</blockquote>`;
-      if (s.rows) body += `<table class="ex-src-table"><tbody>${s.rows.map((r) => `<tr>${r.map((c) => `<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+      /* [fidelity] heading: 안내문·チラシ 제목 · sub: 소제목(■…) · head: true면 표 첫 줄을 머리글(th)로 · box: true면 チラシ처럼 테두리 상자
+         blocks: [{sub, text, rows, head, note}, …] — 한 상자 안에 소제목·글·표를 차례로 (情報検索의 안내문) */
+      const blockHTML = (b) => (b.sub ? `<div class="ex-src-sub">${esc(b.sub)}</div>` : "")
+        + (b.text ? `<blockquote class="ex-src-text">${blank(b.text)}</blockquote>` : "")
+        + (b.rows ? `<table class="ex-src-table"><tbody>${b.rows.map((r, ri) => `<tr>${r.map((c) => (b.head && ri === 0 ? `<th scope="col">${esc(c)}</th>` : `<td>${esc(c)}</td>`)).join("")}</tr>`).join("")}</tbody></table>` : "")
+        + (b.note ? `<div class="ex-src-note">${esc(b.note)}</div>` : "");
+      if (s.heading) body += `<div class="ex-src-title">${esc(s.heading)}</div>`;
+      body += blockHTML(s) + (s.blocks || []).map(blockHTML).join("");
+      /* [/fidelity] */
       let cap = [s.caption ? esc(s.caption) : "", s.credit ? `<span class="ex-credit">출처: ${esc(s.credit)}${s.license ? ` · ${s.license_url ? `<a href="${attr(s.license_url)}" target="_blank" rel="noopener license">${esc(s.license)}</a>` : esc(s.license)}` : ""}</span>` : ""].filter(Boolean).join(" ");
       /* [kh-img] 채점 후: 그림 이름·원 출처 링크(이용 조건 표시) */
       if (reveal && (s.reveal_credit || s.href)) cap += `<span class="ex-credit ex-credit-full">${esc(s.reveal_credit || "")}${s.href ? ` <a href="${attr(s.href)}" target="_blank" rel="noopener">원본 보기</a>` : ""}</span>`;
       /* [/kh-img] */
-      return `<figure class="ex-src${s.kind === "image" || s.src ? " img" : ""}">${s.label ? `<span class="ex-src-label">${esc(s.label)}</span>` : ""}${body}${cap ? `<figcaption>${cap}</figcaption>` : ""}</figure>`;
+      return `<figure class="ex-src${s.kind === "image" || s.src ? " img" : ""}${s.box ? " box" : ""}">${s.label ? `<span class="ex-src-label">${esc(s.label)}</span>` : ""}${body}${cap ? `<figcaption>${cap}</figcaption>` : ""}</figure>`;
     }).join("");
   }
 
@@ -87,8 +94,13 @@
       else if (it.stem) stem = stemRow(numOf(it), `<span>${blank(it.stem)}${ptsHTML(it)}</span>`);
       else if (it.passage) {
         stem = stemRow(numOf(it), `<div class="tp-passage" style="flex:1">${blank(it.passage)}</div>`);
+        if (it.source) stem += sourceHTML(it.source, c.base);   // [fidelity] 그래프·표·지도 등 자료(passage 뒤, 발문 앞)
+        if (it.passage_after) stem += `<div class="tp-stem"><span class="tp-num"></span><div class="tp-passage" style="flex:1">${blank(it.passage_after)}</div></div>`;   // 자료 뒤 설명문
         if (it.question) stem += `<div class="tp-stem"><span class="tp-num"></span><span>${esc(it.question)}${ptsHTML(it)}</span></div>`;
-      } else if (it.question) stem = stemRow(numOf(it), `<span>${esc(it.question)}${ptsHTML(it)}</span>`);
+      } else {
+        if (it.question) stem = stemRow(numOf(it), `<span>${esc(it.question)}${ptsHTML(it)}</span>`);
+        if (it.source) stem += sourceHTML(it.source, c.base);   // [fidelity] 발문 뒤에 그림·표
+      }
       return { stem, opts: (it.options || []).map(esc) };
     },
   });
@@ -124,7 +136,7 @@
       stem += `</span></div>`;
       /* [plugin-hooks] 문제지에 인쇄되는 상황·질문(print)과 그림·표(source) — EJU 聴読解. printed: 선택지도 문제지에 인쇄(소리로만 아님) */
       if (it.print) stem += `<div class="tp-stem ex-print"><span class="tp-num"></span><span>${esc(it.print)}</span></div>`;
-      if (it.source) stem += sourceHTML(it.source, c.base);
+      if (it.source) stem += sourceHTML(it.source, c.base, c.reveal);
       const hide = !it.printed && ((c.mode === "practice" && !c.showText) || (c.mode === "exam" && !!c.audioOnly));
       return { stem, opts: it.options.map(esc), hideText: hide /* practice: X.audio_only */, after: scriptHTML(it, set) };
       /* [/plugin-hooks] */
@@ -982,6 +994,7 @@
         get: (sid, n) => (((MODE === "practice" ? prac : run) || { ans: {} }).ans[sid] || {})[n],
         set: setValue, editable, refresh: refreshItem, find: findItem, kindOf, itemsOf, histKey: HIST_KEY,
         submit: () => { if (MODE === "exam" && run && run.phase === "run") submit(); },
+        next: () => { if (MODE === "exam" && run && run.phase === "run" && seq() && run.secIdx < X.sections.length - 1) { nextSection(); return true; } return false; },   // [toeic] 음성이 끝나면 다음 영역으로(X.flow_next)
         seq: () => seq(), secIdx: () => (run ? run.secIdx : 0), left: () => (run && run.end ? left() : 0),
       };
       global.ExamCore.active = api;   // 첫 그리기 전에 유형 부품이 쓸 수 있게

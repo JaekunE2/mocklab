@@ -511,10 +511,18 @@
        "kind": "문화유산",
        "question": "다음 문화유산에 대한 설명으로 옳은 것은?",
        "source": {
-        "kind": "text",
-        "text": "1377년 청주 흥덕사에서 찍어 낸 불교 책이다. 지금은 프랑스 국립 도서관에 있는데, 그곳에서 일하던 박병선 박사가 찾아내 세상에 널리 알렸다.",
-        "credit": "모의고사랩 작성(설명 자료)",
-        "label": "문화유산 카드"
+        "kind": "image",
+        "src": "img/jikji.webp",
+        "alt": "한자가 인쇄된 옛 책의 펼친 면 사진",
+        "width": 500,
+        "height": 400,
+        "credit": "사진 프랑스 국립 도서관 소장본 (위키미디어 공용)",
+        "license": "퍼블릭 도메인",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/deed.ko",
+        "reveal_credit": "『직지심체요절』 하권(프랑스 국립 도서관 소장) — 프랑스 국립 도서관 소장본, 퍼블릭 도메인, 위키미디어 공용(https://commons.wikimedia.org/wiki/File:Korean_book-Jikji-Selected_Teachings_of_Buddhist_Sages_and_Seon_Masters-1377.jpg)",
+        "href": "https://commons.wikimedia.org/wiki/File:Korean_book-Jikji-Selected_Teachings_of_Buddhist_Sages_and_Seon_Masters-1377.jpg",
+        "img_id": "jikji",
+        "label": "문화유산"
        },
        "options": [
         "세종 때 훈민정음으로 간행되었다.",
@@ -1009,10 +1017,18 @@
        "kind": "사료",
        "question": "다음 비석을 세우는 계기가 된 사건으로 옳은 것은?",
        "source": {
-        "kind": "text",
-        "text": "서양 오랑캐가 쳐들어오는데 싸우지 않으면 화친하자는 것이요, 화친을 주장하는 것은 나라를 파는 것이다. 이 글을 우리 자손 만대에 경계하노라.",
-        "credit": "가상의 사료 재구성 — 실제 기록의 내용을 바탕으로 모의고사랩이 새로 쓴 글",
-        "basis": "척화비 비문"
+        "kind": "image",
+        "src": "img/cheokhwa.webp",
+        "alt": "한자를 새긴 작은 돌비석 사진",
+        "width": 1200,
+        "height": 900,
+        "credit": "사진 Namoroka (위키미디어 공용)",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ko",
+        "reveal_credit": "부산진 척화비 — Namoroka, CC0 1.0, 위키미디어 공용(https://commons.wikimedia.org/wiki/File:Busanjin_Anti-appeasement_Stele.jpg)",
+        "href": "https://commons.wikimedia.org/wiki/File:Busanjin_Anti-appeasement_Stele.jpg",
+        "img_id": "cheokhwa",
+        "label": "비석"
        },
        "options": [
         "임오군란",
@@ -1133,12 +1149,28 @@
        "field": "정치",
        "kind": "인물",
        "question": "다음 자료의 (가) 인물로 옳은 것은?",
-       "source": {
-        "kind": "text",
-        "text": "· 1909년 만주 하얼빈역에서 이토 히로부미를 처단함\n· 뤼순 감옥에서 동양 평화를 위한 생각을 담은 글을 쓰다 순국함\n· 체포된 뒤 자신은 대한의군 참모중장으로서 싸운 것이라고 당당히 밝힘",
-        "credit": "모의고사랩 작성(설명 자료)",
-        "label": "(가) 인물 카드"
-       },
+       "source": [
+        {
+         "kind": "image",
+         "src": "img/an-junggeun.webp",
+         "alt": "검은 옷을 입고 두 손을 가슴 앞에 모은 남자의 흑백 사진",
+         "width": 393,
+         "height": 500,
+         "credit": "사진 작자 미상 (위키미디어 공용)",
+         "license": "퍼블릭 도메인",
+         "license_url": "https://creativecommons.org/publicdomain/mark/1.0/deed.ko",
+         "reveal_credit": "안중근 사진 — 작자 미상, 퍼블릭 도메인, 위키미디어 공용(https://commons.wikimedia.org/wiki/File:An_Jung-geun.JPG)",
+         "href": "https://commons.wikimedia.org/wiki/File:An_Jung-geun.JPG",
+         "img_id": "an-junggeun",
+         "label": "(가) 인물 사진"
+        },
+        {
+         "kind": "text",
+         "text": "· 1909년 만주 하얼빈역에서 이토 히로부미를 처단함\n· 뤼순 감옥에서 동양 평화를 위한 생각을 담은 글을 쓰다 순국함\n· 체포된 뒤 자신은 대한의군 참모중장으로서 싸운 것이라고 당당히 밝힘",
+         "credit": "모의고사랩 작성(설명 자료)",
+         "label": "(가) 인물 카드"
+        }
+       ],
        "options": [
         "안중근",
         "윤봉길",

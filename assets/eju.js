@@ -94,7 +94,8 @@
       const lock = c.reveal || c.mode === "review" || !(api() && api().editable(c.sec, it.n));
       const pts = digitsPoints(it, undefined).max;
       const stem = `<div class="tp-stem eju-mstem"><span class="tp-num eju-qno">${esc(it.label || it.no || it.n)}</span><div class="eju-mbody" lang="ja">${richHTML(it.body || "")}<span class="ex-pts">[${pts}점]</span></div></div>`;
-      return { stem, opts: [], body: sheetHTML(c.sec, it, p, { reveal: c.reveal, lock }) };
+      /* [fidelity] 図形 문제의 그림: it.source(image/table)를 문제 본문 바로 뒤, 解答欄 앞에 */
+      return { stem: stem + (it.source ? C.sourceHTML(it.source, c.base) : ""), opts: [], body: sheetHTML(c.sec, it, p, { reveal: c.reveal, lock }) };
     },
     isCorrect: (it, p) => groupsOf(it).every(([g]) => groupOk(it, p, g)),
     points: digitsPoints,
@@ -299,7 +300,7 @@
     const before = list.slice(0, Math.max(0, f.cur >= 0 ? f.cur : f.i)).reduce((a, c) => a + c.dur, 0);
     const playing = !audio.paused && audio.dataset.sec === s.id;
     let st, btn;
-    if (f.done) { st = "음성이 모두 끝났어요"; btn = `<button type="button" class="tp-btn primary sm" data-eju-flow="submit">지금 제출하고 채점</button>`; }
+    if (f.done) { st = "음성이 모두 끝났어요"; btn = `<button type="button" class="tp-btn primary sm" data-eju-flow="submit">${A.X.flow_next ? "지금 다음 영역으로" : "지금 제출하고 채점"}</button>`; }
     else if (playing) { const c = list[f.cur]; st = `재생 중 · ${esc(c ? c.label : "")}${c && c.nums.length ? "번" : ""}`; btn = `<button type="button" class="tp-btn ghost sm" data-eju-flow="stuck" title="소리가 멈췄을 때만">소리가 안 나요</button>`; }
     else if (f.cur >= 0 || f.i > 0) { const nx = list[f.cur >= 0 ? f.cur + 1 : f.i]; st = `멈춤 · 다음 ${esc(nx ? nx.label : "")}${nx && nx.nums.length ? "번" : ""}부터`; btn = `<button type="button" class="tp-btn primary sm" data-eju-flow="resume">이어서 듣기</button>`; }
     else { st = `음성 ${list.length}개 · 약 ${Math.round(total / 60)}분`; btn = `<button type="button" class="tp-btn primary sm" data-eju-flow="start">듣기 시작</button>`; }
@@ -343,8 +344,8 @@
     let left = +(A.X.flow_grace == null ? 20 : A.X.flow_grace);
     const tick = () => {
       const st = document.getElementById("eju-flow-st");
-      if (st) st.textContent = `음성이 끝났어요 · ${left}초 뒤 자동 제출 (${A.X.flow_grace_text || "실제 시험은 聴解 음성이 끝나면 日本語 시험이 끝나요"})`;   // [jlpt] 시험별 안내(flow_grace_text)
-      if (left-- <= 0) { clearInterval(graceT); const B = api(); if (B) B.submit(); }
+      if (st) st.textContent = `음성이 끝났어요 · ${left}초 뒤 ${A.X.flow_next ? "다음 영역으로" : "자동 제출"} (${A.X.flow_grace_text || "실제 시험은 聴解 음성이 끝나면 日本語 시험이 끝나요"})`;   // [jlpt] 시험별 안내(flow_grace_text)
+      if (left-- <= 0) { clearInterval(graceT); const B = api(); if (B) { if (!(A.X.flow_next && B.next && B.next())) B.submit(); } }   // [toeic] flow_next: 음성이 끝나면 제출 대신 다음 영역으로
     };
     tick(); graceT = setInterval(tick, 1000);
   }
@@ -397,7 +398,7 @@
       if (act === "start") playFrom(A, s, 0);
       else if (act === "resume") playFrom(A, s, f.cur >= 0 ? f.cur + 1 : f.i);   // 끊긴 문항은 다시 듣지 않음
       else if (act === "stuck") audio.play().catch(() => {});
-      else if (act === "submit") { clearInterval(graceT); A.submit(); }
+      else if (act === "submit") { clearInterval(graceT); if (!(A.X.flow_next && A.next && A.next())) A.submit(); }
     }
   });
   // 서술형 입력: 다시 그리지 않고 저장(포커스 유지)

@@ -1,0 +1,4088 @@
+{
+ "schema": "mocklab-exam/1",
+ "id": "t1",
+ "exam": "toeic",
+ "exam_name": "TOEIC L&R",
+ "title": "TOEIC L&R 실전 모의고사 제1회",
+ "lang": "en",
+ "letters": "ABCD",
+ "omr_letters": "ABCD",
+ "timing": {
+  "mode": "sequential"
+ },
+ "scoring": {
+  "type": "toeic",
+  "max": 990,
+  "note": "비공식 추정"
+ },
+ "audio_only": true,
+ "flow_next": true,
+ "flow_grace": 8,
+ "flow_grace_text": "실제 시험처럼 Listening이 끝나면 곧바로 Reading이 시작돼요",
+ "notice": "실제 순서대로 Listening 약 45분(음성 한 번만, 연속 재생) → Reading 75분으로 진행해요. Listening 음성이 끝나면 곧바로 Reading으로 넘어가고, 앞 영역 답은 고칠 수 없어요. Part 1·2의 선택지는 소리로만 나오고, Part 3·4는 문제와 선택지가 인쇄돼 있어요.",
+ "flow_end_note": "Listening 음성이 끝나면 곧바로 Reading이 시작돼요.",
+ "result_note": "점수는 영역별 정답 수로 환산한 비공식 추정이에요. 실제 TOEIC 점수는 시험 회차마다 난이도를 맞춰 환산하므로(공식 환산표는 비공개) 이 추정과 차이가 날 수 있어요.",
+ "sections": [
+  {
+   "id": "LC",
+   "name": "Listening",
+   "en": "Listening Test",
+   "color": "l",
+   "minutes": 45,
+   "flow": "audio",
+   "desc": "Part 1–4 · 100문항 · 음성 연속 재생(한 번만)",
+   "parts": [
+    {
+     "label": "Part 1  Photographs",
+     "directions": "사진을 보고 들려주는 네 문장 중 사진을 가장 잘 묘사한 것을 고르세요. 문장은 문제지에 인쇄되어 있지 않아요.",
+     "intro_audio": "audio/t1/dir-1.mp3",
+     "intro_dur": 35.3,
+     "intro_text": "Listening Test. In this section you will be tested on how well you understand spoken English. The Listening test has four parts and lasts about forty-five minutes. Directions are given before each part. Each recording is played only once. Mark your answers on your answer sheet; you may not write in the test book. Part 1. For each question, you will see a photograph and hear four statements about it. The statements are not printed in your test book. Choose the statement that best describes the photograph, and mark the letter on your answer sheet.",
+     "items": [
+      {
+       "type": "audio-mcq",
+       "n": 1,
+       "tag": "사진 묘사",
+       "level": 2,
+       "audio": "audio/t1/P1-001.mp3",
+       "audio_dur": 28.73,
+       "source": {
+        "kind": "image",
+        "src": "img/p1-1.jpg",
+        "alt": "1번 사진",
+        "width": 1200,
+        "height": 800,
+        "credit": "DERDAKI ILIAS",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "href": "https://commons.wikimedia.org/wiki/File:WikiCamp_Morocco_2026_Day_4_-_Woman_presenting_in_front_of_projection_screen_with_Arabic_text_-_0008.jpg",
+        "reveal_credit": "WikiCamp Morocco 2026 Day 4 - Woman presenting in front of projection screen with Arabic text - 0008.jpg — DERDAKI ILIAS (CC BY-SA 4.0)"
+       },
+       "options": [
+        "Some chairs are being arranged beside the conference table.",
+        "A man is presenting a chart beside the screen.",
+        "A woman is speaking and gesturing in front of a screen.",
+        "A technician is adjusting the projector."
+       ],
+       "a": 2,
+       "transcript": "(A) Some chairs are being arranged beside the conference table.  (B) A man is presenting a chart beside the screen.  (C) A woman is speaking and gesturing in front of a screen.  (D) A technician is adjusting the projector.",
+       "e": "정답은 (C)입니다. 화면 앞에 선 여성이 말하며 두 손으로 제스처를 하고 있습니다. (A)는 의자를 정리하는 사람이 없고, (B)는 차트 옆에 선 남성이 없으며(사진 속 인물은 여성), (D)는 프로젝터를 조정하는 사람이 보이지 않습니다. 현재진행형(is speaking and gesturing)은 사진 속 동작을 묘사할 때 씁니다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 2,
+       "tag": "사진 묘사",
+       "level": 2,
+       "audio": "audio/t1/P1-002.mp3",
+       "audio_dur": 30.32,
+       "source": {
+        "kind": "image",
+        "src": "img/p1-2.jpg",
+        "alt": "2번 사진",
+        "width": 1200,
+        "height": 800,
+        "credit": "AlixSaz",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "href": "https://commons.wikimedia.org/wiki/File:The_gardener_watering_the_lawn.jpg",
+        "reveal_credit": "The gardener watering the lawn.jpg — AlixSaz (CC BY-SA 4.0)"
+       },
+       "options": [
+        "A man is holding a hose on the lawn.",
+        "A gardener is trimming bushes beside the path.",
+        "Water is being poured into a nearby trash bin.",
+        "Two people are watering plants near a bench."
+       ],
+       "a": 0,
+       "transcript": "(A) A man is holding a hose on the lawn.  (B) A gardener is trimming bushes beside the path.  (C) Water is being poured into a nearby trash bin.  (D) Two people are watering plants near a bench.",
+       "e": "정답은 (A)입니다. 남성이 잔디밭에 서서 호스를 들고 있습니다. (B)는 덤불을 다듬는 모습이 아니고, (C)는 물을 쓰레기통에 붓지 않으며, (D)는 두 사람이 아니라 한 사람만 보입니다. ‘hold a hose’는 ‘호스를 들다’라는 뜻입니다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 3,
+       "tag": "사진 묘사",
+       "level": 3,
+       "audio": "audio/t1/P1-003.mp3",
+       "audio_dur": 28.72,
+       "source": {
+        "kind": "image",
+        "src": "img/p1-3.jpg",
+        "alt": "3번 사진",
+        "width": 1200,
+        "height": 675,
+        "credit": "Sandra Soster",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "href": "https://commons.wikimedia.org/wiki/File:Visitors_looking_at_italian_paintings_in_the_Louvre_Museum_-_Paris,_France,_2019_49.jpg",
+        "reveal_credit": "Visitors looking at italian paintings in the Louvre Museum - Paris, France, 2019 49.jpg — Sandra Soster (CC BY-SA 4.0)"
+       },
+       "options": [
+        "A guide is pointing toward a sculpture in the gallery.",
+        "A man in a white jacket stands before paintings.",
+        "A large portrait is being carried through the room.",
+        "Workers are hanging a painting on the wall."
+       ],
+       "a": 1,
+       "transcript": "(A) A guide is pointing toward a sculpture in the gallery.  (B) A man in a white jacket stands before paintings.  (C) A large portrait is being carried through the room.  (D) Workers are hanging a painting on the wall.",
+       "e": "정답은 (B)입니다. 흰 재킷을 입은 남성이 큰 그림들 앞에 서 있습니다. (A)는 조각상을 가리키는 안내자가 없고, (C)는 큰 초상화를 옮기는 모습이 아니며, (D)는 그림을 거는 작업자가 없습니다. ‘stand before’는 ‘~앞에 서 있다’는 뜻입니다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 4,
+       "tag": "사진 묘사",
+       "level": 2,
+       "audio": "audio/t1/P1-004.mp3",
+       "audio_dur": 31.94,
+       "source": {
+        "kind": "image",
+        "src": "img/p1-4.jpg",
+        "alt": "4번 사진",
+        "width": 1200,
+        "height": 800,
+        "credit": "Jonashtand",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "href": "https://commons.wikimedia.org/wiki/File:201904_Man_carrying_polystyrene_boxes_in_Guiyang,_China.jpg",
+        "reveal_credit": "201904 Man carrying polystyrene boxes in Guiyang, China.jpg — Jonashtand (CC BY-SA 4.0)"
+       },
+       "options": [
+        "A delivery worker is loading boxes onto a parked truck.",
+        "A cart piled with foam boxes is being pushed along a city street.",
+        "Two pedestrians are crossing between the buses.",
+        "A worker is stacking packages beside a roadside stall."
+       ],
+       "a": 1,
+       "transcript": "(A) A delivery worker is loading boxes onto a parked truck.  (B) A cart piled with foam boxes is being pushed along a city street.  (C) Two pedestrians are crossing between the buses.  (D) A worker is stacking packages beside a roadside stall.",
+       "e": "정답은 (B)입니다. 폼 상자가 높이 쌓인 카트가 도심 도로를 따라 밀리고 있습니다. (A)는 트럭에 상자를 싣는 장면이 아니고, (C)는 보행자들이 버스 사이를 건너지 않으며, (D)는 길가에서 상자를 쌓는 모습이 아닙니다. ‘be piled with’는 ‘~이 쌓여 있다’라는 수동 표현입니다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 5,
+       "tag": "사진 묘사",
+       "level": 1,
+       "audio": "audio/t1/P1-005.mp3",
+       "audio_dur": 30.1,
+       "source": {
+        "kind": "image",
+        "src": "img/p1-5.jpg",
+        "alt": "5번 사진",
+        "width": 1200,
+        "height": 800,
+        "credit": "Bill Branson (Photographer)",
+        "license": "Public domain",
+        "license_url": "",
+        "href": "https://commons.wikimedia.org/wiki/File:Couple_eating_lunch.jpg",
+        "reveal_credit": "Couple eating lunch.jpg — Bill Branson (Photographer) (Public domain)"
+       },
+       "options": [
+        "An older couple is talking over sandwiches at a table.",
+        "A woman is serving a meal to several guests.",
+        "A man is pouring drinks beside a bowl of fruit.",
+        "Two diners are reading menus beside their plates."
+       ],
+       "a": 0,
+       "transcript": "(A) An older couple is talking over sandwiches at a table.  (B) A woman is serving a meal to several guests.  (C) A man is pouring drinks beside a bowl of fruit.  (D) Two diners are reading menus beside their plates.",
+       "e": "정답은 (A)입니다. 나이 든 두 사람이 샌드위치를 들고 식탁에서 이야기하고 있습니다. (B)는 여성이 손님들에게 식사를 내는 장면이 아니고, (C)는 남성이 음료를 따르지 않으며, (D)는 메뉴가 보이지 않습니다. ‘talk over’는 식사나 대화를 함께하는 상황을 나타낼 수 있습니다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 6,
+       "tag": "사진 묘사",
+       "level": 2,
+       "audio": "audio/t1/P1-006.mp3",
+       "audio_dur": 30.9,
+       "source": {
+        "kind": "image",
+        "src": "img/p1-6.jpg",
+        "alt": "6번 사진",
+        "width": 800,
+        "height": 1200,
+        "credit": "Matt Harrop",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "href": "https://commons.wikimedia.org/wiki/File:Delivery_cyclist,_Liverpool_-_geograph.org.uk_-_5599517.jpg",
+        "reveal_credit": "Delivery cyclist, Liverpool - geograph.org.uk - 5599517.jpg — Matt Harrop (CC BY-SA 2.0)"
+       },
+       "options": [
+        "A cyclist is riding past cars on the street.",
+        "Delivery packages are being loaded into a bicycle basket.",
+        "A person is waiting beside a motorcycle near the curb.",
+        "A delivery rider stands beside a bicycle at night."
+       ],
+       "a": 3,
+       "transcript": "(A) A cyclist is riding past cars on the street.  (B) Delivery packages are being loaded into a bicycle basket.  (C) A person is waiting beside a motorcycle near the curb.  (D) A delivery rider stands beside a bicycle at night.",
+       "e": "정답은 (D)입니다. 밤거리에서 배달 가방을 멘 사람이 자전거 옆에 서 있습니다. (A)는 자전거를 타고 있지 않고 가까운 차도 없으며, (B)는 짐을 바구니에 싣는 모습이 아니고, (C)의 차량은 오토바이가 아니라 자전거입니다. ‘beside’는 ‘~옆에’라는 위치를 나타냅니다."
+      }
+     ]
+    },
+    {
+     "label": "Part 2  Question-Response",
+     "directions": "질문이나 말을 듣고 세 개의 응답 중 가장 알맞은 것을 고르세요. 응답은 문제지에 인쇄되어 있지 않아요.",
+     "intro_audio": "audio/t1/dir-2.mp3",
+     "intro_dur": 12.19,
+     "intro_text": "Part 2. You will hear a question or statement and three responses. They are not printed in your test book. Choose the best response and mark the letter on your answer sheet.",
+     "items": [
+      {
+       "type": "audio-mcq",
+       "n": 7,
+       "tag": "의문사 의문문",
+       "level": 1,
+       "audio": "audio/t1/P2-007.mp3",
+       "audio_dur": 20.02,
+       "options": [
+        "It's beside the printer.",
+        "Two boxes of letter-size paper.",
+        "Mara in the purchasing department."
+       ],
+       "a": 2,
+       "transcript": "Who ordered the printer paper?  (A) It's beside the printer.  (B) Two boxes of letter-size paper.  (C) Mara in the purchasing department.",
+       "e": "정답은 (C)입니다. Who 질문에는 사람(부서)을 말하는 응답이 알맞아 구매 부서의 Mara라고 답한 (C)가 맞습니다. (A)는 장소, (B)는 주문한 물품을 말해 질문과 어긋납니다. 의문사 Who는 사람이나 담당 부서를 묻습니다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 8,
+       "tag": "의문사 의문문",
+       "level": 1,
+       "audio": "audio/t1/P2-008.mp3",
+       "audio_dur": 23.14,
+       "options": [
+        "In the main conference room.",
+        "Just a notebook and pen.",
+        "At nine tomorrow morning."
+       ],
+       "a": 1,
+       "transcript": "What should I bring to the training session?  (A) In the main conference room.  (B) Just a notebook and pen.  (C) At nine tomorrow morning.",
+       "e": "(B)는 공책과 펜이라는 준비물을 제시하여 교육에 무엇을 가져가야 하는지에 답합니다. (A)는 장소를, (C)는 시간을 말하므로 준비물을 묻는 질문에 맞지 않습니다. What should I bring은 ‘무엇을 가져가야 하나요?’이고, training session은 ‘교육 시간’ 또는 ‘교육 과정’을 뜻합니다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 9,
+       "tag": "의문사 의문문",
+       "level": 1,
+       "audio": "audio/t1/P2-009.mp3",
+       "audio_dur": 18.88,
+       "options": [
+        "Early next Monday morning.",
+        "At the loading dock.",
+        "From our usual supplier."
+       ],
+       "a": 0,
+       "transcript": "When will the replacement parts arrive?  (A) Early next Monday morning.  (B) At the loading dock.  (C) From our usual supplier.",
+       "e": "(A)는 다음 주 월요일 이른 아침이라는 도착 시점을 알려 줍니다. (B)는 장소를, (C)는 공급처를 말하므로 언제 도착하는지에 대한 답이 아닙니다. When은 시간을 묻고, replacement parts는 ‘교체용 부품’을 뜻합니다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 10,
+       "tag": "의문사 의문문",
+       "level": 2,
+       "audio": "audio/t1/P2-010.mp3",
+       "audio_dur": 20.05,
+       "options": [
+        "On the hooks behind reception.",
+        "During regular visiting hours.",
+        "With their visitor badges displayed."
+       ],
+       "a": 0,
+       "transcript": "Where can visitors leave their coats?  (A) On the hooks behind reception.  (B) During regular visiting hours.  (C) With their visitor badges displayed.",
+       "e": "(A)는 안내 데스크 뒤의 옷걸이라는 위치를 제시하여 방문객이 외투를 둘 곳을 알려 줍니다. (B)는 방문 가능 시간을, (C)는 방문증을 보이게 한 상태를 말하므로 장소에 대한 답이 아닙니다. leave는 여기서 ‘두다, 맡기다’이고, hooks는 옷 등을 거는 ‘고리’를 뜻합니다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 11,
+       "tag": "의문사 의문문",
+       "level": 2,
+       "audio": "audio/t1/P2-011.mp3",
+       "audio_dur": 21.19,
+       "options": [
+        "Under Security in the settings menu.",
+        "Every three months or so.",
+        "At least twelve characters long."
+       ],
+       "a": 0,
+       "transcript": "Where do I change my account password?  (A) Under Security in the settings menu.  (B) Every three months or so.  (C) At least twelve characters long.",
+       "e": "(A)는 설정 메뉴의 보안 항목이라는 화면상의 위치를 알려 주므로 적절합니다. (B)는 변경 주기를, (C)는 비밀번호의 길이를 말하므로 변경할 위치에 대한 답이 아닙니다. Where는 물리적인 장소뿐 아니라 메뉴상의 위치도 물을 수 있으며, account password는 ‘계정 비밀번호’입니다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 12,
+       "tag": "의문사 의문문",
+       "level": 2,
+       "audio": "audio/t1/P2-012.mp3",
+       "audio_dur": 22.75,
+       "options": [
+        "The movers will arrive at noon.",
+        "The meeting room seats twenty.",
+        "The director is traveling until Thursday."
+       ],
+       "a": 2,
+       "transcript": "Why has the staff meeting been moved to Friday?  (A) The movers will arrive at noon.  (B) The meeting room seats twenty.  (C) The director is traveling until Thursday.",
+       "e": "(C)는 책임자가 목요일까지 출장 중이라는 사유를 제시하여 회의가 금요일로 변경된 이유를 설명합니다. (A)는 이삿짐 운반 인력의 도착 시간을, (B)는 회의실의 수용 인원을 말하므로 일정 변경의 이유가 아닙니다. be moved to는 일정이 특정 시점으로 ‘옮겨지다’라는 뜻이며, movers와 의미를 구별해야 합니다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 13,
+       "tag": "의문사 의문문",
+       "level": 2,
+       "audio": "audio/t1/P2-013.mp3",
+       "audio_dur": 20.87,
+       "options": [
+        "In the small conference room.",
+        "Six, including two internal candidates.",
+        "For the assistant manager position."
+       ],
+       "a": 1,
+       "transcript": "How many applicants are we interviewing this afternoon?  (A) In the small conference room.  (B) Six, including two internal candidates.  (C) For the assistant manager position.",
+       "e": "(B)는 사내 지원자 두 명을 포함해 여섯 명이라고 답하여 면접 인원을 알려 줍니다. (A)는 면접 장소를, (C)는 채용 직책을 말하므로 지원자 수에 대한 답이 아닙니다. How many 뒤에는 셀 수 있는 명사의 복수형이 오며, internal candidates는 ‘사내 지원자’를 뜻합니다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 14,
+       "tag": "의문사 의문문",
+       "level": 2,
+       "audio": "audio/t1/P2-014.mp3",
+       "audio_dur": 23.87,
+       "options": [
+        "A platform near the entrance.",
+        "The express leaving at ten.",
+        "A discount on return tickets."
+       ],
+       "a": 1,
+       "transcript": "Which train should we take to reach the airport by noon?  (A) A platform near the entrance.  (B) The express leaving at ten.  (C) A discount on return tickets.",
+       "e": "(B)는 열 시에 출발하는 급행열차를 지정하여 어떤 열차를 타야 하는지에 답합니다. (A)는 승강장 위치를, (C)는 왕복 승차권 할인 정보를 말하므로 열차를 선택하는 답이 아닙니다. Which train은 ‘어느 열차’를 묻고, by noon은 ‘정오까지’를 뜻합니다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 15,
+       "tag": "의문사 의문문",
+       "level": 2,
+       "audio": "audio/t1/P2-015.mp3",
+       "audio_dur": 18.94,
+       "options": [
+        "An extra twenty dollars.",
+        "A durable plastic cover.",
+        "Repairs for electrical faults."
+       ],
+       "a": 2,
+       "transcript": "What does the extended warranty cover?  (A) An extra twenty dollars.  (B) A durable plastic cover.  (C) Repairs for electrical faults.",
+       "e": "(C)는 전기적 결함에 대한 수리를 제시하여 연장 보증의 적용 범위에 답합니다. (A)는 추가 금액을 말하고, (B)는 cover를 물리적인 덮개라는 뜻으로 사용하므로 보증 범위에 대한 답이 아닙니다. extended warranty는 ‘연장 보증’이고, 동사 cover는 여기서 ‘보장하다, 적용 대상으로 포함하다’를 뜻합니다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 16,
+       "tag": "의문사 의문문",
+       "level": 3,
+       "audio": "audio/t1/P2-016.mp3",
+       "audio_dur": 23.91,
+       "options": [
+        "Her trip was approved last week.",
+        "That assignment hasn't been made yet.",
+        "The figures are below last year's."
+       ],
+       "a": 1,
+       "transcript": "Who is taking over the budget review while Liana is away?  (A) Her trip was approved last week.  (B) That assignment hasn't been made yet.  (C) The figures are below last year's.",
+       "e": "(B)는 해당 업무의 담당자가 아직 정해지지 않았다고 알려 주어 누가 대신 맡는지에 간접적으로 답합니다. (A)는 출장 승인 시점을, (C)는 수치의 전년 대비 수준을 말하므로 업무를 맡을 사람에 대한 답이 아닙니다. take over는 ‘인계받다, 대신 맡다’이고, hasn't been made yet는 아직 결정이 이루어지지 않았음을 나타냅니다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 17,
+       "tag": "Yes/No 의문문",
+       "level": 1,
+       "audio": "audio/t1/P2-017.mp3",
+       "audio_dur": 20.9,
+       "options": [
+        "Yes, I emailed it this morning.",
+        "Yes, the payment arrived yesterday.",
+        "Yes, the address is correct."
+       ],
+       "a": 0,
+       "transcript": "Have you sent the revised invoice?  (A) Yes, I emailed it this morning.  (B) Yes, the payment arrived yesterday.  (C) Yes, the address is correct.",
+       "e": "(A)는 오늘 아침 이메일로 보냈다고 말하여 수정된 청구서의 발송 여부에 답합니다. (B)는 대금 수령 여부를, (C)는 주소의 정확성을 확인하므로 청구서를 보냈는지 알려 주지 않습니다. Have you sent는 발송이 완료되었는지 묻는 현재완료 표현이고, revised invoice는 ‘수정된 청구서’입니다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 18,
+       "tag": "Yes/No 의문문",
+       "level": 1,
+       "audio": "audio/t1/P2-018.mp3",
+       "audio_dur": 22.51,
+       "options": [
+        "I usually eat around noon.",
+        "The weekend schedule is posted by the entrance.",
+        "The main entrance is on Grove Street."
+       ],
+       "a": 1,
+       "transcript": "Is the cafeteria open on Saturdays?  (A) I usually eat around noon.  (B) The weekend schedule is posted by the entrance.  (C) The main entrance is on Grove Street.",
+       "e": "(B)는 주말 운영 시간이 입구 옆에 게시되어 있다고 알려 주므로 토요일 영업 여부를 묻는 질문에 간접적으로 답합니다. (A)는 식사 시간을, (C)는 입구의 위치를 말하므로 토요일 영업과 관계가 없습니다. 이렇게 Yes/No 대신 확인할 방법을 알려 주는 간접 응답도 자주 나옵니다. post는 ‘게시하다’라는 뜻입니다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 19,
+       "tag": "Yes/No 의문문",
+       "level": 2,
+       "audio": "audio/t1/P2-019.mp3",
+       "audio_dur": 22.34,
+       "options": [
+        "The stairs were painted last month.",
+        "The boxes contain spare cables.",
+        "Sure, let me put my bag down."
+       ],
+       "a": 2,
+       "transcript": "Could you help me carry these boxes upstairs?  (A) The stairs were painted last month.  (B) The boxes contain spare cables.  (C) Sure, let me put my bag down.",
+       "e": "(C)는 가방을 내려놓고 도와주겠다는 뜻으로 상자를 위층으로 옮기는 일을 도와 달라는 요청을 수락합니다. (A)는 계단을 칠한 시점을, (B)는 상자의 내용물을 말하므로 도움 요청에 대한 답이 아닙니다. Could you는 정중한 요청에 쓰이고, put down은 ‘내려놓다’를 뜻합니다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 20,
+       "tag": "Yes/No 의문문",
+       "level": 2,
+       "audio": "audio/t1/P2-020.mp3",
+       "audio_dur": 21.36,
+       "options": [
+        "The repair took three days.",
+        "The chairs are quite comfortable.",
+        "They're scheduled for Thursday delivery."
+       ],
+       "a": 2,
+       "transcript": "Will the replacement chairs arrive before Friday?  (A) The repair took three days.  (B) The chairs are quite comfortable.  (C) They're scheduled for Thursday delivery.",
+       "e": "(C)는 목요일에 배송될 예정이라고 하므로 금요일 전에 도착하는지 묻는 질문에 답한다. (A)는 수리에 걸린 기간을 말하고, (B)는 의자의 편안함을 설명하므로 도착 일정과 관련이 없다. be scheduled for는 ‘~로 예정되어 있다’라는 뜻으로, 예정된 날짜를 알려 주어 의문문에 간접적으로 답할 수 있다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 21,
+       "tag": "Yes/No 의문문",
+       "level": 2,
+       "audio": "audio/t1/P2-021.mp3",
+       "audio_dur": 21.05,
+       "options": [
+        "I sent it this morning.",
+        "I enjoyed the train ride.",
+        "I read the weather report."
+       ],
+       "a": 0,
+       "transcript": "Did you submit the travel expense report?  (A) I sent it this morning.  (B) I enjoyed the train ride.  (C) I read the weather report.",
+       "e": "(A)는 오늘 아침에 보냈다고 하므로 출장 경비 보고서의 제출 여부에 답한다. (B)는 기차 여행에 대한 감상을 말하고, (C)는 report라는 단어를 반복하지만 일기 예보를 읽었다는 다른 내용이다. submit은 ‘제출하다’이며, 과거의 행동을 묻는 질문에는 구체적인 완료 시점을 밝혀 답할 수 있다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 22,
+       "tag": "평서문·제안·요청",
+       "level": 2,
+       "audio": "audio/t1/P2-022.mp3",
+       "audio_dur": 21.58,
+       "options": [
+        "The floor was cleaned yesterday.",
+        "I'll ask a technician to check it.",
+        "I'll print the shipping address."
+       ],
+       "a": 1,
+       "transcript": "The printer on our floor keeps jamming.  (A) The floor was cleaned yesterday.  (B) I'll ask a technician to check it.  (C) I'll print the shipping address.",
+       "e": "(B)는 기술자에게 점검을 요청하겠다는 말로, 프린터에 계속 용지가 걸리는 문제에 적절히 반응한다. (A)는 floor를 반복하여 청소 이야기를 하고, (C)는 배송 주소를 인쇄하겠다는 말로 고장 문제에 대응하지 않는다. keep 뒤에 동명사를 쓰면 행동이나 상태의 반복을 나타내며, jam은 기계에서 종이 등이 ‘걸리다’라는 뜻이다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 23,
+       "tag": "평서문·제안·요청",
+       "level": 2,
+       "audio": "audio/t1/P2-023.mp3",
+       "audio_dur": 21.47,
+       "options": [
+        "Then we can finish the interviews early.",
+        "The viewing room is upstairs.",
+        "The application requires two references."
+       ],
+       "a": 0,
+       "transcript": "Our final applicant just canceled her interview.  (A) Then we can finish the interviews early.  (B) The viewing room is upstairs.  (C) The application requires two references.",
+       "e": "(A)는 마지막 지원자의 면접 취소로 면접 일정을 일찍 마칠 수 있다는 자연스러운 반응이다. (B)는 interview의 일부와 소리가 겹치는 viewing을 사용한 장소 안내이며, (C)는 지원서에 필요한 추천인 수를 설명하므로 취소 소식에 대한 답이 아니다. applicant는 ‘지원자’이며, final applicant는 문맥상 마지막 면접 대상자를 가리킨다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 24,
+       "tag": "평서문·제안·요청",
+       "level": 2,
+       "audio": "audio/t1/P2-024.mp3",
+       "audio_dur": 21.62,
+       "options": [
+        "I'll book one right away.",
+        "The meeting lasted six hours.",
+        "The room has blue walls."
+       ],
+       "a": 0,
+       "transcript": "Could you reserve a meeting room for six people?  (A) I'll book one right away.  (B) The meeting lasted six hours.  (C) The room has blue walls.",
+       "e": "(A)는 바로 예약하겠다고 하므로 여섯 명이 사용할 회의실을 예약해 달라는 요청에 응한다. (B)는 six를 반복하지만 지난 회의의 소요 시간을 말하고, (C)는 방의 벽 색깔을 설명하므로 요청을 처리하는 답이 아니다. Could you는 정중한 요청 표현이며, book은 reserve와 같이 ‘예약하다’라는 뜻으로 쓰인다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 25,
+       "tag": "평서문·제안·요청",
+       "level": 3,
+       "audio": "audio/t1/P2-025.mp3",
+       "audio_dur": 22.51,
+       "options": [
+        "The cafeteria serves lunch until two.",
+        "That's when the system backup runs.",
+        "The installation guide has twelve pages."
+       ],
+       "a": 1,
+       "transcript": "Why don't we install the software update during lunch?  (A) The cafeteria serves lunch until two.  (B) That's when the system backup runs.  (C) The installation guide has twelve pages.",
+       "e": "(B)는 제안한 시간에 시스템 백업이 실행된다는 일정상의 제약을 알려 주므로 점심시간 설치 제안에 적절히 반응한다. (A)는 식당의 점심 제공 시간을 말하고, (C)는 설치 안내서의 분량을 설명하여 설치 시점에 관한 제안에 답하지 않는다. Why don't we는 제안 표현이며, That's when은 앞서 언급한 시간을 받아 ‘그때가 바로 ~하는 시간이다’라는 뜻을 나타낸다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 26,
+       "tag": "선택·간접·부가 의문문",
+       "level": 1,
+       "audio": "audio/t1/P2-026.mp3",
+       "audio_dur": 23.67,
+       "options": [
+        "The store closes at eight.",
+        "The receipt is in my wallet.",
+        "I brought my own, thanks."
+       ],
+       "a": 2,
+       "transcript": "Would you like a paper bag or a cloth bag?  (A) The store closes at eight.  (B) The receipt is in my wallet.  (C) I brought my own, thanks.",
+       "e": "(C)는 가방을 직접 가져왔다고 하여 종이 가방과 천 가방 중 어느 것도 필요 없다는 뜻을 간접적으로 전합니다. (A)는 상점의 폐점 시간을, (B)는 영수증의 위치를 말하므로 질문과 관계가 없습니다. A or B 질문에는 둘 중 하나를 고르는 대신 둘 다 거절하는 응답도 가능합니다. my own은 ‘내 것’을 뜻합니다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 27,
+       "tag": "선택·간접·부가 의문문",
+       "level": 2,
+       "audio": "audio/t1/P2-027.mp3",
+       "audio_dur": 22.58,
+       "options": [
+        "The samples are all blue.",
+        "The courier wears a gray uniform.",
+        "Use whichever service costs less."
+       ],
+       "a": 2,
+       "transcript": "Should we send the samples by courier or regular mail?  (A) The samples are all blue.  (B) The courier wears a gray uniform.  (C) Use whichever service costs less.",
+       "e": "(C)는 비용이 더 저렴한 서비스를 이용하라고 하므로 두 배송 방식 중 선택할 기준을 제시한다. (A)는 견본의 색깔을 말하고, (B)는 courier를 반복하지만 배송 담당자의 복장을 설명하므로 배송 방식 선택에 답하지 않는다. whichever는 ‘어느 것이든’이라는 뜻이며, 여기서는 costs less가 선택 조건을 나타낸다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 28,
+       "tag": "선택·간접·부가 의문문",
+       "level": 3,
+       "audio": "audio/t1/P2-028.mp3",
+       "audio_dur": 25.92,
+       "options": [
+        "We're waiting for the owner's revised offer before deciding.",
+        "We're storing the new inventory near the entrance.",
+        "We're showing the delivery driver where to unload."
+       ],
+       "a": 0,
+       "transcript": "Are we renewing the warehouse lease or looking for another location?  (A) We're waiting for the owner's revised offer before deciding.  (B) We're storing the new inventory near the entrance.  (C) We're showing the delivery driver where to unload.",
+       "e": "(A)는 소유주의 수정 제안을 기다린 뒤 결정하겠다고 하므로 계약 갱신과 이전 중 아직 선택하지 않았음을 알린다. (B)는 재고 보관 위치를, (C)는 하역 장소 안내를 말하므로 창고 계약에 관한 결정과는 관계가 없다. renew a lease는 ‘임대 계약을 갱신하다’이며, 선택의문문에는 결정이 보류된 상태를 설명하는 답도 가능하다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 29,
+       "tag": "선택·간접·부가 의문문",
+       "level": 2,
+       "audio": "audio/t1/P2-029.mp3",
+       "audio_dur": 22.03,
+       "options": [
+        "The park opens at sunrise.",
+        "There's a visitor lot behind the building.",
+        "The visitors arrived an hour ago."
+       ],
+       "a": 1,
+       "transcript": "Do you know where visitors can park?  (A) The park opens at sunrise.  (B) There's a visitor lot behind the building.  (C) The visitors arrived an hour ago.",
+       "e": "(B)는 건물 뒤에 방문객 주차장이 있다고 알려 주므로 주차할 수 있는 장소에 답한다. (A)는 park를 ‘공원’이라는 명사로 사용한 오답이고, (C)는 방문객의 도착 시간을 말하여 장소 질문에 맞지 않는다. 간접의문문 where visitors can park는 ‘방문객이 어디에 주차할 수 있는지’라는 뜻이며, lot은 이 문맥에서 주차장을 가리킨다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 30,
+       "tag": "선택·간접·부가 의문문",
+       "level": 3,
+       "audio": "audio/t1/P2-030.mp3",
+       "audio_dur": 25.2,
+       "options": [
+        "Only if no one's booked your room for that afternoon.",
+        "The latest guest checked in after midnight.",
+        "The hotel accepts all major credit cards."
+       ],
+       "a": 0,
+       "transcript": "Do you know whether the hotel allows late checkout?  (A) Only if no one's booked your room for that afternoon.  (B) The latest guest checked in after midnight.  (C) The hotel accepts all major credit cards.",
+       "e": "(A)는 그날 오후에 해당 객실의 예약이 없는 경우에만 가능하다고 하므로 늦은 퇴실의 허용 조건을 알려 준다. (B)는 가장 최근 투숙객의 입실 시간을 말하고, (C)는 결제 수단을 설명하므로 늦은 퇴실 가능 여부에 답하지 않는다. whether는 ‘~인지’를 나타내며, only if는 ‘~인 경우에만’이라는 제한 조건을 제시한다."
+      },
+      {
+       "type": "audio-mcq",
+       "n": 31,
+       "tag": "선택·간접·부가 의문문",
+       "level": 3,
+       "audio": "audio/t1/P2-031.mp3",
+       "audio_dur": 23.58,
+       "options": [
+        "The crew has already ordered lunch.",
+        "Actually, they're still waiting for a replacement part.",
+        "The elevator inspection fee has increased."
+       ],
+       "a": 1,
+       "transcript": "The maintenance crew has already fixed the elevator, hasn't it?  (A) The crew has already ordered lunch.  (B) Actually, they're still waiting for a replacement part.  (C) The elevator inspection fee has increased.",
+       "e": "(B)는 수리팀이 아직 교체 부품을 기다리고 있다고 하므로 수리가 이미 끝났다는 화자의 추측을 바로잡는다. (A)는 작업팀의 점심 주문을 말하고, (C)는 승강기 검사 비용을 설명하므로 수리 완료 여부에 답하지 않는다. 긍정문 뒤의 hasn't it은 확인을 구하는 부가의문문이며, actually는 상대의 예상과 다른 사실을 알릴 때 쓸 수 있다."
+      }
+     ]
+    },
+    {
+     "label": "Part 3  Conversations",
+     "directions": "대화를 듣고 각 대화에 딸린 세 문제에 답하세요. 일부 문제는 인쇄된 그래픽을 함께 봐야 해요.",
+     "intro_audio": "audio/t1/dir-3.mp3",
+     "intro_dur": 21.4,
+     "intro_text": "Part 3. You will hear some conversations between two or more people. For each conversation you will answer three questions. Choose the best answer to each question and mark the letter on your answer sheet. Some questions refer to a graphic printed in your test book. The conversations are played only once.",
+     "sets": [
+      {
+       "audio": "audio/t1/S032.mp3",
+       "audio_dur": 82.09,
+       "talk": {
+        "text": "W: Have you finished the monthly sales report? I need it for tomorrow's management meeting.\nM: Almost, but the figures from our western branch haven't arrived yet.\nW: Didn't their supervisor send them yesterday?\nM: She found an error and asked her team to check everything again.\nW: All right. Can you send me the sections that are ready before lunch?\nM: Certainly. I'll email those now and call the branch afterward.\nW: Please explain that we need the remaining figures by three.\nM: I will. That should leave enough time to finish today."
+       },
+       "items": [
+        {
+         "type": "audio-mcq",
+         "n": 32,
+         "tag": "대화: 주제·목적",
+         "level": 2,
+         "print": "What problem are the speakers discussing?",
+         "printed": true,
+         "options": [
+          "A report is awaiting some information.",
+          "A meeting room is unavailable.",
+          "A sales target has been increased.",
+          "A supervisor has missed a meeting."
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, 남자가 “the figures from our western branch haven't arrived yet”라고 말해 자료가 도착하지 않아 보고서가 미완성임을 알 수 있습니다. (B)는 회의실 문제에 대한 언급이 없고, (C)는 판매 목표 변경이 없으며, (D)는 관리자의 회의 불참이 언급되지 않아 틀립니다. “figures”는 여기서 ‘수치 자료’를 뜻하고, “haven't arrived yet”는 아직 도착하지 않은 상태를 나타냅니다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 33,
+         "tag": "대화: 세부 정보",
+         "level": 2,
+         "print": "Why is the branch checking its figures again?",
+         "printed": true,
+         "options": [
+          "Its reporting software was replaced.",
+          "Its supervisor discovered a mistake.",
+          "Its sales period was extended.",
+          "Its manager requested a new format."
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, “She found an error and asked her team to check everything again”이라는 말이 재검토 이유를 직접 설명합니다. (A)의 소프트웨어 교체, (C)의 판매 기간 연장, (D)의 양식 변경 요청은 대화에 나오지 않습니다. “error”와 “mistake”는 모두 ‘오류’를 뜻하며, “ask someone to”는 누군가에게 어떤 행동을 요청하는 표현입니다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 34,
+         "tag": "대화: 추론·다음 행동",
+         "level": 2,
+         "print": "What will the man do first?",
+         "printed": true,
+         "options": [
+          "Revise the management meeting agenda.",
+          "Visit the western branch office.",
+          "Send the completed portions electronically.",
+          "Check the figures with his supervisor."
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, “I'll email those now and call the branch afterward”에서 완성된 부분을 먼저 이메일로 보낼 것임을 알 수 있습니다. (A)는 안건 수정 요청이 없고, (B)는 방문이 아니라 전화할 예정이며, (D)는 자신의 관리자와 수치를 확인한다는 내용이 없어 틀립니다. “afterward”는 ‘그 후에’라는 뜻으로 행동의 순서를 판단하는 단서입니다."
+        }
+       ]
+      },
+      {
+       "audio": "audio/t1/S035.mp3",
+       "audio_dur": 90.25,
+       "talk": {
+        "text": "W: Excuse me, the heater in my room makes a loud rattling noise.\nM: I'm sorry. Our maintenance technician has left for the evening, but I can offer another room.\nW: Would it be on the same floor? I've already unpacked everything.\nM: Yes, just two doors away. A porter can help with your luggage.\nW: That would be helpful. Should I bring my bags down here?\nM: No, please stay in your current room until the porter arrives with your new key.\nW: All right. I'll go back upstairs.\nM: He should be there in ten minutes."
+       },
+       "items": [
+        {
+         "type": "audio-mcq",
+         "n": 35,
+         "tag": "대화: 주제·목적",
+         "level": 1,
+         "print": "Why does the woman speak to the man?",
+         "printed": true,
+         "options": [
+          "To report a noisy room appliance.",
+          "To request additional luggage storage.",
+          "To extend her hotel reservation.",
+          "To ask about evening meal service."
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, 여자가 “the heater in my room makes a loud rattling noise”라고 말해 객실 난방기의 소음 문제를 알리고 있습니다. (B)는 짐 보관 요청이 아니고, (C)는 숙박 연장 내용이 없으며, (D)는 식사 서비스와 관련이 없습니다. “rattling noise”는 물체가 덜컹거리거나 달그락거리는 소리를 뜻합니다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 36,
+         "tag": "대화: 세부 정보",
+         "level": 2,
+         "print": "Why does the man offer a different room?",
+         "printed": true,
+         "options": [
+          "The woman needs more space.",
+          "The hotel is renovating her floor.",
+          "The porter has moved her belongings.",
+          "The repair worker is no longer available."
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, “Our maintenance technician has left for the evening”이라는 말에서 수리 담당자가 퇴근해 당장 수리할 수 없음을 알 수 있습니다. (A)는 더 넓은 객실을 요청하지 않았고, (B)는 층 전체 공사에 대한 언급이 없으며, (C)는 짐을 앞으로 옮길 예정이므로 틀립니다. “maintenance technician”은 시설을 점검하고 수리하는 담당자를 뜻합니다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 37,
+         "tag": "대화: 추론·다음 행동",
+         "level": 3,
+         "print": "What is the woman asked to do before changing rooms?",
+         "printed": true,
+         "options": [
+          "Collect a replacement key downstairs.",
+          "Wait for assistance where she is staying.",
+          "Move her luggage into the corridor.",
+          "Meet the technician on another floor."
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, “please stay in your current room until the porter arrives”라는 요청에 따라 기존 객실에서 도움을 기다려야 합니다. (A)는 직원이 새 열쇠를 가져오므로 틀리고, (C)는 복도로 짐을 옮기라는 요청이 없으며, (D)는 수리 담당자가 이미 퇴근했습니다. “until”은 특정 일이 일어날 때까지 행동이나 상태가 이어짐을 나타냅니다."
+        }
+       ]
+      },
+      {
+       "audio": "audio/t1/S038.mp3",
+       "audio_dur": 87.96,
+       "talk": {
+        "text": "W: I'd like to exchange this Brook desk lamp. It's too short for my workspace.\nM: Certainly. Do you have the receipt, and is it still in its original packaging?\nW: Yes, both are here. I bought it last Saturday.\nM: That's within our thirty-day exchange period. Which model would you prefer?\nW: The taller Ridge model on that shelf looks suitable.\nM: You paid the listed price, so you'll only owe the difference between the two prices.\nW: Good. Is there any exchange fee?\nM: No, and these prices include tax."
+       },
+       "items": [
+        {
+         "type": "audio-mcq",
+         "n": 38,
+         "tag": "대화: 주제·목적",
+         "level": 2,
+         "print": "What does the woman want to do?",
+         "printed": true,
+         "options": [
+          "Arrange delivery of office furniture.",
+          "Replace a purchase with another model.",
+          "Have a damaged product repaired.",
+          "Order an item currently unavailable."
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, “I'd like to exchange this Brook desk lamp”와 다른 모델을 고르는 내용에서 구매한 제품을 교환하려는 목적을 알 수 있습니다. (A)는 가구 배송 요청이 아니고, (C)는 고장 수리 요청이 없으며, (D)는 선택한 제품이 선반에 있어 품절 주문이 아닙니다. “exchange”는 구매한 물건을 다른 물건으로 ‘교환하다’라는 뜻입니다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 39,
+         "tag": "대화: 세부 정보",
+         "level": 2,
+         "print": "Why is the woman dissatisfied with her lamp?",
+         "printed": true,
+         "options": [
+          "Its light is excessively bright.",
+          "Its packaging was damaged.",
+          "Its switch is difficult to reach.",
+          "Its height does not suit her needs."
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, “It's too short for my workspace”라는 말은 작업 공간에 비해 램프의 높이가 부족하다는 뜻입니다. (A)는 밝기에 대한 불만이 없고, (B)는 포장 손상이 언급되지 않으며, (C)는 스위치 위치에 대한 내용이 없습니다. “too + 형용사”는 정도가 지나쳐 문제가 됨을 나타내며, 여기서는 높이가 너무 낮다는 의미입니다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 40,
+         "tag": "대화: 그래픽",
+         "level": 3,
+         "print": "Look at the graphic. How much extra will the woman pay?",
+         "printed": true,
+         "options": [
+          "$10",
+          "$15",
+          "$25",
+          "$55"
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, “you'll only owe the difference”에 따라 표의 Ridge 가격 55달러에서 Brook 가격 40달러를 빼면 추가 금액은 15달러입니다. (A)는 Ridge와 Meadow의 가격 차이이고, (C)는 Brook과 Meadow의 차이이며, (D)는 Ridge의 전체 가격이므로 틀립니다. “owe the difference”는 ‘차액을 지불해야 한다’는 뜻이며, 수수료가 없고 세금도 포함되어 있어 다른 금액을 더하지 않습니다.",
+         "source": {
+          "kind": "table",
+          "label": "Desk Lamp Price List",
+          "rows": [
+           [
+            "Model",
+            "Height",
+            "Price"
+           ],
+           [
+            "Brook",
+            "30 cm",
+            "$40"
+           ],
+           [
+            "Ridge",
+            "45 cm",
+            "$55"
+           ],
+           [
+            "Meadow",
+            "50 cm",
+            "$65"
+           ],
+           [
+            "Summit",
+            "60 cm",
+            "$80"
+           ]
+          ],
+          "credit": "모의고사랩 제작 (원문 창작)"
+         }
+        }
+       ]
+      },
+      {
+       "audio": "audio/t1/S041.mp3",
+       "audio_dur": 86.48,
+       "talk": {
+        "text": "M: Can we move the inspection of the packaging machine from Wednesday morning to Thursday afternoon?\nW: Possibly. Is there a problem with the maintenance team?\nM: No, we've received an urgent order that must be packed by Wednesday evening.\nW: I see. The technician has an opening at two on Thursday.\nM: That works. Production will be finished by then.\nW: I'll reserve that time. Could you tell the shift supervisors about the change?\nM: Of course. I'll send them a message right away.\nW: Thanks. I'll update the maintenance calendar once the technician confirms."
+       },
+       "items": [
+        {
+         "type": "audio-mcq",
+         "n": 41,
+         "tag": "대화: 주제·목적",
+         "level": 2,
+         "print": "What are the speakers discussing?",
+         "printed": true,
+         "options": [
+          "Purchasing additional packaging equipment.",
+          "Rescheduling an equipment inspection.",
+          "Hiring a new maintenance technician.",
+          "Reducing the number of factory shifts."
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, “move the inspection ... from Wednesday morning to Thursday afternoon”이라는 요청에서 기계 점검 일정 변경이 주제임을 알 수 있습니다. (A)는 설비 구매가 아니고, (C)는 기술자 채용이 아니며, (D)는 교대 근무 횟수를 줄이는 내용이 없습니다. “move”는 일정과 함께 쓰일 때 날짜나 시간을 ‘변경하다’라는 뜻입니다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 42,
+         "tag": "대화: 세부 정보",
+         "level": 2,
+         "print": "Why does the man request a change?",
+         "printed": true,
+         "options": [
+          "A technician will be away on Wednesday.",
+          "A replacement part has not arrived.",
+          "A rush order requires the machine.",
+          "A training session has been extended."
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, “an urgent order that must be packed by Wednesday evening” 때문에 수요일에 포장 기계를 사용할 수 있어야 합니다. (A)는 정비팀 문제라는 추측을 남자가 부정했고, (B)는 부품 배송 지연이 언급되지 않았으며, (D)는 교육 일정과 관련이 없습니다. “urgent order”는 ‘긴급 주문’이며 선택지의 “rush order”와 같은 의미입니다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 43,
+         "tag": "대화: 추론·다음 행동",
+         "level": 2,
+         "print": "What will the man do next?",
+         "printed": true,
+         "options": [
+          "Notify the supervisors of the revised arrangement.",
+          "Inspect the machine before production starts.",
+          "Ask the customer to postpone delivery.",
+          "Record the appointment on the maintenance calendar."
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, 교대조 책임자들에게 변경 내용을 알려 달라는 요청에 남자가 “I'll send them a message right away”라고 답했습니다. (B)는 남자가 직접 점검한다는 내용이 없고, (C)는 고객에게 배송 연기를 요청하지 않으며, (D)는 여자가 담당할 일입니다. “notify someone of”는 ‘누군가에게 무엇을 알리다’라는 뜻으로 “tell ... about”을 바꾸어 표현한 것입니다."
+        }
+       ]
+      },
+      {
+       "audio": "audio/t1/S044.mp3",
+       "audio_dur": 89.16,
+       "talk": {
+        "text": "M: Hello, this is Evan from Willow Table. Can I increase Friday's vegetable order?\nW: Certainly. What quantities do you need?\nM: Please add two cases of tomatoes and one of mushrooms. We've accepted a large group reservation.\nW: The tomatoes are available, but the extra mushrooms wouldn't arrive until Saturday.\nM: Saturday is too late. Friday is our busiest evening.\nW: Then I could provide a different mushroom variety with your usual Friday delivery.\nM: That works. A substitute is fine if the price is similar.\nW: It costs the same. I'll revise the order and email your confirmation."
+       },
+       "items": [
+        {
+         "type": "audio-mcq",
+         "n": 44,
+         "tag": "대화: 주제·목적",
+         "level": 1,
+         "print": "Why is the man calling the woman?",
+         "printed": true,
+         "options": [
+          "To request a larger food delivery.",
+          "To complain about damaged produce.",
+          "To cancel a regular supply agreement.",
+          "To ask for a restaurant reservation."
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, “Can I increase Friday's vegetable order?”라는 질문에서 금요일 채소 주문량을 늘리려는 목적을 알 수 있습니다. (B)는 식재료 손상에 대한 불만이 없고, (C)는 공급 계약 취소가 아니며, (D)는 남자가 예약을 하는 것이 아니라 단체 예약을 받은 상황입니다. “increase an order”는 ‘주문량을 늘리다’라는 뜻입니다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 45,
+         "tag": "대화: 세부 정보",
+         "level": 2,
+         "print": "Why does the man need additional vegetables?",
+         "printed": true,
+         "options": [
+          "His restaurant is extending its opening hours.",
+          "His supplier is offering a temporary discount.",
+          "His kitchen is testing a new menu.",
+          "His restaurant expects a sizable dining party."
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, “We've accepted a large group reservation”이라는 말이 추가 채소가 필요한 이유를 설명합니다. (A)는 영업시간 연장이 없고, (B)는 할인 행사가 언급되지 않았으며, (C)는 새로운 메뉴 시험에 대한 내용이 없습니다. “a sizable dining party”는 ‘규모가 큰 식사 일행’으로 단체 예약 손님을 바꾸어 표현한 것입니다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 46,
+         "tag": "대화: 화자 의도",
+         "level": 3,
+         "print": "What does the man mean when he says, \"Friday is our busiest evening\"?",
+         "printed": true,
+         "options": [
+          "He wants to reduce his restaurant's bookings.",
+          "He prefers deliveries after the dinner service.",
+          "He needs the additional supplies before Friday dinner.",
+          "He expects the supplier to charge a higher price."
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, 토요일 도착은 너무 늦다고 하면서 “Friday is our busiest evening”이라고 덧붙인 것은 금요일 저녁 영업 전에 추가 재료가 필요하다는 뜻입니다. (A)는 예약을 줄이려는 말이 아니고, (B)는 저녁 영업 후 배송이면 오히려 늦으며, (D)는 가격이 비슷하면 대체품도 괜찮다고 했으므로 틀립니다. 최상급 “busiest”는 가장 바쁜 시점을 강조해 배송 시한이 왜 중요한지 간접적으로 알려 줍니다."
+        }
+       ]
+      },
+      {
+       "audio": "audio/t1/S047.mp3",
+       "audio_dur": 88.8,
+       "talk": {
+        "text": "W1: Our client has moved tomorrow's meeting to noon. Can we take an earlier train?\nM1: Certainly. Your current tickets are for ten thirty. There's a departure at eight fifteen.\nW2: Would that get us there before eleven? We need time to reach the client's office.\nM1: It arrives at ten twenty, but only standard seats are available.\nW1: That's fine. Our company allows standard travel, and the arrival time works.\nW2: Do you need anything from us to make the change?\nM1: Just your booking reference.\nW2: I'll find the confirmation email and read you the number."
+       },
+       "items": [
+        {
+         "type": "audio-mcq",
+         "n": 47,
+         "tag": "대화: 주제·목적",
+         "level": 2,
+         "print": "What are the speakers mainly discussing?",
+         "printed": true,
+         "options": [
+          "Selecting a meeting venue",
+          "Moving a journey to an earlier departure",
+          "Arranging transport from a station",
+          "Requesting a refund for unused tickets"
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, “Can we take an earlier train?”에서 기존 예약을 더 이른 출발편으로 바꾸려는 목적이 드러난다. (A)는 회의 장소 선정이 아니고, (C)는 역에서 이동할 교통편을 예약하지 않으며, (D)는 환불을 요청하지 않아 틀리다. earlier departure는 ‘더 이른 출발편’을 뜻한다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 48,
+         "tag": "대화: 세부 정보",
+         "level": 2,
+         "print": "Why do the women need to change their tickets?",
+         "printed": true,
+         "options": [
+          "Their company has revised its travel policy.",
+          "Their original train has been cancelled.",
+          "Their business appointment has been brought forward.",
+          "Their preferred seating section is fully booked."
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, “Our client has moved tomorrow's meeting to noon”과 더 이른 기차를 요청하는 말에서 업무 일정이 앞당겨졌음을 알 수 있다. (A)는 회사 규정 변경이 없고, (B)는 기존 열차 취소가 언급되지 않으며, (D)는 좌석 상황이 변경 요청의 원인이 아니므로 틀리다. bring forward는 일정이나 시간을 ‘앞당기다’라는 뜻이다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 49,
+         "tag": "대화: 추론·다음 행동",
+         "level": 3,
+         "print": "What will the second woman do next?",
+         "printed": true,
+         "options": [
+          "Contact the client about the arrival time",
+          "Check the company's travel allowance",
+          "Look up a booking reference",
+          "Purchase tickets at the station"
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, 두 번째 여성은 “I'll find the confirmation email and read you the number”라고 하여 예약 번호를 찾아 전달할 예정이다. (A)는 고객에게 연락한다는 말이 없고, (B)는 출장비를 확인하지 않으며, (D)는 역에서 표를 구매할 계획이 없어 틀리다. booking reference는 예약을 조회하는 데 사용하는 ‘예약 번호’를 뜻한다."
+        }
+       ]
+      },
+      {
+       "audio": "audio/t1/S050.mp3",
+       "audio_dur": 92.8,
+       "talk": {
+        "text": "W: Welcome to your first day, Evan. Have you received the orientation schedule?\nM: Yes, thanks. I see there are four sessions this morning. Should I attend all of them?\nW: Normally, yes, but you completed the payroll forms online, so you can skip the first session.\nM: Great. Is there anything I should bring to the others?\nW: Keep your employee badge with you. You'll need it to enter the training rooms.\nM: Understood. I'll go straight to the next session listed after payroll.\nW: Good. The room numbers on your schedule are all correct.\nM: Perfect. I'll check which room I need."
+       },
+       "items": [
+        {
+         "type": "audio-mcq",
+         "n": 50,
+         "tag": "대화: 주제·목적",
+         "level": 2,
+         "print": "What are the speakers mainly discussing?",
+         "printed": true,
+         "options": [
+          "Changes to employee benefits",
+          "Problems accessing an online account",
+          "Plans to renovate training rooms",
+          "Instructions for a new worker's first morning"
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, “Welcome to your first day”와 오리엔테이션 참석 안내에서 신입 직원의 첫날 오전 일정에 관한 대화임을 알 수 있다. (A)는 복리후생 변경을 논의하지 않고, (B)는 계정 접속 문제가 없으며, (C)는 교육실 개조 계획이 없어 틀리다. orientation은 신입 직원에게 업무 환경과 절차를 안내하는 ‘입문 교육’을 뜻한다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 51,
+         "tag": "대화: 세부 정보",
+         "level": 2,
+         "print": "Why can the man miss the first session?",
+         "printed": true,
+         "options": [
+          "He has already submitted the required paperwork.",
+          "He attended the same training last month.",
+          "He must collect his badge elsewhere.",
+          "He has a meeting with his supervisor."
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, “you completed the payroll forms online”에서 필요한 서류 작업을 이미 마쳤기 때문에 첫 시간에 불참해도 된다고 설명한다. (B)는 이전 교육 참석이 언급되지 않고, (C)는 출입증을 다른 곳에서 받으라는 말이 없으며, (D)는 상사와의 회의가 없어 틀리다. complete a form은 ‘서식을 작성하다’, skip a session은 ‘해당 교육 시간에 참석하지 않다’라는 뜻이다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 52,
+         "tag": "대화: 그래픽",
+         "level": 2,
+         "print": "Look at the graphic. Which room will the man go to first?",
+         "printed": true,
+         "options": [
+          "Room 104",
+          "Room 315",
+          "Room 126",
+          "Room 208"
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, “the next session listed after payroll”에 가겠다는 말과 표를 결합하면 Workplace Safety가 열리는 208호로 가야 한다. (A)는 건너뛰는 첫 교육 장소이고, (B)와 (C)는 그보다 뒤에 진행되는 교육 장소이므로 틀리다. next session listed after는 ‘표에서 바로 다음에 나오는 교육 시간’을 가리킨다.",
+         "source": {
+          "kind": "table",
+          "label": "New Employee Orientation",
+          "rows": [
+           [
+            "Time",
+            "Session",
+            "Room"
+           ],
+           [
+            "9:00 a.m.",
+            "Payroll Forms",
+            "104"
+           ],
+           [
+            "9:30 a.m.",
+            "Workplace Safety",
+            "208"
+           ],
+           [
+            "10:15 a.m.",
+            "Technology Setup",
+            "315"
+           ],
+           [
+            "11:00 a.m.",
+            "Benefits Overview",
+            "126"
+           ]
+          ],
+          "credit": "모의고사랩 제작 (원문 창작)"
+         }
+        }
+       ]
+      },
+      {
+       "audio": "audio/t1/S053.mp3",
+       "audio_dur": 94.26,
+       "talk": {
+        "text": "M: This office looks bright. Would it be suitable for our six-person design team?\nW: Yes. There's an open work area here and a separate room for client meetings.\nM: We sometimes stay late. Is the building accessible after normal business hours?\nW: Tenants can enter at any time using an access card. Heating is included in the rent, too.\nM: That sounds promising. I'd like my business partner to see the space before we decide.\nW: I can arrange another viewing on Thursday afternoon.\nM: Let me check her availability first. I'll email you once we've agreed on a time.\nW: Certainly. I'll wait to hear from you."
+       },
+       "items": [
+        {
+         "type": "audio-mcq",
+         "n": 53,
+         "tag": "대화: 주제·목적",
+         "level": 1,
+         "print": "What is the man considering?",
+         "printed": true,
+         "options": [
+          "Expanding a meeting room",
+          "Leasing a workplace for his team",
+          "Selling a commercial building",
+          "Hiring additional design staff"
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, “Would it be suitable for our six-person design team?”이라고 묻고 임대 조건을 확인하므로 팀이 사용할 사무실 임차를 고려하고 있다. (A)는 회의실 확장, (C)는 건물 매각, (D)는 직원 채용에 관한 내용이 없어 틀리다. lease는 부동산 등을 ‘임차하다’라는 뜻이다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 54,
+         "tag": "대화: 세부 정보",
+         "level": 2,
+         "print": "What does the woman say about the building?",
+         "printed": true,
+         "options": [
+          "Renters have round-the-clock access.",
+          "Visitors receive free parking.",
+          "Meeting rooms must be reserved.",
+          "Heating costs are billed separately."
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, “Tenants can enter at any time using an access card”에서 임차인이 시간에 관계없이 출입할 수 있다고 안내한다. (B)는 무료 주차가 언급되지 않고, (C)는 회의실 예약 의무가 없으며, (D)는 난방비가 임대료에 포함된다는 설명과 반대여서 틀리다. round-the-clock은 ‘24시간 내내’라는 뜻으로 at any time을 바꾸어 표현한다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 55,
+         "tag": "대화: 추론·다음 행동",
+         "level": 3,
+         "print": "What will the man do before contacting the woman again?",
+         "printed": true,
+         "options": [
+          "Review the building's maintenance records",
+          "Coordinate a visit with his business partner",
+          "Submit a signed rental agreement",
+          "Request access cards for his employees"
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, “Let me check her availability first”와 시간을 합의한 뒤 이메일을 보내겠다는 말에서 동업자와 방문 일정을 먼저 조율할 것임을 알 수 있다. (A)는 관리 기록 검토가 없고, (C)는 아직 임차를 결정하지 않았으며, (D)는 출입증을 요청할 계획이 없어 틀리다. check someone's availability는 ‘상대방이 가능한 시간을 확인하다’라는 뜻이다."
+        }
+       ]
+      },
+      {
+       "audio": "audio/t1/S056.mp3",
+       "audio_dur": 93.18,
+       "talk": {
+        "text": "W: Hello, I received a message asking me to call about my Friday appointment.\nM: Yes, Dr. Bellamy will be attending a training course that day. Could you come on Thursday instead?\nW: Thursday afternoon would work. Do you have anything after three?\nM: We have an opening at four fifteen. There's also an updated patient form to complete.\nW: I was planning to stop by tomorrow to pick that up.\nM: I can email it to you. You can fill it out and bring it on Thursday.\nW: That would save a trip.\nM: All right. I'll send the form with your appointment confirmation."
+       },
+       "items": [
+        {
+         "type": "audio-mcq",
+         "n": 56,
+         "tag": "대화: 주제·목적",
+         "level": 2,
+         "print": "Why is the woman calling the clinic?",
+         "printed": true,
+         "options": [
+          "To arrange a different appointment time",
+          "To ask about a treatment charge",
+          "To request a copy of her records",
+          "To report a missing confirmation email"
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, “Could you come on Thursday instead?”에 이어 가능한 시간을 조율하므로 예약 일정을 변경하기 위한 통화이다. (B)는 진료비 문의가 없고, (C)는 진료 기록 사본을 요청하지 않으며, (D)는 확인 이메일 누락을 신고하지 않아 틀리다. arrange an appointment는 ‘예약 일정을 잡다’라는 뜻이다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 57,
+         "tag": "대화: 세부 정보",
+         "level": 2,
+         "print": "Why is the original appointment being changed?",
+         "printed": true,
+         "options": [
+          "The clinic is moving to a new location.",
+          "The patient has a work commitment.",
+          "The doctor will be participating in professional training.",
+          "The receptionist entered the wrong date."
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, “Dr. Bellamy will be attending a training course that day”에서 의사의 교육 참석이 예약 변경 사유임을 밝힌다. (A)는 병원 이전이 없고, (B)는 환자의 업무 일정이 원인이 아니며, (D)는 접수 담당자의 입력 실수가 언급되지 않아 틀리다. will be attending은 미래의 특정 시점에 진행될 활동을 나타내는 미래진행형이다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 58,
+         "tag": "대화: 화자 의도",
+         "level": 3,
+         "print": "What does the woman mean when she says, \"That would save a trip.\"?",
+         "printed": true,
+         "options": [
+          "She prefers to receive treatment closer to home.",
+          "She intends to cancel her visit on Thursday.",
+          "She wants directions to the clinic.",
+          "She welcomes getting the paperwork without an extra visit."
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, 서식을 이메일로 보내겠다는 제안에 “That would save a trip”이라고 답하므로 서식을 받기 위해 별도로 방문하지 않아도 되어 좋다는 의미이다. (A)는 가까운 진료 장소를 원한다는 뜻이 아니고, (B)는 목요일 예약 취소 의사가 없으며, (C)는 길 안내를 요청하지 않아 틀리다. save a trip은 ‘한 번 더 다녀오는 수고를 덜다’라는 뜻이다."
+        }
+       ]
+      },
+      {
+       "audio": "audio/t1/S059.mp3",
+       "audio_dur": 85.95,
+       "talk": {
+        "text": "M1: We need to settle the programme for the launch of our portable desk lamp. Have we confirmed the venue?\nW1: Yes, the garden room is booked. However, the manager says we cannot dim its ceiling lights.\nM2: That could make our brightness demonstration less effective. Could we use the smaller room beside it?\nW1: Possibly. It has adjustable lighting, but I'll need to check whether it's available that evening.\nM1: Good. Let's keep the reception in the garden room and move only the demonstration.\nM2: Once you've checked, I'll revise the invitations to explain where each activity takes place."
+       },
+       "items": [
+        {
+         "type": "audio-mcq",
+         "n": 59,
+         "tag": "대화: 주제·목적",
+         "level": 2,
+         "print": "What are the speakers mainly discussing?",
+         "printed": true,
+         "options": [
+          "Choosing packaging for a new lamp",
+          "Arranging training for venue employees",
+          "Organising an event to introduce a product",
+          "Comparing prices for office lighting"
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, “settle the programme for the launch”에서 신제품 출시 행사의 진행 계획을 논의하고 있음을 알 수 있다. (A)의 포장 선택, (B)의 직원 교육, (D)의 사무실 조명 가격 비교는 대화의 목적이 아니다. launch는 여기서 제품의 ‘출시’를 뜻하고, settle은 계획 등을 ‘확정하다’라는 의미이다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 60,
+         "tag": "대화: 세부 정보",
+         "level": 2,
+         "print": "Why do the speakers consider using another room?",
+         "printed": true,
+         "options": [
+          "The original room is too small.",
+          "The venue has cancelled their reservation.",
+          "The reception requires additional seating.",
+          "The lighting could weaken the product demonstration."
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, “cannot dim its ceiling lights”와 “make our brightness demonstration less effective”가 조명 때문에 시연 효과가 떨어질 수 있다는 근거이다. (A)는 원래 방의 크기에 관한 문제가 아니며, (B)는 예약이 확정되었다는 내용과 다르고, (C)의 추가 좌석은 언급되지 않았다. dim은 빛을 ‘어둡게 하다’, less effective는 ‘효과가 떨어지는’이라는 뜻이다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 61,
+         "tag": "대화: 추론·다음 행동",
+         "level": 2,
+         "print": "What will the woman do next?",
+         "printed": true,
+         "options": [
+          "Send invitations to the guests",
+          "Check whether another room can be booked",
+          "Ask the manager to install new lights",
+          "Move the reception to a smaller room"
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, 여성이 “check whether it's available that evening”이라고 말했으므로 다른 방의 예약 가능 여부를 확인할 것이다. (A)는 다른 화자가 수정하겠다고 한 초대장과 관련된 오답이고, (C)의 조명 설치 요청은 없으며, (D)는 리셉션을 기존 방에서 유지한다는 결정과 반대이다. whether는 ‘~인지 아닌지’를 나타내며, available은 여기서 ‘사용 가능한’이라는 뜻이다."
+        }
+       ]
+      },
+      {
+       "audio": "audio/t1/S062.mp3",
+       "audio_dur": 91.59,
+       "talk": {
+        "text": "W: Hello. I'm here for the new supplier orientation. My confirmation says to report to the sales department.\nM: Welcome. The session has moved because painters are working in the sales meeting room this morning.\nW: Oh, I didn't receive a message about that. Is the orientation still starting at ten?\nM: Yes, the time hasn't changed. It's now being held in the training department. The directory beside the elevators shows its floor.\nW: Thanks. Can I go straight up, or should I sign in here first?\nM: Please collect a visitor badge from me before taking the elevator."
+       },
+       "items": [
+        {
+         "type": "audio-mcq",
+         "n": 62,
+         "tag": "대화: 주제·목적",
+         "level": 1,
+         "print": "Why is the woman visiting the building?",
+         "printed": true,
+         "options": [
+          "To apply for a position",
+          "To inspect a painting project",
+          "To attend an introductory session for suppliers",
+          "To deliver office furniture"
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, “I'm here for the new supplier orientation”에서 신규 공급업체 대상 안내 행사에 참석하러 왔음을 알 수 있다. (A)의 입사 지원과 (D)의 가구 배송은 언급되지 않았고, (B)의 도장 작업은 행사 장소가 변경된 이유일 뿐 방문 목적이 아니다. orientation은 새로운 참가자에게 필요한 정보를 제공하는 ‘안내 교육’을 뜻한다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 63,
+         "tag": "대화: 세부 정보",
+         "level": 2,
+         "print": "Why has the session's location changed?",
+         "printed": true,
+         "options": [
+          "The original room is being painted.",
+          "More suppliers registered than expected.",
+          "The sales staff requested a later start.",
+          "The elevators are undergoing repairs."
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, “painters are working in the sales meeting room”이라는 말이 기존 회의실에서 도장 작업이 진행 중임을 나타낸다. (B)의 참가자 증가와 (D)의 승강기 수리는 언급되지 않았으며, (C)는 시작 시간이 바뀌지 않았다는 설명과 맞지 않는다. be being painted는 ‘도색되고 있는 중이다’라는 진행 중인 수동 동작을 표현한다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 64,
+         "tag": "대화: 그래픽",
+         "level": 3,
+         "print": "Look at the graphic. Which floor should the woman visit after collecting her badge?",
+         "printed": true,
+         "options": [
+          "The fourth floor",
+          "The second floor",
+          "The fifth floor",
+          "The third floor"
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, “It's now being held in the training department”라는 변경 안내와 표의 Training 부서 위치를 연결하면 4층으로 가야 한다. (B)의 2층은 원래 안내받은 Sales 부서이고, (C)의 5층은 Human Resources, (D)의 3층은 Purchasing 부서이므로 변경된 행사 장소가 아니다. be held는 행사가 ‘열리다’라는 뜻이며, now는 여기서 변경 후의 상황을 나타낸다.",
+         "source": {
+          "kind": "table",
+          "label": "Building Directory",
+          "rows": [
+           [
+            "Floor",
+            "Department",
+            "Reception Desk"
+           ],
+           [
+            "2",
+            "Sales",
+            "East"
+           ],
+           [
+            "3",
+            "Purchasing",
+            "West"
+           ],
+           [
+            "4",
+            "Training",
+            "East"
+           ],
+           [
+            "5",
+            "Human Resources",
+            "West"
+           ]
+          ],
+          "credit": "모의고사랩 제작 (원문 창작)"
+         }
+        }
+       ]
+      },
+      {
+       "audio": "audio/t1/S065.mp3",
+       "audio_dur": 87.72,
+       "talk": {
+        "text": "M: I've reviewed your expense report from the supplier visit. Everything looks fine except the hotel charge.\nW: I attached the card payment slip. Doesn't that show how much I paid?\nM: It does, but finance needs a breakdown separating accommodation from meals. The slip only gives the total.\nW: I see. The hotel emailed me a detailed bill, though I can't find it in my inbox.\nM: We can process the other expenses now. Send me that bill by Thursday to include the hotel payment this month.\nW: I'll call the hotel this afternoon and ask them to send another copy."
+       },
+       "items": [
+        {
+         "type": "audio-mcq",
+         "n": 65,
+         "tag": "대화: 주제·목적",
+         "level": 2,
+         "print": "What problem are the speakers discussing?",
+         "printed": true,
+         "options": [
+          "A supplier has charged an incorrect amount.",
+          "A hotel reservation has been cancelled.",
+          "A monthly payment was sent twice.",
+          "An expense claim lacks sufficient documentation."
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, “finance needs a breakdown”에서 호텔 비용을 처리하는 데 필요한 상세 증빙이 부족하다는 문제를 확인할 수 있다. (A)의 잘못된 청구 금액, (B)의 예약 취소, (C)의 중복 지급은 대화에 나오지 않는다. expense claim은 ‘경비 청구’, documentation은 이를 뒷받침하는 ‘증빙 서류’를 의미한다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 66,
+         "tag": "대화: 세부 정보",
+         "level": 2,
+         "print": "Why is the card payment slip insufficient?",
+         "printed": true,
+         "options": [
+          "It identifies the wrong hotel.",
+          "It does not itemise the charges.",
+          "It omits the payment date.",
+          "It shows a different total."
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, “The slip only gives the total”이라고 했으므로 카드 전표에는 항목별 비용 내역이 없다. (A)의 호텔명 오류, (C)의 결제일 누락, (D)의 총액 불일치는 언급되지 않았다. itemise는 비용 등을 ‘항목별로 나열하다’라는 뜻으로, 숙박비와 식비를 구분하는 breakdown과 연결된다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 67,
+         "tag": "대화: 추론·다음 행동",
+         "level": 3,
+         "print": "What will the woman do this afternoon?",
+         "printed": true,
+         "options": [
+          "Submit a revised travel schedule",
+          "Collect a refund from the supplier",
+          "Request a replacement document from the hotel",
+          "Deliver the payment slip to finance"
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, “call the hotel this afternoon and ask them to send another copy”에서 찾지 못한 상세 청구서를 다시 요청할 계획임을 알 수 있다. (A)의 일정 수정과 (B)의 환불 요청은 없으며, (D)의 카드 전표는 이미 첨부했고 추가로 필요한 서류도 아니다. another copy는 문서의 ‘추가 사본’을 뜻하며, request는 ask for를 바꾸어 표현한 것이다."
+        }
+       ]
+      },
+      {
+       "audio": "audio/t1/S068.mp3",
+       "audio_dur": 95.57,
+       "talk": {
+        "text": "W1: We're exhibiting for Pelvane Packaging. Where should we register before setting up our booth?\nM1: You're at the right desk. Here are your exhibitor badges and a map of the hall.\nW2: Thanks. Our display cases are still in the van. Can we bring them through these doors?\nM1: Please use the loading entrance instead. These doors need to stay clear for arriving attendees.\nW1: That makes sense. I'll take the badges to our colleagues, who are waiting beside the booth.\nW2: I'll move the van to the loading entrance. Could you mark that entrance on our map first?\nM1: Certainly. It's just around the corner."
+       },
+       "items": [
+        {
+         "type": "audio-mcq",
+         "n": 68,
+         "tag": "대화: 주제·목적",
+         "level": 2,
+         "print": "What are the women preparing to do?",
+         "printed": true,
+         "options": [
+          "Interview conference speakers",
+          "Organize transportation for attendees",
+          "Inspect the venue's safety equipment",
+          "Present their company's products at a conference"
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, “We're exhibiting for Pelvane Packaging”과 부스 및 전시 케이스에 관한 대화에서 회사 제품 전시를 준비하고 있음을 알 수 있다. (A)의 연사 인터뷰, (B)의 참석자 교통편 마련, (C)의 안전 장비 점검은 여성들의 목적이 아니다. exhibit는 행사에서 제품 등을 ‘전시하다’, booth는 ‘전시 부스’를 뜻한다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 69,
+         "tag": "대화: 세부 정보",
+         "level": 2,
+         "print": "Why must the women use a different entrance for their cases?",
+         "printed": true,
+         "options": [
+          "Their badges are valid only at that entrance.",
+          "The main doors are too narrow for deliveries.",
+          "The attendee entrance must remain unobstructed.",
+          "Their booth is beside the loading area."
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, “These doors need to stay clear for arriving attendees”에서 참석자들이 들어오는 통로를 비워 두어야 한다는 이유를 제시한다. (A)의 출입증 사용 제한과 (B)의 문 너비 문제는 언급되지 않았고, (D)의 부스 위치도 확인할 수 없다. stay clear는 통로가 ‘막히지 않은 상태를 유지하다’라는 뜻으로 remain unobstructed와 의미가 같다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 70,
+         "tag": "대화: 추론·다음 행동",
+         "level": 2,
+         "print": "What does the second woman ask the man to do?",
+         "printed": true,
+         "options": [
+          "Indicate an access point on the map",
+          "Help carry the cases to the booth",
+          "Give additional badges to her colleagues",
+          "Reserve a parking space for the van"
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, 두 번째 여성이 “Could you mark that entrance on our map first?”라고 하여 지도에 하역용 출입구를 표시해 달라고 요청한다. (B)의 운반 도움은 요청하지 않았고, (C)는 첫 번째 여성이 기존 출입증을 동료들에게 가져가는 일과 다르며, (D)의 주차 공간 예약도 언급되지 않았다. mark는 위치를 ‘표시하다’, access point는 들어갈 수 있는 ‘출입 지점’을 의미한다."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Part 4  Talks",
+     "directions": "담화를 듣고 각 담화에 딸린 세 문제에 답하세요. 일부 문제는 인쇄된 그래픽을 함께 봐야 해요.",
+     "intro_audio": "audio/t1/dir-4.mp3",
+     "intro_dur": 20.26,
+     "intro_text": "Part 4. You will hear some short talks given by a single speaker. For each talk you will answer three questions. Choose the best answer to each question and mark the letter on your answer sheet. Some questions refer to a graphic printed in your test book. The talks are played only once.",
+     "sets": [
+      {
+       "audio": "audio/t1/S071.mp3",
+       "audio_dur": 96.25,
+       "talk": {
+        "text": "Hello, Ms. Benton. This is Eric from Norvale Office Supply calling about the chairs you ordered for your training room. Our delivery truck developed an engine problem this morning, so we won't be able to reach your building today. We've arranged another vehicle, and your full order will arrive tomorrow between nine and eleven. The desks you ordered separately are still scheduled for Friday; that delivery hasn't changed. I understand your staff workshop begins tomorrow afternoon, so our driver will unload the chairs first. Please call me before four today to confirm that someone can open the loading entrance tomorrow morning. You can reach me directly at the number on your order confirmation. I'm sorry for the inconvenience."
+       },
+       "items": [
+        {
+         "type": "audio-mcq",
+         "n": 71,
+         "tag": "담화: 주제·목적",
+         "level": 1,
+         "print": "Why is the speaker calling?",
+         "printed": true,
+         "options": [
+          "To recommend furniture for a workshop",
+          "To discuss payment for an order",
+          "To report a change in delivery timing",
+          "To confirm the size of a training room"
+         ],
+         "a": 2,
+         "e": "(C)가 정답으로, 배송 차량의 엔진 문제 때문에 의자 배송이 오늘에서 내일로 미뤄졌음을 알리는 전화입니다. (A)는 가구 추천이 없고, (B)는 결제 논의가 없으며, (D)는 교육실 크기를 확인하지 않으므로 틀립니다. develop an engine problem은 ‘엔진에 문제가 생기다’라는 뜻입니다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 72,
+         "tag": "담화: 세부 정보",
+         "level": 2,
+         "print": "What will arrive on Friday?",
+         "printed": true,
+         "options": [
+          "Replacement engine parts",
+          "Workshop materials",
+          "Office desks",
+          "Training room chairs"
+         ],
+         "a": 2,
+         "e": "(C)가 정답으로, 별도로 주문한 책상은 변경 없이 금요일에 배송될 예정이라고 합니다. (A)는 차량 고장과 관련된 연상 오답이고, (B)는 배송 대상으로 언급되지 않았으며, (D)는 내일 오전에 도착합니다. separately는 ‘별도로’, still scheduled for는 ‘여전히 ~로 예정된’이라는 뜻입니다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 73,
+         "tag": "담화: 추론·다음 행동",
+         "level": 2,
+         "print": "What does the speaker ask Ms. Benton to do?",
+         "printed": true,
+         "options": [
+          "Confirm access to the delivery entrance",
+          "Collect the chairs from a warehouse",
+          "Move the workshop to another day",
+          "Send a copy of the payment receipt"
+         ],
+         "a": 0,
+         "e": "(A)가 정답으로, 내일 오전에 하역장 출입구를 열어 줄 사람이 있는지 오늘 네 시 전에 전화로 확인해 달라고 요청합니다. (B)는 직접 수령 요청이 없고, (C)는 워크숍 일정 변경을 요구하지 않으며, (D)는 영수증 제출을 언급하지 않습니다. confirm that 뒤에는 확인해야 할 내용을 나타내는 절이 옵니다."
+        }
+       ]
+      },
+      {
+       "audio": "audio/t1/S074.mp3",
+       "audio_dur": 98.6,
+       "talk": {
+        "text": "May I have your attention, please? The eleven twenty service to Bellwick will now depart from platform eight instead of platform three. A signalling inspection is taking place beside platform three, and that area must remain clear. The departure time and all scheduled stops are unchanged. Platform eight is across the footbridge, which can be reached from the main waiting hall. Passengers with heavy luggage or limited mobility should use the lift beside the newspaper kiosk. If you have arranged assistance, please remain at the information desk; a member of staff will escort you to the train. Boarding will begin in five minutes. Please check that you have all your belongings before leaving the waiting area."
+       },
+       "items": [
+        {
+         "type": "audio-mcq",
+         "n": 74,
+         "tag": "담화: 주제·목적",
+         "level": 2,
+         "print": "What is the announcement mainly about?",
+         "printed": true,
+         "options": [
+          "A reduction in train services",
+          "A change of departure platform",
+          "An extension of station opening hours",
+          "A revision to ticket prices"
+         ],
+         "a": 1,
+         "e": "(B)가 정답으로, Bellwick행 열차의 출발 승강장이 삼 번에서 팔 번으로 변경되었음을 안내합니다. (A)는 운행 감축이 아니고, (C)는 역 운영 시간에 관한 내용이 없으며, (D)는 요금 변경이 없으므로 틀립니다. depart from은 ‘~에서 출발하다’라는 뜻입니다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 75,
+         "tag": "담화: 세부 정보",
+         "level": 2,
+         "print": "What remains the same for the Bellwick service?",
+         "printed": true,
+         "options": [
+          "Its boarding time",
+          "Its access route",
+          "Its assigned platform",
+          "Its departure time"
+         ],
+         "a": 3,
+         "e": "(D)가 정답으로, 출발 시각과 예정된 정차역은 바뀌지 않았다고 명시합니다. (A) 탑승 시각은 ‘오 분 뒤에 탑승이 시작된다’고만 하고 그대로라는 말은 없습니다. (B) 이동 경로는 새 승강장으로 가려면 육교를 건너야 하므로 달라지고, (C) 승강장도 삼 번에서 팔 번으로 바뀝니다. unchanged는 ‘변경되지 않은’이라는 뜻입니다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 76,
+         "tag": "담화: 추론·다음 행동",
+         "level": 3,
+         "print": "What should passengers who booked assistance do next?",
+         "printed": true,
+         "options": [
+          "Join the queue beside the lift",
+          "Wait for an employee at the information desk",
+          "Cross the footbridge without their luggage",
+          "Ask the newspaper seller for directions"
+         ],
+         "a": 1,
+         "e": "(B)가 정답으로, 도움 서비스를 예약한 승객은 안내 데스크에 머물면 직원이 열차까지 동행한다고 합니다. (A)는 일반적인 승강기 이용 안내를 예약 승객의 대기 장소로 잘못 연결했고, (C)는 짐을 두고 이동하라는 내용이 없으며, (D)는 신문 판매대가 위치 설명에만 쓰였습니다. arrange assistance는 ‘도움 서비스를 미리 요청하다’, escort는 ‘동행하여 안내하다’라는 뜻입니다."
+        }
+       ]
+      },
+      {
+       "audio": "audio/t1/S077.mp3",
+       "audio_dur": 101.12,
+       "talk": {
+        "text": "Welcome to the Merrow Glassworks visitor tour. I'm Daniel, and I'll be showing you how our decorative glass bowls are made. We'll begin with a short film here, then follow the blue floor markings to the viewing gallery above the workshop. Because the furnaces produce intense heat, visitors aren't allowed onto the workshop floor. You can still watch every stage through the gallery windows. Photography is welcome in the entrance hall, but please put cameras away once we enter the gallery, where reflections can distract the glassmakers below. Your admission includes a small glass ornament. Keep your ticket, since the shop attendant will exchange it for your gift after the tour. For now, please take a seat facing the screen."
+       },
+       "items": [
+        {
+         "type": "audio-mcq",
+         "n": 77,
+         "tag": "담화: 주제·목적",
+         "level": 2,
+         "print": "Who most likely is the speaker?",
+         "printed": true,
+         "options": [
+          "A factory tour guide",
+          "A glass delivery driver",
+          "A gift shop customer",
+          "A building inspector"
+         ],
+         "a": 0,
+         "e": "(A)가 정답으로, 방문객을 환영하며 유리그릇 제작 과정을 보여 주고 견학 동선을 안내하는 사람이기 때문입니다. (B)는 물품 배송 업무가 없고, (C)는 구매자가 아닌 안내자이며, (D)는 시설 검사가 아닌 방문객 견학을 진행합니다. show someone how ~는 ‘누군가에게 ~하는 방법을 보여 주다’라는 구조입니다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 78,
+         "tag": "담화: 세부 정보",
+         "level": 3,
+         "print": "Why are cameras prohibited in the viewing gallery?",
+         "printed": true,
+         "options": [
+          "The exhibits belong to private collectors.",
+          "The windows are easily damaged.",
+          "The manufacturing methods are confidential.",
+          "Reflections could interrupt the workers' concentration."
+         ],
+         "a": 3,
+         "e": "(D)가 정답으로, 촬영으로 생기는 반사광이 아래층 유리 제작자들의 주의를 흐트러뜨릴 수 있다고 설명합니다. (A)는 개인 소장품이 언급되지 않고, (B)는 유리창 손상이 이유가 아니며, (C)는 제작 기술의 기밀 유지와 관련이 없습니다. distract는 ‘주의를 흐트러뜨리다’로, interrupt someone's concentration과 의미가 통합니다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 79,
+         "tag": "담화: 추론·다음 행동",
+         "level": 3,
+         "print": "What should visitors do immediately after the introduction?",
+         "printed": true,
+         "options": [
+          "Collect an ornament from the shop",
+          "Sit down to watch a film",
+          "Follow the markings to the gallery",
+          "Leave their tickets at the entrance"
+         ],
+         "a": 1,
+         "e": "(B)가 정답으로, 견학은 짧은 영상으로 시작하며 마지막에 지금은 화면을 향해 앉아 달라고 요청합니다. (A)는 견학이 끝난 뒤 할 일이고, (C)는 영상을 본 다음 이동할 경로이며, (D)는 기념품 교환을 위해 표를 보관하라는 안내와 반대입니다. for now는 ‘우선 지금은’이라는 뜻으로 바로 다음 행동을 알려 줍니다."
+        }
+       ]
+      },
+      {
+       "audio": "audio/t1/S080.mp3",
+       "audio_dur": 104.67,
+       "talk": {
+        "text": "Looking for a little movement in your daily routine? The new Vellin Fitness Centre opens on Brook Lane this Saturday. Our bright exercise studios offer small classes led by experienced instructors, and every visit includes complimentary towel service. You don't need an annual membership: simply choose a visit pass from the price table on our website. To celebrate our opening, we're offering a special coupon for the pass that provides six visits before noon. Other passes aren't eligible for this discount. Download the coupon and present it at reception when you purchase that pass. Want to see the facilities first? Drop in during our opening weekend for a free tour. Our team will help you find a class that suits your schedule."
+       },
+       "items": [
+        {
+         "type": "audio-mcq",
+         "n": 80,
+         "tag": "담화: 주제·목적",
+         "level": 1,
+         "print": "What is being advertised?",
+         "printed": true,
+         "options": [
+          "A sports clothing sale",
+          "A newly opening exercise facility",
+          "A weekend outdoor competition",
+          "A training course for fitness instructors"
+         ],
+         "a": 1,
+         "e": "(B)가 정답으로, 이번 토요일에 새로 문을 여는 피트니스 센터의 수업과 개장 혜택을 홍보합니다. (A)는 운동복 판매가 아니고, (C)는 야외 대회가 없으며, (D)는 강사 양성 과정이 아닌 일반 이용객 대상 수업입니다. facility는 운동 센터 같은 ‘시설’을 뜻합니다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 81,
+         "tag": "담화: 세부 정보",
+         "level": 2,
+         "print": "What is included with each visit at no extra charge?",
+         "printed": true,
+         "options": [
+          "A private coaching session",
+          "The use of a towel",
+          "A fitness assessment",
+          "The rental of exercise shoes"
+         ],
+         "a": 1,
+         "e": "(B)가 정답으로, 방문할 때마다 무료 수건 서비스가 포함된다고 합니다. (A)는 개인 지도 제공이 없고, (C)는 체력 평가를 언급하지 않으며, (D)는 운동화 대여 안내가 없습니다. complimentary는 서비스나 물품이 ‘무료로 제공되는’이라는 뜻입니다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 82,
+         "tag": "담화: 그래픽",
+         "level": 2,
+         "print": "Look at the graphic. Which pass is eligible for the opening coupon?",
+         "printed": true,
+         "options": [
+          "Daybreak",
+          "Sunrise",
+          "Anytime",
+          "Evening"
+         ],
+         "a": 0,
+         "e": "(A)가 정답으로, 방송의 ‘정오 이전에 이용하는 육 회권’ 조건을 표와 연결하면 Daybreak입니다. (B)는 삼 회권이고, (C)는 이용 시간이 밤까지이며, (D)는 저녁 이용권이므로 해당 조건을 충족하지 않습니다. eligible for는 ‘~의 적용 대상인’이라는 뜻으로 쿠폰 사용 자격을 나타냅니다.",
+         "source": {
+          "kind": "table",
+          "label": "Vellin Fitness Centre Visit Passes",
+          "rows": [
+           [
+            "Pass",
+            "Visits",
+            "Entry Hours",
+            "Regular Price"
+           ],
+           [
+            "Daybreak",
+            "6",
+            "8 a.m.–noon",
+            "$48"
+           ],
+           [
+            "Sunrise",
+            "3",
+            "8 a.m.–noon",
+            "$27"
+           ],
+           [
+            "Anytime",
+            "6",
+            "8 a.m.–9 p.m.",
+            "$66"
+           ],
+           [
+            "Evening",
+            "6",
+            "5 p.m.–9 p.m.",
+            "$54"
+           ]
+          ],
+          "credit": "모의고사랩 제작 (원문 창작)"
+         }
+        }
+       ]
+      },
+      {
+       "audio": "audio/t1/S083.mp3",
+       "audio_dur": 100.53,
+       "talk": {
+        "text": "In local business news, Fenwick Bicycle Repair will open its second branch next month in the former post office on Cedar Street. Owner Lena Voss says demand at the company's original shop has doubled over the past year. The new location will handle repairs and also offer evening maintenance classes for commuters. Renovations are nearly complete, but the opening date depends on the arrival of specialized repair stands. Six mechanics have already been hired and will train at the original shop next week. Residents interested in the classes can register their email addresses on the company's website starting today. Class dates will be sent once the equipment delivery is confirmed. Voss says she expects to announce the branch's opening date by Friday."
+       },
+       "items": [
+        {
+         "type": "audio-mcq",
+         "n": 83,
+         "tag": "담화: 주제·목적",
+         "level": 2,
+         "print": "What is the report mainly about?",
+         "printed": true,
+         "options": [
+          "A postal service moving downtown",
+          "A bicycle repair business expanding",
+          "A commuter cycling event beginning",
+          "A training school changing ownership"
+         ],
+         "a": 1,
+         "e": "(B)가 정답으로, 자전거 수리 업체가 수요 증가에 따라 두 번째 지점을 여는 소식입니다. (A)는 옛 우체국 건물을 새 지점으로 활용하는 것이고, (C)는 자전거 행사를 알리지 않으며, (D)는 소유권 변경 내용이 없습니다. branch는 회사나 상점의 ‘지점’을 뜻합니다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 84,
+         "tag": "담화: 세부 정보",
+         "level": 2,
+         "print": "What will the newly hired mechanics do next week?",
+         "printed": true,
+         "options": [
+          "Teach the first evening classes",
+          "Install equipment at the new branch",
+          "Interview applicants for additional positions",
+          "Receive training at the existing shop"
+         ],
+         "a": 3,
+         "e": "(D)가 정답으로, 이미 채용한 정비사 여섯 명이 다음 주에 기존 매장에서 교육받을 예정이라고 합니다. (A)는 강좌 일정이 아직 정해지지 않았고, (B)는 장비 설치 업무가 언급되지 않으며, (C)는 추가 지원자 면접 계획이 없습니다. the original shop은 새 지점과 구별되는 ‘기존 매장’을 가리킵니다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 85,
+         "tag": "담화: 추론·다음 행동",
+         "level": 3,
+         "print": "What must happen before class dates are emailed?",
+         "printed": true,
+         "options": [
+          "All available class places must be filled.",
+          "The original shop must close permanently.",
+          "The equipment delivery must be confirmed.",
+          "Additional instructors must be interviewed."
+         ],
+         "a": 2,
+         "e": "(C)가 정답으로, 장비 배송이 확정되면 강좌 날짜를 보내 준다고 하므로 일정 이메일 발송의 선행 조건은 배송 확정입니다. (A)는 정원 마감 조건이 없고, (B)는 기존 매장 폐점 계획이 없으며, (D)는 추가 강사 면접이 언급되지 않습니다. once는 여기서 ‘일단 ~하면’이라는 접속사로 이후 행동이 이루어지는 조건을 나타냅니다."
+        }
+       ]
+      },
+      {
+       "audio": "audio/t1/S086.mp3",
+       "audio_dur": 100.78,
+       "talk": {
+        "text": "Before we discuss this week's orders, I need to update you on our stockroom inspection. The maintenance team has brought its electrical work forward, so our inspection will now take place on Wednesday morning rather than Thursday afternoon. Please finish labelling your sections by Tuesday at four. I realise this gives you less preparation time, so I've arranged for two colleagues from purchasing to help after lunch on Tuesday. We'll need everyone on board. Even with their assistance, we can't meet the revised deadline if each department works independently. Please speak with the supervisor of the section next to yours and agree on how to share any spare staff. I'll circulate the revised checklist after this meeting."
+       },
+       "items": [
+        {
+         "type": "audio-mcq",
+         "n": 86,
+         "tag": "담화: 주제·목적",
+         "level": 2,
+         "print": "What is the speaker mainly announcing?",
+         "printed": true,
+         "options": [
+          "A revision to an inspection timetable",
+          "An expansion of the purchasing department",
+          "A reduction in weekly customer orders",
+          "A replacement for a section supervisor"
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, 관리자는 전기 작업이 앞당겨져 재고실 점검 일정도 변경되었다고 알린다. (B)는 구매 부서 직원의 일시적인 지원을 부서 확장으로 잘못 해석했고, (C)는 주문 감소가 언급되지 않았으며, (D)는 감독자 교체에 관한 내용이 아니다. 'bring forward'는 일정이나 작업을 예정일보다 앞당긴다는 뜻이다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 87,
+         "tag": "담화: 세부 정보",
+         "level": 3,
+         "print": "What assistance has the manager arranged?",
+         "printed": true,
+         "options": [
+          "Extra time from the inspection team",
+          "New equipment from the maintenance department",
+          "Temporary support from purchasing employees",
+          "Additional training from section supervisors"
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, 관리자는 화요일 점심 이후에 구매 부서 동료 두 명이 준비를 돕도록주선했다. (A)는 준비 시간이 오히려 줄었다는 내용과 다르고, (B)의 새 장비 제공과 (D)의 추가 교육은 언급되지 않았다. 'arrange for someone to do'는 누군가가 어떤 일을 하도록 주선한다는 표현이다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 88,
+         "tag": "담화: 화자 의도",
+         "level": 3,
+         "print": "Why does the speaker say, \"We'll need everyone on board\"?",
+         "printed": true,
+         "options": [
+          "To confirm transportation arrangements",
+          "To stress the importance of cooperation",
+          "To invite applications for management positions",
+          "To explain a safety requirement"
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, 바로 뒤에서 부서들이 따로 일하면 기한을 맞출 수 없다고 설명하므로 협력의 필요성을 강조한 말이다. (A)는 탑승이라는 문자 그대로의 의미를 이용한 오답이고, (C)의 관리직 지원이나 (D)의 안전 규정은 문맥과 관계없다. 'on board'는 여기서 계획에 동참하고 협조하는 상태를 뜻한다."
+        }
+       ]
+      },
+      {
+       "audio": "audio/t1/S089.mp3",
+       "audio_dur": 98.38,
+       "talk": {
+        "text": "Good morning, everyone, and welcome to our customer communication workshop. I'm Daniel Mercer, your instructor. Today we'll practice turning difficult conversations into useful exchanges with customers. You should each have a workbook and a set of colored cards on your table. If either is missing, raise your hand and my assistant will bring it over. The workbook is yours to keep, but please return the cards before leaving. Our agenda is displayed beside the entrance. During the paired role-play session, we'll move to Room 204 because it has more space for conversation practice. All other sessions will remain here. We'll start with a short introduction, so please write your first name on the folded card in front of you."
+       },
+       "items": [
+        {
+         "type": "audio-mcq",
+         "n": 89,
+         "tag": "담화: 주제·목적",
+         "level": 1,
+         "print": "What is the workshop mainly about?",
+         "printed": true,
+         "options": [
+          "Designing advertising materials",
+          "Organizing employee schedules",
+          "Improving interactions with customers",
+          "Operating office equipment"
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, 강사는 고객과의 어려운 대화를 유익한 소통으로 바꾸는 연습을 한다고 소개한다. (A)의 광고물 제작, (B)의 근무 일정 관리, (D)의 사무기기 조작은 워크숍 주제로 언급되지 않았다. 'interaction'은 사람들 사이의 상호작용이나 의사소통을 뜻한다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 90,
+         "tag": "담화: 세부 정보",
+         "level": 2,
+         "print": "What may participants take home?",
+         "printed": true,
+         "options": [
+          "The colored activity cards",
+          "The displayed session agenda",
+          "The workshop exercise book",
+          "The instructor's demonstration notes"
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, 강사가 워크북은 참가자가 가져도 된다고 명시한다. (A)의 색깔 카드는 반납해야 하고, (B)의 게시된 일정표와 (D)의 강사 시연 노트를 가져가도 된다는 안내는 없다. 'yours to keep'은 돌려줄 필요 없이 소유해도 된다는 뜻이다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 91,
+         "tag": "담화: 그래픽",
+         "level": 2,
+         "print": "Look at the graphic. When should participants go to Room 204?",
+         "printed": true,
+         "options": [
+          "At 9:30 A.M.",
+          "At 10:30 A.M.",
+          "At 11:30 A.M.",
+          "At 9:00 A.M."
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, 방송에서 짝을 이루는 역할극 시간에 204호로 이동한다고 했고 표에서 해당 활동은 오전 10시 30분에 시작한다. (A)는 강사 시연, (C)는 복습과 질의응답, (D)는 소개 활동 시간으로 모두 원래 장소에서 진행된다. 'paired role-play'는 두 사람이 짝을 이루어 상황별 대화를 연습하는 활동이다.",
+         "source": {
+          "kind": "table",
+          "label": "Customer Communication Workshop Agenda",
+          "rows": [
+           [
+            "Start Time",
+            "Session",
+            "Format"
+           ],
+           [
+            "9:00 A.M.",
+            "Opening Activities",
+            "Group introductions"
+           ],
+           [
+            "9:30 A.M.",
+            "Listening Skills",
+            "Instructor demonstration"
+           ],
+           [
+            "10:30 A.M.",
+            "Handling Complaints",
+            "Paired role-play"
+           ],
+           [
+            "11:30 A.M.",
+            "Review and Questions",
+            "Group discussion"
+           ]
+          ],
+          "credit": "모의고사랩 제작 (원문 창작)"
+         }
+        }
+       ]
+      },
+      {
+       "audio": "audio/t1/S092.mp3",
+       "audio_dur": 101.48,
+       "talk": {
+        "text": "Thank you for calling Brindle Home Supplies. Please listen carefully, as our telephone options have recently changed. To track a shipment that has already left our warehouse, press one. For questions about a charge on your account, press two. To request a replacement for an item that arrived damaged, press three. You'll need the order number printed on your confirmation email. If you placed an order today and need to change the delivery address, please stay on the line. These changes require assistance from an agent and cannot be made through the shipment tracking menu. Our next available agent will answer shortly. You can also find product care instructions on our website."
+       },
+       "items": [
+        {
+         "type": "audio-mcq",
+         "n": 92,
+         "tag": "담화: 주제·목적",
+         "level": 2,
+         "print": "What is the main purpose of this message?",
+         "printed": true,
+         "options": [
+          "To advertise a seasonal product collection",
+          "To announce a warehouse relocation",
+          "To confirm a recent customer purchase",
+          "To direct callers to suitable assistance"
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, 녹음 안내는 문의 내용별 전화 메뉴와 상담원 연결 방법을 설명한다. (A)의 상품 광고나 (B)의 창고 이전 공지는 없고, (C)처럼 특정 고객의 구매를 확인하는 메시지도 아니다. 'direct callers to'는 전화를 건 사람들을 적절한 서비스로 안내한다는 뜻이다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 93,
+         "tag": "담화: 세부 정보",
+         "level": 2,
+         "print": "What information is required when requesting a replacement?",
+         "printed": true,
+         "options": [
+          "An order reference from an email",
+          "A tracking code from a shipping label",
+          "A payment date from a bank statement",
+          "A model name from a product manual"
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, 파손된 물품의 교체를 요청할 때 확인 이메일에 기재된 주문 번호가 필요하다고 안내한다. (B)의 배송 추적 번호, (C)의 결제 날짜, (D)의 제품 모델명은 필요한 정보로 제시되지 않았다. 'replacement'는 기존 물건을 대신하는 교체품을 뜻한다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 94,
+         "tag": "담화: 추론·다음 행동",
+         "level": 3,
+         "print": "What should callers do to redirect an order placed this morning?",
+         "printed": true,
+         "options": [
+          "Select the shipment tracking option",
+          "Visit the product care webpage",
+          "Choose the account charges option",
+          "Wait to speak with an agent"
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, 오늘 주문한 상품의 배송지를 바꾸려면 전화를 끊지 말고 상담원을 기다리라고 안내한다. (A)의 배송 조회 메뉴로는 주소를 바꿀 수 없고, (B)는 제품 관리법 안내이며, (C)는 청구 금액 관련 문의용이다. 'stay on the line'은 통화를 유지하며 기다리라는 뜻이고, 'redirect'는 여기서 배송 목적지를 바꾸는 것을 의미한다."
+        }
+       ]
+      },
+      {
+       "audio": "audio/t1/S095.mp3",
+       "audio_dur": 103.89,
+       "talk": {
+        "text": "Before dessert is served, I'd like to say a few words about our colleague, Helen Voss, who retires on Friday after twenty-eight years with Alderwick Engineering. Many of you know Helen for the training programme she developed. What you may not know is that she began it after noticing new technicians repeatedly asking the same questions. Instead of simply writing a manual, she paired each newcomer with an experienced colleague. That approach is still central to how we train staff today. We have a small gift for her, but first, there's a blank card at every place setting. Please use it to share a memory of working with Helen. We'll collect the cards in the blue box and bind them into a book for her."
+       },
+       "items": [
+        {
+         "type": "audio-mcq",
+         "n": 95,
+         "tag": "담화: 주제·목적",
+         "level": 2,
+         "print": "Why is the speaker addressing the guests?",
+         "printed": true,
+         "options": [
+          "To honor a colleague who is retiring",
+          "To introduce a newly appointed director",
+          "To celebrate the opening of a factory",
+          "To explain changes to employee benefits"
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, 화자는 금요일에 퇴직하는 동료의 오랜 근무와 교육 관련 공헌을 기리고 있다. (B)의 신임 임원 소개, (C)의 공장 개장 축하, (D)의 복리후생 변경 설명은 연설의 내용이 아니다. 'honor'는 이 문맥에서 누군가의 공로나 업적을 기린다는 뜻이다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 96,
+         "tag": "담화: 세부 정보",
+         "level": 3,
+         "print": "What prompted Helen to develop the training program?",
+         "printed": true,
+         "options": [
+          "New employees frequently raised identical questions",
+          "Experienced technicians requested shorter working hours",
+          "A revised manual contained inaccurate instructions",
+          "An external instructor canceled several workshops"
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, 신입 기술자들이 같은 질문을 반복하는 것을 보고 헬렌이 교육 프로그램을 시작했다고 설명한다. (B)의 근무 시간 단축 요청, (C)의 개정 매뉴얼 오류, (D)의 외부 강사 일정 취소는 계기로 언급되지 않았다. 'prompt someone to do'는 누군가가 어떤 행동을 하게 만드는 계기가 된다는 뜻이다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 97,
+         "tag": "담화: 추론·다음 행동",
+         "level": 3,
+         "print": "What are the guests asked to do next?",
+         "printed": true,
+         "options": [
+          "Write a personal recollection on a card",
+          "Sign up to mentor a new technician",
+          "Choose a retirement gift from a catalog",
+          "Move their seats closer to the speaker"
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, 화자는 각 자리에 있는 빈 카드에 헬렌과 함께 일했던 추억을 적어 달라고 요청한다. (B)는 과거 교육 프로그램의 내용을 현재 요청으로 혼동한 것이고, (C)는 선물이 이미 준비되어 있어 맞지 않으며, (D)의 자리 이동 요청은 없다. 'recollection'은 기억이나 회상을 뜻하며 본문의 'memory'를 바꾸어 표현한 말이다."
+        }
+       ]
+      },
+      {
+       "audio": "audio/t1/S098.mp3",
+       "audio_dur": 104.74,
+       "talk": {
+        "text": "It's seven fifteen, and here's your morning travel update for Bellmere. Heavy rain overnight has left standing water on several roads, although the rain should ease by nine. The underpass on Mason Avenue is closed in both directions, and city crews expect it to remain closed until noon. Drivers heading downtown should use the Hill Street bridge, where traffic is moving steadily. Bus routes six and eight are also using that bridge, so allow an extra fifteen minutes for your trip. Meanwhile, organizers of today's riverside craft fair have moved all stalls into the civic hall. The fair will still open at ten as planned. Visitors should enter through the hall's west doors, since deliveries are being made at the main entrance."
+       },
+       "items": [
+        {
+         "type": "audio-mcq",
+         "n": 98,
+         "tag": "담화: 주제·목적",
+         "level": 1,
+         "print": "What is the broadcast mainly about?",
+         "printed": true,
+         "options": [
+          "New parking fees in the downtown area",
+          "Additional bus services for a public holiday",
+          "Weather-related changes to travel and an event",
+          "Construction plans for a riverside shopping center"
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, 방송은 폭우로 인한 도로 통제와 버스 우회, 공예 장터의 장소 변경을 안내한다. (A)의 주차 요금, (B)의 공휴일 증편 운행, (D)의 쇼핑센터 건설 계획은 다루지 않는다. 'weather-related'는 날씨와 관련되거나 날씨의 영향을 받은 것을 뜻한다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 99,
+         "tag": "담화: 세부 정보",
+         "level": 2,
+         "print": "When is Mason Avenue's underpass expected to reopen?",
+         "printed": true,
+         "options": [
+          "At seven fifteen",
+          "At nine in the morning",
+          "At ten in the morning",
+          "At twelve noon"
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, 시 작업반은 지하차도가 정오까지 폐쇄될 것으로 예상한다. (A)는 방송 시각이고, (B)는 비가 약해질 것으로 예상되는 시각이며, (C)는 공예 장터 개장 시각이다. 'remain closed until noon'은 정오까지 폐쇄 상태가 지속된다는 뜻이다."
+        },
+        {
+         "type": "audio-mcq",
+         "n": 100,
+         "tag": "담화: 추론·다음 행동",
+         "level": 2,
+         "print": "What should people attending the craft fair do?",
+         "printed": true,
+         "options": [
+          "Wait until noon before arriving",
+          "Gather beside the riverside stalls",
+          "Use the civic hall's main entrance",
+          "Enter the civic hall from the west"
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, 공예 장터가 시민회관으로 옮겨졌고 방문객은 서쪽 출입문을 이용하라고 안내한다. (A)는 행사가 예정대로 오전 10시에 시작하므로 맞지 않고, (B)는 모든 판매대가 실내로 옮겨졌다는 내용과 다르며, (C)의 정문에서는 물품 배송 작업이 진행 중이다. 'stall'은 장터의 판매대를 뜻하며, 'through'는 특정 출입구를 통과한다는 의미로 쓰였다."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "RC",
+   "name": "Reading",
+   "en": "Reading Test",
+   "color": "r",
+   "minutes": 75,
+   "desc": "Part 5–7 · 100문항 · 75분",
+   "parts": [
+    {
+     "label": "Part 5  Incomplete Sentences",
+     "directions": "각 문장의 빈칸에 들어갈 가장 알맞은 것을 고르세요.",
+     "items": [
+      {
+       "n": 101,
+       "tag": "문장 완성: 문법",
+       "level": 1,
+       "stem": "Please obtain written ______ from your supervisor before purchasing any new office equipment.",
+       "options": [
+        "approve",
+        "approvingly",
+        "approval",
+        "approving"
+       ],
+       "a": 2,
+       "e": "(C)는 형용사 written의 수식을 받아 ‘서면 승인’을 뜻하는 명사이므로 정답입니다. (A)는 동사이고, (B)는 부사이며, (D)는 분사 형태로 이 자리에서 필요한 승인이라는 명사 의미를 나타내지 못합니다. 품사 문제로, written approval은 ‘서면 승인’이라는 표현입니다."
+      },
+      {
+       "n": 102,
+       "tag": "문장 완성: 문법",
+       "level": 1,
+       "stem": "The hotel receptionist explained the revised checkout procedure ______ to every arriving guest.",
+       "options": [
+        "clarity",
+        "clear",
+        "clarify",
+        "clearly"
+       ],
+       "a": 3,
+       "e": "(D)는 동사 explained를 수식하여 설명한 방식을 나타내는 부사이므로 정답입니다. (A)는 명사, (B)는 형용사, (C)는 동사여서 이 위치에서 설명한 방식을 나타낼 수 없습니다. 품사 문제로, 동작을 ‘명확하게’ 했다고 표현할 때는 부사 clearly를 사용합니다."
+      },
+      {
+       "n": 103,
+       "tag": "문장 완성: 문법",
+       "level": 1,
+       "stem": "The maintenance team needs a more ______ method for tracking replacement parts.",
+       "options": [
+        "efficiency",
+        "efficiently",
+        "efficient",
+        "efficiencies"
+       ],
+       "a": 2,
+       "e": "(C)는 명사 method를 꾸미고 more와 함께 비교급을 만드는 형용사이므로 정답입니다. (A)와 (D)는 각각 단수형과 복수형 명사이고, (B)는 부사이므로 필요한 형용사 자리에 맞지 않습니다. 품사 문제로, more efficient method는 ‘더 효율적인 방법’을 뜻합니다."
+      },
+      {
+       "n": 104,
+       "tag": "문장 완성: 문법",
+       "level": 1,
+       "stem": "All visitors must ______ at the security desk before entering the laboratory.",
+       "options": [
+        "registration",
+        "register",
+        "registered",
+        "registering"
+       ],
+       "a": 1,
+       "e": "(B)는 조동사 must 뒤에 필요한 동사원형이므로 정답입니다. (A)는 명사이고, (C)는 과거형 또는 과거분사이며, (D)는 현재분사 또는 동명사여서 조동사 바로 뒤에 올 수 없습니다. 품사 문제로, ‘조동사 + 동사원형’ 구조와 register의 ‘등록하다’라는 의미가 핵심입니다."
+      },
+      {
+       "n": 105,
+       "tag": "문장 완성: 문법",
+       "level": 1,
+       "stem": "The purchasing director ______ our request for additional storage cabinets yesterday afternoon.",
+       "options": [
+        "approve",
+        "approved",
+        "approves",
+        "approving"
+       ],
+       "a": 1,
+       "e": "(B)는 yesterday afternoon이라는 과거 시점에 맞는 과거형이므로 정답입니다. (A)는 동사원형이고, (C)는 현재형이므로 과거 시점과 맞지 않으며, (D)는 단독으로 문장의 서술어가 될 수 없습니다. 시제 문제로, 완료된 과거의 일을 특정 과거 시점과 함께 말할 때 단순과거를 사용합니다."
+      },
+      {
+       "n": 106,
+       "tag": "문장 완성: 문법",
+       "level": 1,
+       "stem": "Each of the boxes near the loading dock ______ fragile glass samples.",
+       "options": [
+        "contain",
+        "containing",
+        "contains",
+        "have contained"
+       ],
+       "a": 2,
+       "e": "(C)는 단수 주어 Each에 맞는 현재형 동사이므로 정답입니다. (A)와 (D)는 복수 주어에 맞는 형태이고, (B)는 분사 형태라 단독으로 서술어가 될 수 없습니다. 주어와 동사의 수 일치 문제로, each of 뒤에 복수 명사가 있어도 주어의 중심은 단수인 each입니다."
+      },
+      {
+       "n": 107,
+       "tag": "문장 완성: 문법",
+       "level": 2,
+       "stem": "By the time the courier arrived yesterday, the warehouse team ______ all the outgoing parcels.",
+       "options": [
+        "has packed",
+        "have packed",
+        "packing",
+        "had packed"
+       ],
+       "a": 3,
+       "e": "(D)는 택배 기사가 도착한 과거 시점보다 먼저 포장을 완료했음을 나타내는 과거완료이므로 정답입니다. (A)와 (B)는 현재완료 형태라 yesterday로 설정된 과거 기준 시점에 맞지 않고, (C)는 단독으로 서술어가 될 수 없습니다. 시제 문제로, 과거의 특정 시점 이전에 완료된 행동은 ‘had + 과거분사’로 나타냅니다."
+      },
+      {
+       "n": 108,
+       "tag": "문장 완성: 문법",
+       "level": 2,
+       "stem": "Neither the branch manager nor the sales assistants ______ available to answer questions at present.",
+       "options": [
+        "are",
+        "is",
+        "be",
+        "being"
+       ],
+       "a": 0,
+       "e": "(A)는 동사에 가까운 복수 주어 the sales assistants에 일치하는 현재형이므로 정답입니다. (B)는 단수형이고, (C)는 원형이며, (D)는 분사 형태라 이 문장의 서술어로 적절하지 않습니다. 주어와 동사의 수 일치 문제로, neither A nor B에서는 일반적으로 동사를 가까운 주어 B에 일치시킵니다."
+      },
+      {
+       "n": 109,
+       "tag": "문장 완성: 문법",
+       "level": 2,
+       "stem": "The outdoor market opened on schedule ______ the heavy rain throughout the morning.",
+       "options": [
+        "although",
+        "despite",
+        "because",
+        "whereas"
+       ],
+       "a": 1,
+       "e": "(B)는 명사구 the heavy rain을 목적어로 취하여 ‘폭우에도 불구하고’라는 뜻을 만드는 전치사이므로 정답입니다. (A), (C), (D)는 모두 뒤에 주어와 동사를 갖춘 절이 필요한 접속사이므로 이 명사구와 바로 연결할 수 없습니다. 전치사와 접속사 구별 문제로, despite 뒤에는 명사구가 오고 although 뒤에는 절이 옵니다."
+      },
+      {
+       "n": 110,
+       "tag": "문장 완성: 문법",
+       "level": 2,
+       "stem": "The training session was postponed ______ the instructor could not reach the office on time.",
+       "options": [
+        "because of",
+        "because",
+        "despite",
+        "during"
+       ],
+       "a": 1,
+       "e": "(B)는 주어 the instructor와 동사 could not reach가 있는 절을 연결하여 연기된 이유를 나타내므로 정답입니다. (A), (C), (D)는 전치사 표현이므로 뒤에 이와 같은 완전한 절을 바로 취할 수 없습니다. 전치사와 접속사 구별 문제로, because는 절을 이끌고 because of는 명사구를 이끕니다."
+      },
+      {
+       "n": 111,
+       "tag": "문장 완성: 문법",
+       "level": 2,
+       "stem": "Please remain in the reception area ______ a staff member calls your name.",
+       "options": [
+        "until",
+        "during",
+        "within",
+        "throughout"
+       ],
+       "a": 0,
+       "e": "(A)는 뒤의 절을 연결하여 직원이 이름을 부를 때까지 기다리라는 뜻을 만드므로 정답입니다. (B), (C), (D)는 전치사여서 a staff member calls your name이라는 완전한 절을 바로 이끌 수 없습니다. 전치사와 접속사 구별 문제로, until은 접속사로 쓰여 어떤 행동이 계속되는 시간의 끝을 나타낼 수 있습니다."
+      },
+      {
+       "n": 112,
+       "tag": "문장 완성: 문법",
+       "level": 2,
+       "stem": "The elevators will remain out of service ______ the scheduled inspection tomorrow morning.",
+       "options": [
+        "while",
+        "during",
+        "when",
+        "although"
+       ],
+       "a": 1,
+       "e": "(B)는 명사구 the scheduled inspection 앞에서 ‘예정된 점검 동안’이라는 뜻을 만드는 전치사이므로 정답입니다. (A), (C), (D)는 접속사로, 이 문장의 명사구를 그대로 목적어로 취할 수 없습니다. 전치사와 접속사 구별 문제로, during 뒤에는 기간이나 행사를 나타내는 명사구가 옵니다."
+      },
+      {
+       "n": 113,
+       "tag": "문장 완성: 문법",
+       "level": 2,
+       "stem": "The new scheduling system allows employees to update ______ own availability without contacting a supervisor.",
+       "options": [
+        "their",
+        "theirs",
+        "they",
+        "themselves"
+       ],
+       "a": 0,
+       "e": "(A)는 employees를 가리키는 소유격으로 own availability 앞에 와서 ‘자신들의 근무 가능 시간’을 나타내므로 정답입니다. (B)는 독립적으로 쓰는 소유대명사, (C)는 주격 대명사, (D)는 재귀대명사이므로 이 자리에서 명사를 한정할 수 없습니다. 대명사와 한정사 문제로, ‘소유격 + own + 명사’는 소유를 강조하는 구조입니다."
+      },
+      {
+       "n": 114,
+       "tag": "문장 완성: 문법",
+       "level": 2,
+       "stem": "______ of the two proposed designs includes a separate entrance for delivery vehicles.",
+       "options": [
+        "Each",
+        "Every",
+        "Much",
+        "Another"
+       ],
+       "a": 0,
+       "e": "(A)는 of the two proposed designs와 연결되어 두 설계안 각각을 가리키며 단수 동사 includes와도 일치하므로 정답입니다. (B)는 바로 of와 연결할 수 없고, (C)는 불가산 수량에 쓰이므로 셀 수 있는 설계안과 맞지 않으며, (D)는 이와 같은 ‘another of the two’ 구조에 적절하지 않습니다. 대명사와 한정사 문제로, ‘each of + 복수 명사구’는 개별 구성원을 가리키며 단수 동사를 취합니다."
+      },
+      {
+       "n": 115,
+       "tag": "문장 완성: 문법",
+       "level": 2,
+       "stem": "The accountant ______ office is next to the conference room handles all travel reimbursements.",
+       "options": [
+        "who",
+        "whom",
+        "which",
+        "whose"
+       ],
+       "a": 3,
+       "e": "(D)는 accountant와 office의 소유 관계를 나타내어 ‘그 회계사의 사무실’이라는 뜻을 만드므로 정답입니다. (A)는 주격, (B)는 목적격 관계대명사여서 office 앞에서 소유 관계를 표시하지 못하고, (C)도 이 자리에서 사람을 선행사로 하는 소유격 역할을 할 수 없습니다. 관계대명사 문제로, 소유격 관계대명사 whose는 바로 뒤의 명사를 수식합니다."
+      },
+      {
+       "n": 116,
+       "tag": "문장 완성: 문법",
+       "level": 3,
+       "stem": "______ by two independent engineers, the revised design is now ready for final approval.",
+       "options": [
+        "Having reviewed",
+        "To review",
+        "Having been reviewed",
+        "Reviewing"
+       ],
+       "a": 2,
+       "e": "(C)는 설계안이 검토를 받은 뒤 현재 승인 단계에 있다는 뜻을 나타내는 완료형 수동 분사구문이므로 정답입니다. (A)와 (D)는 설계안이 직접 검토하는 능동 관계가 되고 목적어도 없으며, (B)는 목적을 나타내는 능동 부정사로 이 구조에 맞지 않습니다. 분사구문의 의미상 주어가 행위의 대상이면 수동형을 사용합니다."
+      },
+      {
+       "n": 117,
+       "tag": "문장 완성: 문법",
+       "level": 3,
+       "stem": "The missing parcel is believed ______ the distribution center before yesterday's power outage.",
+       "options": [
+        "having left",
+        "have left",
+        "to have left",
+        "to leaving"
+       ],
+       "a": 2,
+       "e": "(C)는 현재의 판단보다 앞선 시점에 소포가 물류센터를 떠났음을 나타내는 완료부정사이므로 정답입니다. (A)는 is believed 뒤에 필요한 부정사가 아니고, (B)는 to가 빠졌으며, (D)는 부정사의 to 뒤에 동사원형 대신 동명사를 사용하여 틀립니다. be believed to have p.p.는 과거에 어떤 일이 있었던 것으로 여겨진다는 뜻입니다."
+      },
+      {
+       "n": 118,
+       "tag": "문장 완성: 문법",
+       "level": 1,
+       "stem": "The receptionist agreed ______ a confirmation email to every participant this afternoon.",
+       "options": [
+        "send",
+        "sending",
+        "sent",
+        "to send"
+       ],
+       "a": 3,
+       "e": "(D)는 agreed 뒤에서 동의한 행동을 나타내는 to부정사이므로 정답입니다. (A)는 to가 없는 동사원형이고, (B)는 동명사이며, (C)는 과거형 또는 과거분사이므로 agree의 이 보어 자리에 사용할 수 없습니다. agree to do는 어떤 일을 하기로 동의하다는 뜻입니다."
+      },
+      {
+       "n": 119,
+       "tag": "문장 완성: 문법",
+       "level": 1,
+       "stem": "Please read the safety instructions ______ before operating the new packaging machine.",
+       "options": [
+        "careful",
+        "carefulness",
+        "carefully",
+        "care"
+       ],
+       "a": 2,
+       "e": "(C)는 동사 read를 수식하여 안전 지침을 주의 깊게 읽으라는 뜻을 만드는 부사이므로 정답입니다. (A)는 형용사이고, (B)는 명사이며, (D)는 명사 또는 동사로 쓰이므로 이 부사 자리에 맞지 않습니다. 행동이 이루어지는 방식을 설명할 때는 부사를 사용합니다."
+      },
+      {
+       "n": 120,
+       "tag": "문장 완성: 문법",
+       "level": 2,
+       "stem": "The replacement printer produces shipping labels ______ than the older model did.",
+       "options": [
+        "efficient",
+        "most efficiently",
+        "efficiency",
+        "more efficiently"
+       ],
+       "a": 3,
+       "e": "(D)는 동사 produces를 수식하는 부사의 비교급이며 뒤의 than과 연결되므로 정답입니다. (A)는 형용사라서 동사를 수식할 수 없고, (B)는 최상급이라서 이 비교 구문에 맞지 않으며, (C)는 명사입니다. 두 대상의 작업 효율을 비교할 때는 more efficiently than을 사용합니다."
+      },
+      {
+       "n": 121,
+       "tag": "문장 완성: 어휘",
+       "level": 2,
+       "stem": "The revised production schedule should help the factory ______ the growing demand for replacement parts.",
+       "options": [
+        "meet",
+        "assess",
+        "forecast",
+        "monitor"
+       ],
+       "a": 0,
+       "e": "(A)는 demand와 결합하여 ‘수요를 충족하다’라는 뜻을 만들므로 정답입니다. (B) assess는 평가하다, (C) forecast는 예측하다, (D) monitor는 감시·관찰하다라는 뜻이라 일정 수정으로 수요에 대응한다는 문맥과 맞지 않습니다. meet demand는 생산·공급 상황에서 자주 쓰는 연어입니다."
+      },
+      {
+       "n": 122,
+       "tag": "문장 완성: 어휘",
+       "level": 2,
+       "stem": "Before opening the new branch, the retailer will ______ market research in several nearby neighborhoods.",
+       "options": [
+        "install",
+        "conduct",
+        "deliver",
+        "repair"
+       ],
+       "a": 1,
+       "e": "(B)는 market research와 결합하여 시장 조사를 실시하다는 뜻을 만들므로 정답입니다. (A)는 장비 등을 설치하다, (C)는 물건 등을 배달하다, (D)는 고장 난 것을 수리하다는 뜻으로 이 문장의 research와 어울리지 않습니다. conduct research는 조사를 수행하다는 의미의 연어입니다."
+      },
+      {
+       "n": 123,
+       "tag": "문장 완성: 어휘",
+       "level": 2,
+       "stem": "To ______ a reservation at the guesthouse, visitors must provide their arrival date and contact information.",
+       "options": [
+        "make",
+        "draw",
+        "earn",
+        "perform"
+       ],
+       "a": 0,
+       "e": "(A)는 a reservation과 결합하여 예약하다는 뜻을 만들므로 정답입니다. (B)는 그리거나 끌어당기다, (C)는 벌거나 얻다, (D)는 수행하거나 공연하다는 뜻으로 예약을 한다는 의미에 맞지 않습니다. make a reservation은 숙박이나 식당 예약에 사용하는 기본 연어입니다."
+      },
+      {
+       "n": 124,
+       "tag": "문장 완성: 어휘",
+       "level": 2,
+       "stem": "Customers who notice a billing error should ______ the matter to the accounting department's attention immediately.",
+       "options": [
+        "carry",
+        "deliver",
+        "hold",
+        "bring"
+       ],
+       "a": 3,
+       "e": "(D)는 bring a matter to someone's attention이라는 표현을 완성하므로 정답입니다. (A), (B), (C)는 각각 나르다, 전달하다, 유지하다는 뜻이지만 이 고정 표현에서 bring을 대신할 수 없습니다. 이 연어는 어떤 문제를 상대방이 알도록 알리다는 뜻입니다."
+      },
+      {
+       "n": 125,
+       "tag": "문장 완성: 어휘",
+       "level": 2,
+       "stem": "Because the original invoice was lost, the supplier sent a ______ copy showing the same charges.",
+       "options": [
+        "preliminary",
+        "duplicate",
+        "confidential",
+        "blank"
+       ],
+       "a": 1,
+       "e": "(B)는 원본을 분실하여 동일한 청구 내역이 담긴 사본을 보냈다는 문맥에 맞으므로 정답입니다. (A)는 예비의, (C)는 기밀의라는 뜻으로 원본을 대체하는 동일한 사본이라는 의미를 나타내지 못하며, (D)는 내용이 없는 상태라 청구 내역이 표시되어 있다는 설명과 모순됩니다. duplicate는 원본과 동일하게 복제된 것을 나타냅니다."
+      },
+      {
+       "n": 126,
+       "tag": "문장 완성: 어휘",
+       "level": 3,
+       "stem": "The warranty ______ damage caused by improper installation, so customers must pay for those repairs themselves.",
+       "options": [
+        "anticipates",
+        "excludes",
+        "documents",
+        "remedies"
+       ],
+       "a": 1,
+       "e": "(B)는 부적절한 설치로 생긴 손상을 보증 대상에서 제외한다는 뜻으로, 고객이 직접 수리비를 부담한다는 단서에 부합합니다. (A)는 예상하다, (C)는 기록하다는 뜻으로 보증 적용 여부를 설명하지 못하고, (D)는 해결하다는 뜻으로 고객 부담이라는 결과와 맞지 않습니다. exclude는 특정 항목을 범위나 대상에서 제외하다는 뜻입니다."
+      },
+      {
+       "n": 127,
+       "tag": "문장 완성: 어휘",
+       "level": 3,
+       "stem": "The director described the launch date as ______ because it may change after the final equipment inspection.",
+       "options": [
+        "compulsory",
+        "retrospective",
+        "permanent",
+        "tentative"
+       ],
+       "a": 3,
+       "e": "(D)는 최종 장비 점검 후 날짜가 바뀔 수 있다는 단서에 맞는 잠정적인이라는 뜻이므로 정답입니다. (A)는 의무적인, (B)는 과거를 돌아보는, (C)는 영구적인이라는 뜻으로 아직 확정되지 않은 출시일을 설명하기에 맞지 않습니다. tentative는 계획이나 일정이 변경될 가능성이 있을 때 사용합니다."
+      },
+      {
+       "n": 128,
+       "tag": "문장 완성: 어휘",
+       "level": 1,
+       "stem": "Please keep the receipt as ______ of payment when collecting your repaired bicycle.",
+       "options": [
+        "proof",
+        "method",
+        "cause",
+        "request"
+       ],
+       "a": 0,
+       "e": "(A)는 수리한 자전거를 찾아갈 때 영수증을 결제 증거로 보관하라는 문맥에 맞으므로 정답입니다. (B)는 방법, (C)는 원인, (D)는 요청이라는 뜻으로 이미 결제했음을 확인하는 영수증의 역할을 나타내지 못합니다. proof of payment는 지불 증빙이라는 뜻입니다."
+      },
+      {
+       "n": 129,
+       "tag": "문장 완성: 어휘",
+       "level": 2,
+       "stem": "The hotel's central location makes it especially ______ for guests attending events at the nearby convention center.",
+       "options": [
+        "convenient",
+        "convenience",
+        "conveniently",
+        "inconvenience"
+       ],
+       "a": 0,
+       "e": "(A)는 목적어 it의 상태를 설명하는 형용사 보어로, 호텔의 위치가 행사 참석객에게 편리하다는 뜻을 만듭니다. (B)와 (D)는 명사이며 이 구조에서 특히라는 부사의 수식을 받아 상태를 설명할 수 없고, (C)는 부사라서 필요한 형용사 보어 역할을 하지 못합니다. make + 목적어 + 형용사는 목적어를 어떤 상태로 만들다는 구조입니다."
+      },
+      {
+       "n": 130,
+       "tag": "문장 완성: 어휘",
+       "level": 3,
+       "stem": "All proposed changes to the lease require written ______ from the property owner before they can take effect.",
+       "options": [
+        "authorize",
+        "authorized",
+        "authorization",
+        "authorizing"
+       ],
+       "a": 2,
+       "e": "(C)는 written의 수식을 받으면서 require의 목적어가 되는 명사로, 임대차 계약 변경에 필요한 서면 승인을 뜻합니다. (A)는 동사원형이고, (B)는 과거형 또는 과거분사이며, (D)는 현재분사 또는 동명사로 이 문장에서 승인이라는 결과를 나타내는 명사 자리에 적절하지 않습니다. authorization은 공식적인 승인이나 권한 부여를 뜻하는 authorize의 명사형입니다."
+      }
+     ]
+    },
+    {
+     "label": "Part 6  Text Completion",
+     "directions": "지문을 읽고 빈칸에 들어갈 가장 알맞은 단어·구·문장을 고르세요.",
+     "sets": [
+      {
+       "source": [
+        {
+         "kind": "text",
+         "label": "Questions 131-134 refer to the following email.",
+         "text": "To: All Building Occupants\nFrom: Mira Fenwick, Facilities Manager\nSubject: Saturday Maintenance Schedule\nDate: May 6\n\nDear colleagues,\n\nTechnicians will inspect the building’s electrical equipment this Saturday from 8:00 A.M. until noon. During this period, elevator service will be temporarily (131) ______. Please use the stairs if you need to move between floors.\n\n(132) ______ the work will take place outside regular business hours, employees planning a weekend visit should notify their supervisors. The maintenance team needs an accurate visitor count before beginning its inspection.\n\nPlease save all computer files and shut down your equipment (133) ______ on Friday. This will protect your work if power is interrupted during testing.\n\nThe front entrance will also be closed while its lighting is replaced. (134) ______ Signs along the walkway will direct you there.\n\nThank you for your cooperation.",
+         "credit": "모의고사랩 제작 (원문 창작)"
+        }
+       ],
+       "items": [
+        {
+         "n": 131,
+         "tag": "지문 완성: 문법·어휘",
+         "level": 1,
+         "question": "Blank (131) — choose the best option.",
+         "options": [
+          "suspend",
+          "suspending",
+          "suspended",
+          "suspension"
+         ],
+         "a": 2,
+         "e": "(C)는 ‘will be + 과거분사’의 수동태를 이루어 엘리베이터 운행이 일시 중단된다는 뜻을 완성합니다. (A)는 동사원형이라 be 뒤에 올 수 없고, (B)는 운행 자체가 무언가를 중단한다는 능동 의미가 되어 부적절하며, (D)는 명사라 수동태를 만들 수 없습니다. suspend는 서비스나 활동을 일시적으로 중단한다는 뜻입니다."
+        },
+        {
+         "n": 132,
+         "tag": "지문 완성: 연결어",
+         "level": 2,
+         "question": "Blank (132) — choose the best option.",
+         "options": [
+          "Because",
+          "Unless",
+          "Once",
+          "Although"
+         ],
+         "a": 0,
+         "e": "정답은 (A) Because입니다. 업무 시간 밖에 작업이 진행되기 때문에 주말에 방문할 직원은 미리 알려야 한다는 인과 관계가 자연스럽습니다. (B) Unless는 조건 부정, (C) Once는 시점, (D) Although는 양보라 문맥에 맞지 않습니다."
+        },
+        {
+         "n": 133,
+         "tag": "지문 완성: 문법·어휘",
+         "level": 2,
+         "question": "Blank (133) — choose the best option.",
+         "options": [
+          "before leaving the office",
+          "while attending the inspection",
+          "after completing the repairs",
+          "upon returning next week"
+         ],
+         "a": 0,
+         "e": "(A)는 토요일 점검 중 발생할 수 있는 정전에 대비하여 금요일 퇴근 전에 파일을 저장하고 장비를 종료하라는 내용에 맞습니다. (B)는 점검이 금요일에 진행되는 것처럼 만들고, (C)는 직원들이 수리를 마친다는 잘못된 상황을 전제하며, (D)는 다음 주 복귀 시점이 금요일이라는 표현 및 사전 보호 목적과 충돌합니다. before leaving은 ‘떠나기 전에’라는 뜻의 시간 표현입니다."
+        },
+        {
+         "n": 134,
+         "tag": "지문 완성: 문장 삽입",
+         "level": 3,
+         "question": "Blank (134) — choose the best option.",
+         "options": [
+          "Visitors should wait inside the front lobby until the work is finished.",
+          "Anyone entering the building should use the rear entrance instead.",
+          "Employees should leave their computers running throughout the inspection.",
+          "The lighting replacement has been postponed until further notice."
+         ],
+         "a": 1,
+         "e": "(B)는 정문 폐쇄에 따른 대체 출입구를 제시하며, 뒤 문장의 there가 후문을 가리키도록 연결합니다. (A)는 출입 방법 대신 정문 로비에서 기다리라고 하여 안내의 흐름에 맞지 않고, (C)는 앞서 장비를 종료하라는 지시와 모순되며, (D)는 조명 교체로 정문을 닫는다는 내용과 충돌합니다. instead는 기존 방법을 대신하는 대안을 나타냅니다."
+        }
+       ]
+      },
+      {
+       "source": [
+        {
+         "kind": "text",
+         "label": "Questions 135-138 refer to the following memo.",
+         "text": "MEMORANDUM\nTo: All Staff\nFrom: Nolan Vey, Accounting Department\nDate: June 3\nSubject: New Expense Reporting System\n\nBeginning July 1, all business expenses must be (135) ______ through the new online portal. Paper reports will no longer be accepted for purchases made on or after that date. Reports covering earlier purchases should still follow the existing procedure.\n\nEmployees can access the portal (136) ______ using their regular company credentials. A link will appear on the staff homepage next Monday, along with a short demonstration video.\n\nTo prevent processing delays, please check that every uploaded receipt is clearly (137) ______. Images with blurred amounts or missing dates will be returned for replacement.\n\nWe recognize that some employees may need help using the new system. (138) ______ Please bring a sample receipt if you attend.",
+         "credit": "모의고사랩 제작 (원문 창작)"
+        }
+       ],
+       "items": [
+        {
+         "n": 135,
+         "tag": "지문 완성: 문법·어휘",
+         "level": 1,
+         "question": "Blank (135) — choose the best option.",
+         "options": [
+          "report",
+          "reporting",
+          "reported",
+          "reportable"
+         ],
+         "a": 2,
+         "e": "(C)는 ‘must be + 과거분사’ 구조로 모든 업무 비용을 새 포털을 통해 보고해야 한다는 의무의 수동태를 완성합니다. (A)는 동사원형이므로 be 뒤에 적절하지 않고, (B)는 비용이 직접 보고하는 능동 의미가 되며, (D)는 ‘보고 가능한’이라는 뜻으로 실제 제출 의무를 나타내지 못합니다. report an expense는 비용을 보고하거나 신고한다는 뜻입니다."
+        },
+        {
+         "n": 136,
+         "tag": "지문 완성: 문법·어휘",
+         "level": 2,
+         "question": "Blank (136) — choose the best option.",
+         "options": [
+          "by mailing a paper form",
+          "by signing in online",
+          "by calling the reception desk",
+          "by visiting the accounting office"
+         ],
+         "a": 1,
+         "e": "(B)는 기존 회사 로그인 정보를 사용하여 온라인 포털에 접속한다는 내용과 맞습니다. (A)의 우편 제출, (C)의 안내 데스크 전화, (D)의 회계 부서 방문은 모두 로그인 정보를 사용하여 포털에 접속하는 방법이 아닙니다. by 뒤에 동명사를 쓰면 수단이나 방법을 나타내며, sign in은 ‘로그인하다’라는 뜻입니다."
+        },
+        {
+         "n": 137,
+         "tag": "지문 완성: 문법·어휘",
+         "level": 2,
+         "question": "Blank (137) — choose the best option.",
+         "options": [
+          "portable",
+          "readable",
+          "refundable",
+          "affordable"
+         ],
+         "a": 1,
+         "e": "(B)는 금액이 흐릿하거나 날짜가 누락된 이미지를 다시 제출해야 한다는 다음 문장의 설명과 연결되어, 영수증 내용을 읽을 수 있어야 한다는 뜻을 만듭니다. (A)는 휴대 가능성, (C)는 환불 가능성, (D)는 가격 부담의 정도를 나타내므로 이미지의 선명도와 관련이 없습니다. readable은 글자나 내용을 읽을 수 있는 상태를 뜻하는 형용사입니다."
+        },
+        {
+         "n": 138,
+         "tag": "지문 완성: 문장 삽입",
+         "level": 3,
+         "question": "Blank (138) — choose the best option.",
+         "options": [
+          "The accounting office will stop answering questions about expense reports.",
+          "All employees have already completed the required portal training.",
+          "The new system allows employees to submit expenses without receipts.",
+          "An accountant will hold a drop-in practice session on June 20."
+         ],
+         "a": 3,
+         "e": "(D)는 도움이 필요한 직원을 위한 실습 시간을 안내하고, 뒤 문장의 attend가 가리킬 참석 대상을 제공합니다. (A)는 도움이 필요하다는 앞 문장에 대한 해결책이 아니며, (B)는 이미 완료한 교육이라 뒤의 참석 안내와 연결되지 않고, (C)는 영수증 업로드 지침 및 샘플 영수증 준비 요청과 맞지 않습니다. drop-in session은 정해진 시간에 별도 예약 없이 들러 참여할 수 있는 모임을 뜻합니다."
+        }
+       ]
+      },
+      {
+       "source": [
+        {
+         "kind": "text",
+         "label": "Questions 139-142 refer to the following notice.",
+         "text": "BRINDLE HOME GOODS\nNew Thursday Hours Start August 1\n\nWe are pleased to announce that our store will remain (139) ______ until 8:00 P.M. every Thursday, beginning August 1. Our opening time will stay at 9:00 A.M., and hours on all other days will remain unchanged.\n\nThe extended schedule is a direct (140) ______ to customer requests for more evening shopping time. Many shoppers told us that our usual 6:00 P.M. closing time made weekday visits difficult.\n\nTo celebrate the change, we will offer complimentary gift wrapping on purchases made during the first Thursday evening. (141) ______ This service will return to its regular price the following day.\n\nCustomers collecting online orders should arrive (142) ______, as the collection desk will close fifteen minutes before the store. We look forward to welcoming you during our new evening hours.",
+         "credit": "모의고사랩 제작 (원문 창작)"
+        }
+       ],
+       "items": [
+        {
+         "n": 139,
+         "tag": "지문 완성: 문법·어휘",
+         "level": 1,
+         "question": "Blank (139) — choose the best option.",
+         "options": [
+          "open",
+          "opens",
+          "openly",
+          "openness"
+         ],
+         "a": 0,
+         "e": "(A)는 연결동사 remain 뒤에서 상태를 나타내는 형용사로 쓰여 오후 8시까지 영업한다는 뜻을 완성합니다. (B)는 현재형 동사라 이 자리에 올 수 없고, (C)는 부사이며, (D)는 명사로 매장의 영업 상태를 나타내지 못합니다. remain open은 ‘계속 열려 있다’ 또는 ‘계속 영업하다’라는 뜻입니다."
+        },
+        {
+         "n": 140,
+         "tag": "지문 완성: 문법·어휘",
+         "level": 2,
+         "question": "Blank (140) — choose the best option.",
+         "options": [
+          "invitation",
+          "response",
+          "objection",
+          "reference"
+         ],
+         "a": 1,
+         "e": "(B)는 고객들이 저녁 쇼핑 시간을 늘려 달라고 요청하여 영업시간을 연장했다는 인과관계에 맞습니다. (A)는 초대, (C)는 반대, (D)는 언급이나 참조를 뜻하므로 고객 요청을 받아들여 운영을 변경했다는 의미를 전달하지 못합니다. a response to는 ‘~에 대한 대응’이라는 뜻의 표현입니다."
+        },
+        {
+         "n": 141,
+         "tag": "지문 완성: 문장 삽입",
+         "level": 3,
+         "question": "Blank (141) — choose the best option.",
+         "options": [
+          "All gift-wrapping services will be discontinued before the celebration begins.",
+          "The collection desk will remain open until midnight throughout August.",
+          "Customers can receive free delivery on every purchase made this month.",
+          "The free wrapping offer will be available from 6:00 P.M. to 8:00 P.M. that evening."
+         ],
+         "a": 3,
+         "e": "(D)는 앞에서 소개한 무료 선물 포장의 적용 시간을 구체화하고, 뒤의 This service가 같은 포장 서비스를 가리키도록 합니다. (A)는 무료 포장 행사 자체와 모순되고, (B)는 뒤에 나오는 수령 데스크 마감 안내와 충돌하며, (C)는 무료 배송으로 화제를 바꾸어 다음 날 정상 요금으로 돌아간다는 문장과 맞지 않습니다. that evening은 앞서 언급한 첫 번째 목요일 저녁을 가리킵니다."
+        },
+        {
+         "n": 142,
+         "tag": "지문 완성: 문법·어휘",
+         "level": 2,
+         "question": "Blank (142) — choose the best option.",
+         "options": [
+          "after the store closes at 8:00 P.M.",
+          "at any time before 8:15 P.M.",
+          "no later than 7:45 P.M.",
+          "only when the store first opens"
+         ],
+         "a": 2,
+         "e": "정답은 (C) no later than 7:45 P.M.입니다. 목요일 폐점은 8시이고 수령 데스크는 폐점 15분 전에 닫으므로 7시 45분까지 와야 합니다. (A)는 폐점 후라 데스크가 닫혀 있고, (B)는 8시 15분이 데스크 마감 이후이며, (D)는 개점 시각에만 한정해 지문과 어긋납니다. 시각 계산이 필요한 세부 정보 문제입니다."
+        }
+       ]
+      },
+      {
+       "source": [
+        {
+         "kind": "text",
+         "label": "Questions 143-146 refer to the following article.",
+         "text": "VELMORA FURNISHINGS TO OPEN SECOND WORKSHOP\nBy Tessa Noll, Business Correspondent\n\nVelmora Furnishings will open a second workshop in Bellwick this October (143) ______ its growing order volume. The company, which produces wooden office furniture, has operated from a single location for twelve years.\n\nThe additional facility will (144) ______ production capacity by approximately 40 percent. It will house new cutting equipment and a larger finishing area, allowing employees to complete more orders without extending their shifts.\n\nCompany director Evan Pell said the expansion would also create twelve permanent jobs. Recruitment will begin in August, and successful applicants will receive (145) ______ before operating any machinery.\n\nThe original workshop will continue producing custom pieces for smaller clients. (146) ______ According to Pell, separating the two types of work will help both locations maintain reliable delivery schedules.",
+         "credit": "모의고사랩 제작 (원문 창작)"
+        }
+       ],
+       "items": [
+        {
+         "n": 143,
+         "tag": "지문 완성: 문법·어휘",
+         "level": 2,
+         "question": "Blank (143) — choose the best option.",
+         "options": [
+          "in response to",
+          "in contrast with",
+          "in exchange for",
+          "in place of"
+         ],
+         "a": 0,
+         "e": "(A)는 늘어나는 주문량에 대응하기 위해 두 번째 작업장을 연다는 확장의 이유를 나타냅니다. (B)는 대조 관계, (C)는 교환 관계, (D)는 대체 관계를 뜻하므로 주문 증가와 생산시설 확장의 관계에 맞지 않습니다. in response to는 ‘~에 대응하여’라는 뜻으로 조치의 배경을 설명할 때 쓰입니다."
+        },
+        {
+         "n": 144,
+         "tag": "지문 완성: 문법·어휘",
+         "level": 1,
+         "question": "Blank (144) — choose the best option.",
+         "options": [
+          "increases",
+          "increasing",
+          "increase",
+          "increased"
+         ],
+         "a": 2,
+         "e": "(C)는 조동사 will 뒤에 필요한 동사원형으로, 추가 시설이 생산 능력을 약 40퍼센트 늘릴 것이라는 뜻입니다. (A)는 현재형, (B)는 현재분사, (D)는 과거형 또는 과거분사이므로 will 바로 뒤에 올 수 없습니다. increase production capacity는 ‘생산 능력을 늘리다’라는 뜻입니다."
+        },
+        {
+         "n": 145,
+         "tag": "지문 완성: 문법·어휘",
+         "level": 2,
+         "question": "Blank (145) — choose the best option.",
+         "options": [
+          "discounts",
+          "compensation",
+          "recognition",
+          "training"
+         ],
+         "a": 3,
+         "e": "정답은 (D) training입니다. 기계를 다루기 전에 합격한 지원자가 받는 것으로는 교육이 자연스럽습니다. (A) discounts, (B) compensation, (C) recognition은 기계 작동 전이라는 문맥과 맞지 않습니다. ‘receive training before ~ing’ 형태를 익혀 두세요."
+        },
+        {
+         "n": 146,
+         "tag": "지문 완성: 문장 삽입",
+         "level": 3,
+         "question": "Blank (146) — choose the best option.",
+         "options": [
+          "Both workshops will specialize exclusively in custom orders from small clients.",
+          "The company plans to close its original workshop before October.",
+          "All orders will be transferred to an outside manufacturer next month.",
+          "The new workshop will focus on large orders for standard furniture models."
+         ],
+         "a": 3,
+         "e": "(D)는 기존 작업장의 소규모 맞춤 제작과 새 작업장의 표준 제품 대량 생산을 구분하여, 뒤 문장의 ‘두 종류의 작업을 분리한다’는 설명을 뒷받침합니다. (A)는 두 작업장의 역할을 같게 만들어 분리 설명과 맞지 않고, (B)는 기존 작업장을 계속 운영한다는 내용과 모순되며, (C)는 자체 생산시설 확장 및 두 작업장 운영 계획과 충돌합니다. focus on은 특정 업무나 대상에 집중한다는 뜻입니다."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "label": "Part 7  Reading Comprehension",
+     "directions": "지문을 읽고 문제에 답하세요. 지문이 여러 개인 세트는 지문을 함께 참고해야 풀 수 있어요.",
+     "sets": [
+      {
+       "source": [
+        {
+         "kind": "text",
+         "label": "Questions 147-149 refer to the following email.",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "text": "To: Daniel Mercer\nFrom: Nina Bell\nDate: April 8\nSubject: Thursday's client visit\n\nHi Daniel,\n\nCould you handle the visit from Vellmont Interiors this Thursday? I have to attend a budget meeting at our other office that morning. Their purchasing director, Celia Marsh, will arrive at 10:00 A.M. to review our new desk lamps.\n\nPlease meet her in reception and take her directly to the showroom. The sample units are already there, but the revised price sheets will not be ready until Wednesday afternoon. Before she arrives, collect those from Luis in Sales. Celia is particularly interested in models suitable for small workspaces, so there is no need to present the entire range.\n\nI will be back by 1:00 P.M. and can answer any questions that remain. Please let me know today whether you are available.\n\nThanks,\nNina"
+        }
+       ],
+       "items": [
+        {
+         "n": 147,
+         "tag": "독해: 목적",
+         "level": 1,
+         "question": "Why did Ms. Bell send the email to Mr. Mercer?",
+         "options": [
+          "To ask him to host a visitor in her place",
+          "To invite him to a meeting at another office",
+          "To request his approval of a new product range",
+          "To inform him that a client has canceled a visit"
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, “Could you handle the visit”과 다른 사무실의 회의에 참석해야 한다는 설명에서 방문객 응대를 대신 부탁하는 목적을 알 수 있다. (B)는 상대방을 회의에 초대하는 내용이 아니고, (C)는 제품 승인 요청이 아니며, (D)는 방문 취소 사실이 없어 틀리다. “in her place”는 ‘그녀를 대신하여’라는 뜻이다."
+        },
+        {
+         "n": 148,
+         "tag": "독해: 세부 정보",
+         "level": 2,
+         "question": "What should Mr. Mercer obtain before Ms. Marsh arrives?",
+         "options": [
+          "A list of questions from the purchasing director",
+          "Additional lamp samples from the other office",
+          "Updated pricing documents from a sales colleague",
+          "Approval to use the showroom on Thursday"
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, “Before she arrives, collect those from Luis in Sales”에서 those는 앞서 언급한 수정된 가격표를 가리킨다. (A)는 받아야 할 자료로 제시되지 않았고, (B)는 견본이 이미 전시실에 있다는 내용과 다르며, (D)는 전시실 사용 승인을 받으라는 지시가 없어 틀리다. “revised price sheets”는 ‘수정된 가격표’로, updated pricing documents와 같은 의미이다."
+        },
+        {
+         "n": 149,
+         "tag": "독해: 어휘",
+         "level": 2,
+         "question": "The word \"handle\" in the email is closest in meaning to",
+         "options": [
+          "lift",
+          "postpone",
+          "manage",
+          "deliver"
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, “handle the visit”은 방문 일정을 맡아 진행하고 응대한다는 뜻이므로 manage가 가장 가깝다. (A)는 물건을 들어 올리는 행위이고, (B)는 일정을 미루는 것이며, (D)는 물건 등을 배달하는 것이므로 이 문맥에 맞지 않는다. handle은 물건을 손으로 다룬다는 의미 외에 업무나 상황을 ‘처리하다, 담당하다’라는 뜻으로도 쓰인다."
+        }
+       ]
+      },
+      {
+       "source": [
+        {
+         "kind": "text",
+         "label": "Questions 150-152 refer to the following notice.",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "text": "BRINDLE COURT OFFICE BUILDING\nParking Maintenance Notice\nPosted: June 10\n\nThe underground parking area will close for floor resurfacing from 6:00 P.M. Friday, June 14, until 6:00 A.M. Monday, June 17. All vehicles must be removed before the closure begins. The entrance ramp will be blocked throughout the work, so vehicles left inside cannot be retrieved until Monday morning.\n\nPermit holders may park without charge in the west surface lot during this period. Display your current building parking permit on the dashboard; no separate application is required. The marked spaces beside the west entrance will remain reserved for drivers with accessibility permits.\n\nEmployees entering the building from the west lot should use the courtyard walkway. The door beside the loading dock will be locked during the project. For assistance, contact the building office at extension 204 before 5:00 P.M. Friday."
+        }
+       ],
+       "items": [
+        {
+         "n": 150,
+         "tag": "독해: 세부 정보",
+         "level": 2,
+         "question": "How can permit holders use the temporary parking area without paying?",
+         "options": [
+          "By leaving their existing permits visible inside their vehicles",
+          "By submitting an application to the building office",
+          "By collecting a temporary pass at the loading dock",
+          "By requesting reimbursement after the maintenance work ends"
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, “Display your current building parking permit on the dashboard”에 따라 기존 허가증을 차량 안에 보이도록 놓으면 된다. (B)는 별도 신청이 필요 없다는 안내와 모순되고, (C)는 임시 출입증 수령 안내가 없으며, (D)는 사후 환급 방식이 아니라 무료 이용이므로 틀리다. dashboard는 자동차의 ‘계기판 부분’을 뜻하며, current permit은 현재 유효한 허가증을 의미한다."
+        },
+        {
+         "n": 151,
+         "tag": "독해: NOT",
+         "level": 2,
+         "question": "What is NOT mentioned about the building's parking maintenance arrangements?",
+         "options": [
+          "The period when underground parking will be unavailable",
+          "An alternative place for permit holders to park",
+          "A walking route from the temporary parking area",
+          "A shuttle service between the parking area and the building"
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, 임시 주차장과 건물 사이를 운행하는 셔틀 서비스는 언급되지 않았다. (A)는 금요일 오후부터 월요일 오전까지의 폐쇄 시간으로, (B)는 “west surface lot”으로, (C)는 “courtyard walkway”로 각각 명시되어 있다. surface lot은 지하 주차장과 구분되는 ‘지상 주차장’을 뜻한다."
+        },
+        {
+         "n": 152,
+         "tag": "독해: 추론",
+         "level": 3,
+         "question": "What is implied about a vehicle left underground on Friday evening?",
+         "options": [
+          "It will be moved to a reserved surface space",
+          "It can be collected by calling the office on Saturday",
+          "It will be inaccessible to its driver over the weekend",
+          "It will require a new parking permit on Monday"
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, 진입 경사로가 작업 내내 막히고 차량을 “cannot be retrieved until Monday morning”이라고 했으므로 주말에는 운전자가 차량을 꺼낼 수 없음을 알 수 있다. (A)는 차량을 옮겨 준다는 근거가 없고, (B)는 월요일까지 회수할 수 없다는 내용과 모순되며, (D)는 새 허가증 발급 요구가 없어 틀리다. retrieve는 두고 온 물건 등을 ‘되찾다, 회수하다’라는 뜻이다."
+        }
+       ]
+      },
+      {
+       "source": [
+        {
+         "kind": "text",
+         "label": "Questions 153-155 refer to the following advertisement.",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "text": "FENNORA PRINT STUDIO\nMake your next event look organized.\n\nOrder 200 or more event programs by September 20 and receive complimentary delivery within eight miles of our studio. Smaller orders are welcome, with local delivery available for $12. Orders outside this area must be collected at the studio.\n\nOur standard package includes full-color printing on recycled paper and one digital proof. Need help preparing your file? Add our layout service for $35. This includes arranging your supplied text and images, but not writing or photography.\n\nPrinting begins only after you approve the proof. Allow three business days from approval for completion; delivery takes one additional business day. For a Friday delivery, approve your proof no later than Monday of the same week, assuming no holidays.\n\nMention code EVENT when ordering to receive 10 percent off printing charges. The discount does not apply to layout or delivery fees."
+        }
+       ],
+       "items": [
+        {
+         "n": 153,
+         "tag": "독해: 세부 정보",
+         "level": 2,
+         "question": "Which order qualifies for delivery at no additional charge?",
+         "options": [
+          "150 programs ordered September 18 for an address four miles away",
+          "250 programs ordered September 22 for an address six miles away",
+          "300 programs ordered September 19 for an address ten miles away",
+          "200 programs ordered September 20 for an address seven miles away"
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, “200 or more”, “by September 20”, “within eight miles”라는 무료 배송 조건 세 가지를 모두 충족한다. (A)는 최소 수량에 미달하고, (B)는 주문 기한을 넘기며, (C)는 배송 가능 거리 밖이므로 틀리다. complimentary는 서비스가 ‘무료로 제공되는’ 것을 뜻하고, by는 해당 날짜를 포함한 마감 기한을 나타낸다."
+        },
+        {
+         "n": 154,
+         "tag": "독해: 추론",
+         "level": 3,
+         "question": "What can be inferred about approving a proof on Tuesday?",
+         "options": [
+          "It makes the order eligible for a printing discount",
+          "It removes the need to pay for layout assistance",
+          "It guarantees that the order will arrive on Friday",
+          "It is too late for Friday delivery under the standard schedule"
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, 금요일 배송을 받으려면 “no later than Monday”에 교정본을 승인해야 하므로 화요일 승인은 표준 일정상 늦다. (A)는 할인 코드 제시가 할인 조건이고, (B)는 승인 시점이 편집 서비스 요금을 없애지 않으며, (C)는 월요일 승인 마감 안내와 모순된다. proof는 인쇄 전 확인하는 ‘교정본’이며, business day는 영업일을 뜻한다."
+        },
+        {
+         "n": 155,
+         "tag": "독해: 세부 정보",
+         "level": 3,
+         "question": "Which expense is reduced when a customer uses code EVENT?",
+         "options": [
+          "The fee for arranging supplied text and images",
+          "The charge for producing printed copies of the programs",
+          "The fee for transporting a small order to a nearby address",
+          "The combined charge for printing, layout assistance, and delivery"
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, “10 percent off printing charges”라고 했으므로 프로그램 인쇄물 제작 요금에 할인이 적용된다. (A)의 편집 서비스 요금과 (C)의 배송료는 할인 대상에서 제외되며, (D)는 이 두 비용까지 모두 할인된다는 뜻이므로 틀리다. “apply to”는 규정이나 혜택 등이 특정 대상에 ‘적용되다’라는 뜻이다."
+        }
+       ]
+      },
+      {
+       "source": [
+        {
+         "kind": "table",
+         "label": "Questions 156-158 refer to the following equipment request form.",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "rows": [
+          [
+           "Field",
+           "Submitted information"
+          ],
+          [
+           "Organization",
+           "Ternwick Design — Internal Equipment Request"
+          ],
+          [
+           "Request number",
+           "ER-318"
+          ],
+          [
+           "Requested by",
+           "Mara Ellis, Training Department"
+          ],
+          [
+           "Event",
+           "New employee orientation, October 16, 9:30 A.M.–12:00 P.M."
+          ],
+          [
+           "Delivery destination",
+           "Conference Room B, second floor"
+          ],
+          [
+           "Requested equipment",
+           "One portable projector and two wireless microphones"
+          ],
+          [
+           "Setup deadline",
+           "October 16, 8:45 A.M.; please finish before participants arrive at 9:00 A.M."
+          ],
+          [
+           "Existing equipment",
+           "A projection screen is installed in the room; no additional screen is needed."
+          ],
+          [
+           "Access instructions",
+           "Collect the room key from reception. Return it immediately after setup so the trainer can collect it."
+          ],
+          [
+           "Collection",
+           "Retrieve the equipment after 1:00 P.M.; the trainer needs time to save files after the session."
+          ],
+          [
+           "Approval status",
+           "Approved by department manager Owen Hale on October 9."
+          ]
+         ]
+        }
+       ],
+       "items": [
+        {
+         "n": 156,
+         "tag": "독해: 세부 정보",
+         "level": 1,
+         "question": "What equipment does Ms. Ellis ask to have delivered?",
+         "options": [
+          "One projection screen and two portable projectors",
+          "Two wireless microphones and one projection screen",
+          "One portable projector and two wireless microphones",
+          "Two portable projectors and one wireless microphone"
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, 요청 장비 항목에 “One portable projector and two wireless microphones”라고 명시되어 있다. (A)는 스크린이 포함되고 프로젝터 수량도 다르며, (B)는 요청하지 않은 스크린이 포함되고 프로젝터가 빠져 있고, (D)는 두 장비의 수량이 뒤바뀌어 틀리다. portable은 ‘휴대용의’, wireless는 ‘무선의’라는 뜻이다."
+        },
+        {
+         "n": 157,
+         "tag": "독해: 세부 정보",
+         "level": 2,
+         "question": "What should the delivery staff do immediately after setting up the equipment?",
+         "options": [
+          "Take the room key directly to the trainer",
+          "Wait in the room until the participants arrive",
+          "Remove the projection screen already in the room",
+          "Bring the room key back to the reception desk"
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, 안내 데스크에서 열쇠를 받은 뒤 “Return it immediately after setup”이라고 했으므로 설치 직후 그곳에 반납해야 한다. (A)는 강사가 나중에 수령하도록 반납하라는 내용과 다르고, (B)는 참석자를 기다리라는 지시가 없으며, (C)는 기존 스크린 철거를 요청하지 않아 틀리다. return은 이 문맥에서 ‘반납하다’를 뜻하며, so는 반납 목적을 설명하는 절을 이끈다."
+        },
+        {
+         "n": 158,
+         "tag": "독해: NOT",
+         "level": 2,
+         "question": "What is NOT mentioned about the arrangements for the orientation?",
+         "options": [
+          "The total number of employees expected to attend",
+          "The time by which equipment setup must be completed",
+          "The reason equipment collection must wait until the afternoon",
+          "The manager who authorized the equipment request"
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, 신입 직원 오리엔테이션이라는 행사 성격은 제시되지만 예상 참석 인원은 언급되지 않았다. (B)는 오전 8시 45분이라는 설치 완료 기한으로, (C)는 강사가 행사 후 파일을 저장할 시간이 필요하다는 설명으로, (D)는 “Approved by department manager Owen Hale”로 확인된다. authorize는 ‘승인하다’라는 뜻으로, 양식의 approve와 의미가 통한다."
+        }
+       ]
+      },
+      {
+       "source": [
+        {
+         "kind": "text",
+         "label": "Questions 159-161 refer to the following article.",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "text": "Briarfield Bulletin\nJune 12\nTown Tool Library to Open Next Month\n\nBriarfield residents will soon be able to borrow household tools instead of buying equipment they rarely use. The town's new tool library opens July 8, with annual membership priced at $25. [1] The main collection will occupy a former ticket office downtown. A smaller branch will open simultaneously inside the recreation center on the eastern edge of town. [2] That branch will stock basic gardening equipment, while larger tools will remain downtown. Members must return borrowed equipment to the location where they collected it. [3] Both sites will initially operate Tuesday through Friday. Project coordinator Nora Bell said Saturday service would begin only after enough volunteers complete safety training. Twelve residents have registered for training, but additional participants are needed. [4]"
+        }
+       ],
+       "items": [
+        {
+         "n": 159,
+         "tag": "독해: 세부 정보",
+         "level": 2,
+         "question": "What must members do when they return borrowed equipment?",
+         "options": [
+          "Take it back to its original lending location",
+          "Leave it at the nearest municipal building",
+          "Arrange an inspection with the project coordinator",
+          "Pay a fee based on the borrowing period"
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, 본문의 \"return borrowed equipment to the location where they collected it\"은 빌린 장소에 반납해야 한다는 뜻이다. (B)는 아무 시립 건물에나 반납할 수 있다는 내용이 아니며, (C)의 담당자 검사 예약과 (D)의 대여 기간별 요금은 언급되지 않았다. collect는 여기서 ‘수령하다’, original lending location은 ‘처음 빌린 장소’를 의미한다."
+        },
+        {
+         "n": 160,
+         "tag": "독해: 문장 삽입",
+         "level": 2,
+         "question": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"The second site will make the service more accessible to people living outside the downtown area.\"",
+         "options": [
+          "[1]",
+          "[2]",
+          "[3]",
+          "[4]"
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, 동쪽 외곽의 작은 분점을 소개한 직후에 \"The second site\"로 그 분점의 접근성 효과를 설명하는 것이 자연스럽다. (A)에서는 아직 두 장소가 소개되지 않았고, (C)는 반납 규칙 뒤이므로 분점 설명의 흐름이 끊기며, (D)는 자원봉사자 교육을 다루는 부분이다. accessible은 ‘접근하거나 이용하기 쉬운’이라는 뜻이며, The second site는 앞서 소개한 분점을 가리킨다."
+        },
+        {
+         "n": 161,
+         "tag": "독해: 추론",
+         "level": 3,
+         "question": "What is suggested about the twelve registered volunteers?",
+         "options": [
+          "They are all employees of the town.",
+          "They have not necessarily completed safety training.",
+          "They will work only at the recreation center.",
+          "They have already begun Saturday service."
+         ],
+         "a": 1,
+         "e": "(B)가 정답입니다. 기사는 열두 명이 훈련에 ‘등록’했을 뿐이며 토요일 운영은 충분한 자원봉사자가 안전 교육을 ‘마친 후’에야 시작한다고 하므로, 등록자가 모두 교육을 이수했다고는 볼 수 없습니다. (A) 직원이라는 언급이 없고, (C) 근무지는 정해지지 않았으며, (D) 토요일 운영은 아직 시작되지 않았습니다. registered와 completed의 차이를 구분하는 추론 문제입니다."
+        }
+       ]
+      },
+      {
+       "source": [
+        {
+         "kind": "text",
+         "label": "Questions 162-164 refer to the following text-message chain.",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "text": "Office Operations Chat — August 19\n\nOwen Price [10:35 A.M.]: The driver has arrived with twelve cartons of workshop materials. Can we get them upstairs before the client presentations begin?\nMara Lee [10:37 A.M.]: The service elevator is available to us for one trip at 10:50. After that, maintenance will close it until noon.\nFelix Grant [10:39 A.M.]: I have a cart, but it safely holds only six cartons.\nMara Lee [10:42 A.M.]: That cart will need a twin.\nTessa Cole [10:43 A.M.]: I'll borrow another from the mailroom and meet Felix at the loading entrance.\nOwen Price [10:44 A.M.]: The cartons were labeled for Room 204, but that room is occupied. Please take everything to Room 206 instead.\nFelix Grant [10:45 A.M.]: Understood. I'll update the labels before we load the elevator."
+        }
+       ],
+       "items": [
+        {
+         "n": 162,
+         "tag": "독해: 목적",
+         "level": 2,
+         "question": "What is the main purpose of the colleagues' messages?",
+         "options": [
+          "To postpone a workshop because materials are missing",
+          "To arrange repairs for a damaged delivery cart",
+          "To coordinate moving a shipment within an office building",
+          "To reserve presentation rooms for visiting clients"
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, 도착한 열두 상자를 위층으로 옮기기 위해 엘리베이터 이용 시간, 운반 카트, 최종 목적지를 조율하고 있다. (A)의 워크숍 연기와 (B)의 카트 수리는 언급되지 않았고, (D)의 발표실 예약은 대화의 목적이 아니다. shipment는 ‘배송된 물품’, coordinate는 여러 사람의 작업을 ‘조율하다’라는 뜻이다."
+        },
+        {
+         "n": 163,
+         "tag": "독해: 화자 의도",
+         "level": 3,
+         "question": "At 10:42 A.M., what does Ms. Lee most likely mean when she writes, \"That cart will need a twin.\"?",
+         "options": [
+          "The existing cart should be replaced with a larger model.",
+          "Two employees should accompany the driver on the delivery.",
+          "Another cart is needed to move all the cartons together.",
+          "The shipment should be divided between two different rooms."
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, 엘리베이터를 한 번만 이용할 수 있는데 카트 하나에는 여섯 상자만 실을 수 있으므로 추가 카트가 필요하다는 뜻이다. (A)는 기존 카트를 교체하라는 의미가 아니고, (B)는 운전기사와 동행할 인원에 관한 말이 아니며, (D)는 상자를 두 방으로 나누라는 지시가 아니다. twin은 본래 ‘쌍둥이’이지만 여기서는 같은 역할을 할 카트 하나를 더 가리키는 비유이다."
+        },
+        {
+         "n": 164,
+         "tag": "독해: 세부 정보",
+         "level": 3,
+         "question": "Where should the cartons be taken after leaving the loading entrance?",
+         "options": [
+          "To Room 206",
+          "To Room 204",
+          "To the mailroom",
+          "To the maintenance office"
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, Owen의 최종 지시인 \"take everything to Room 206 instead\"에 따라 모든 상자의 목적지는 206호이다. (B)는 상자에 표시된 원래 목적지이지만 사용 중이라 변경되었고, (C)는 추가 카트를 빌릴 장소이며, (D)는 배송 목적지로 언급되지 않았다. instead는 앞서 정한 장소나 방법을 ‘대신하여’ 변경한다는 의미이다."
+        }
+       ]
+      },
+      {
+       "source": [
+        {
+         "kind": "text",
+         "label": "Questions 165-167 refer to the following letter.",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "text": "Larkhaven Adult Learning Center\nSeptember 23\n\nDear Ms. Voss,\n\nThis letter confirms the classroom change for your evening drawing course beginning October 6. Your class will meet in Studio 3 of the renovated arts building. Please use the west entrance. [1] Classes will continue on Mondays from 6:30 to 8:00 P.M., with Elena Marsh as your instructor. [2] The move provides additional workspace for the larger drawing boards introduced this term. Your course fee includes use of these boards, so you do not need to purchase one. [3] Please bring your usual pencils and sketchbook to the first session in the new studio. If you have questions, contact the registration office at extension 214. [4]\n\nSincerely,\nDorian Vale\nProgram Administrator"
+        }
+       ],
+       "items": [
+        {
+         "n": 165,
+         "tag": "독해: 목적",
+         "level": 1,
+         "question": "Why did the learning center send this letter to Ms. Voss?",
+         "options": [
+          "To confirm a new location for her drawing class",
+          "To request payment for additional art equipment",
+          "To announce a replacement for her current instructor",
+          "To invite her to enroll in an evening course"
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, 첫 문장의 \"confirms the classroom change\"는 수업 장소 변경을 확인해 주려는 편지의 목적을 명시한다. (B)는 도구 사용료가 수강료에 포함되어 있다는 내용과 맞지 않고, (C)는 강사 교체 공지가 아니며, (D)는 이미 수강 중인 사람에게 보내는 장소 안내이다. confirm은 ‘확인해 주다’, classroom change는 ‘강의실 변경’을 뜻한다."
+        },
+        {
+         "n": 166,
+         "tag": "독해: 세부 정보",
+         "level": 2,
+         "question": "What does the letter indicate about the larger drawing boards?",
+         "options": [
+          "Students must collect them from the registration office.",
+          "Students may use them without paying an additional charge.",
+          "They are available only during the first class session.",
+          "They must be purchased before classes begin in October."
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, \"Your course fee includes use of these boards\"에 따라 큰 제도판은 추가 비용 없이 사용할 수 있다. (A)의 등록 사무실 수령과 (C)의 첫 수업 한정 사용은 언급되지 않았고, (D)는 구매할 필요가 없다는 안내와 반대이다. include는 ‘포함하다’이며, do not need to는 의무나 필요가 없음을 나타낸다."
+        },
+        {
+         "n": 167,
+         "tag": "독해: 문장 삽입",
+         "level": 2,
+         "question": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"This entrance is directly beside the outdoor bicycle racks.\"",
+         "options": [
+          "[1]",
+          "[2]",
+          "[3]",
+          "[4]"
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, \"Please use the west entrance\" 바로 뒤에서 This entrance로 서쪽 출입구의 위치를 구체적으로 설명하는 흐름이 자연스럽다. (B)는 수업 시간과 강사 안내 뒤이고, (C)는 제도판 비용 안내 뒤이며, (D)는 문의처 안내 뒤이므로 출입구 설명과의 연결이 약해진다. This entrance는 앞 문장의 west entrance를 가리키며, directly beside는 ‘바로 옆에’라는 뜻이다."
+        }
+       ]
+      },
+      {
+       "source": [
+        {
+         "kind": "table",
+         "label": "Questions 168-169 refer to the following product comparison.",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "rows": [
+          [
+           "Model",
+           "Sheet capacity",
+           "Continuous operation",
+           "Bin capacity",
+           "Price"
+          ],
+          [
+           "Sparrow",
+           "6 sheets",
+           "3 minutes",
+           "10 liters",
+           "$79"
+          ],
+          [
+           "Finch",
+           "10 sheets",
+           "8 minutes",
+           "15 liters",
+           "$129"
+          ],
+          [
+           "Heron",
+           "12 sheets",
+           "15 minutes",
+           "20 liters",
+           "$169"
+          ],
+          [
+           "Falcon",
+           "16 sheets",
+           "20 minutes",
+           "25 liters",
+           "$219"
+          ]
+         ],
+         "text": "Vellin Office Supply — Desktop Shredder Guide\nPrices valid November 1–30\n\nAll models include a removable waste bin and a one-year warranty. Sheet capacity refers to standard office paper fed at one time. For shared offices, select a model that can handle your usual batch size without splitting it. Delivery is free for individual shredders priced at $150 or more; otherwise, a $12 delivery charge applies to each shredder. The prices below exclude delivery and tax."
+        }
+       ],
+       "items": [
+        {
+         "n": 168,
+         "tag": "독해: 세부 정보",
+         "level": 2,
+         "question": "Which is the least expensive model suitable for shredding twelve sheets in one batch?",
+         "options": [
+          "Sparrow",
+          "Finch",
+          "Heron",
+          "Falcon"
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, Heron은 한 번에 열두 장을 처리할 수 있고 해당 조건을 충족하는 제품 중 가격이 가장 낮다. (A)는 여섯 장, (B)는 열 장까지만 처리하므로 조건에 미달하며, (D)는 조건을 충족하지만 더 비싸다. sheet capacity는 ‘한 번에 처리할 수 있는 종이 매수’, in one batch는 ‘한 번에 묶어서’를 의미한다."
+        },
+        {
+         "n": 169,
+         "tag": "독해: 세부 정보",
+         "level": 2,
+         "question": "How much will one Finch shredder cost including delivery, before tax?",
+         "options": [
+          "$129",
+          "$141",
+          "$150",
+          "$169"
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, Finch의 가격 $129는 무료 배송 기준인 $150 미만이므로 배송비 $12를 더한 $141를 지불해야 한다. (A)는 배송비를 제외한 제품 가격이고, (C)는 무료 배송 기준 금액이며, (D)는 Heron의 제품 가격이다. otherwise는 ‘그렇지 않으면’이라는 뜻으로 무료 배송 조건을 충족하지 않을 때의 요금을 연결한다."
+        }
+       ]
+      },
+      {
+       "source": [
+        {
+         "kind": "text",
+         "label": "Questions 170-171 refer to the following memo.",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "text": "MEMORANDUM\nTo: All field consultants\nFrom: Nora Bell, Finance Manager\nDate: September 8\nSubject: Revised lodging reimbursement policy\n\nBeginning October 1, employees must reserve business-trip accommodations through the company booking portal. Reservations made before that date remain subject to the previous rules, even if the trip occurs later.\n\nThe nightly reimbursement limit will increase from USD 150 to USD 175, excluding taxes. Employees attending events at designated conference hotels may exceed this limit with written approval from their department manager before booking. Without that approval, employees must absorb any amount above the limit themselves.\n\nPlease upload an itemized hotel receipt within five business days after returning. The portal confirmation alone is insufficient because it does not show the final charges. Finance will offer a brief demonstration of the revised submission process on September 24."
+        }
+       ],
+       "items": [
+        {
+         "n": 170,
+         "tag": "독해: 목적",
+         "level": 2,
+         "question": "What is the main purpose of the memo?",
+         "options": [
+          "To explain changes to requirements for reimbursing business lodging",
+          "To announce a reduction in the number of permitted business trips",
+          "To request employee feedback on several conference hotels",
+          "To introduce a new deadline for obtaining travel assignments"
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, 메모는 숙박 예약 경로, 환급 한도, 사전 승인 및 영수증 제출 요건의 변경을 안내한다. (B)의 출장 횟수 축소, (C)의 호텔 평가 요청, (D)의 출장 업무 배정 기한은 언급되지 않는다. 'reimbursement'는 비용 환급을 뜻하며, 'remain subject to the previous rules'는 기존 규정의 적용을 계속 받는다는 의미이다."
+        },
+        {
+         "n": 171,
+         "tag": "독해: 어휘",
+         "level": 3,
+         "question": "The word \"absorb\" in the memo is closest in meaning to",
+         "options": [
+          "Estimate",
+          "Reduce",
+          "Bear",
+          "Distribute"
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, 'employees must absorb any amount above the limit themselves'는 직원이 한도 초과 금액을 직접 부담해야 한다는 뜻이다. (A)는 추산하다, (B)는 줄이다, (D)는 분배하다라는 뜻으로 비용 부담 주체를 설명하는 문맥에 맞지 않는다. 'absorb'는 여기서 물리적으로 흡수한다는 뜻이 아니라 비용을 떠맡는다는 비유적 의미로 쓰였다."
+        }
+       ]
+      },
+      {
+       "source": [
+        {
+         "kind": "table",
+         "label": "Questions 172-173 refer to the following training schedule.",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "rows": [
+          [
+           "Time",
+           "Session",
+           "Location",
+           "Leader"
+          ],
+          [
+           "9:00–10:15 A.M.",
+           "Setting Clear Team Goals",
+           "Room 201",
+           "Mara Voss"
+          ],
+          [
+           "10:30–11:45 A.M.",
+           "Handling Difficult Conversations",
+           "Room 204",
+           "Ellis Dane"
+          ],
+          [
+           "11:45 A.M.–12:45 P.M.",
+           "Lunch",
+           "Courtyard",
+           "Event staff"
+          ],
+          [
+           "12:45–2:15 P.M.",
+           "Building Staff Schedules: Practical Workshop",
+           "Computer Lab",
+           "Tessa Wren"
+          ],
+          [
+           "2:30–3:00 P.M.",
+           "Questions and Closing Remarks",
+           "Room 201",
+           "Mara Voss"
+          ]
+         ],
+         "text": "Brindle Office Services — New Supervisor Training\nNovember 12 | Westhaven Learning Center\n\nCheck in at the lobby desk before your first session to collect a name badge and workbook. All sessions below are included in registration. Lunch is provided in the courtyard; please report dietary requirements by November 5. Bring a laptop for the afternoon workshop. Attendance certificates will be emailed the next business day."
+        }
+       ],
+       "items": [
+        {
+         "n": 172,
+         "tag": "독해: 세부 정보",
+         "level": 1,
+         "question": "Where will participants practice organizing their employees' working hours?",
+         "options": [
+          "At the lobby desk",
+          "In Room 204",
+          "In the courtyard",
+          "In the computer lab"
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, 직원 근무 시간 편성을 연습하는 'Building Staff Schedules: Practical Workshop'의 장소는 컴퓨터실이다. (A)는 등록 확인 장소, (B)는 어려운 대화에 대처하는 교육 장소, (C)는 점심 식사 장소이다. 'organizing their employees’ working hours'는 'building staff schedules'를 풀어 쓴 표현이다."
+        },
+        {
+         "n": 173,
+         "tag": "독해: NOT",
+         "level": 2,
+         "question": "What is NOT true about the supervisor training event?",
+         "options": [
+          "Every instructional session takes place in the same room.",
+          "Participants need to bring a computer for an afternoon session.",
+          "Participants receive their workbooks when they check in.",
+          "Certificates are sent electronically after the event."
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, 교육은 Room 201, Room 204 및 Computer Lab에서 진행되므로 모든 교육이 같은 방에서 열린다는 설명은 사실과 다르다. (B)는 오후 워크숍용 노트북 지참 안내, (C)는 등록 시 교재 수령 안내, (D)는 다음 영업일에 수료증을 이메일로 보낸다는 안내와 일치한다. 'take place'는 개최되다라는 뜻이며, 'the next business day'는 다음 영업일을 의미한다."
+        }
+       ]
+      },
+      {
+       "source": [
+        {
+         "kind": "text",
+         "label": "Questions 174-175 refer to the following online chat.",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "text": "Caverton Design — IT Support Chat\nApril 16\n\nHana Lee [10:38 A.M.]: The shared folder won't open, and I need the proposal charts for our client presentation at eleven.\nOwen Pike [10:39 A.M.]: I'm restarting the file server. Access should return by 11:15. Please don't try reconnecting until I post an update.\nMilo Reed [10:41 A.M.]: The client just requested a later start. I've moved the presentation to noon and sent everyone a revised invitation.\nHana Lee [10:42 A.M.]: That buys us time. Owen, please message me when the folder is available.\nOwen Pike [10:43 A.M.]: Certainly. After my update, close the folder window and open it again. You won't need to restart your computer.\nHana Lee [10:44 A.M.]: Understood. I'll review my speaking notes while I wait."
+        }
+       ],
+       "items": [
+        {
+         "n": 174,
+         "tag": "독해: 화자 의도",
+         "level": 2,
+         "question": "At 10:42 A.M., what does Ms. Lee most likely mean when she writes, \"That buys us time\"?",
+         "options": [
+          "The team can purchase faster technical support.",
+          "The later meeting allows more time for access to be restored.",
+          "The client has approved additional payment for the project.",
+          "The server repair must be completed earlier than expected."
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, 발표가 정오로 연기되어 예상 서버 복구 시각인 오전 11시 15분까지 기다릴 여유가 생겼다는 뜻이다. (A)의 유료 기술 지원 구매와 (C)의 추가 대금 승인은 언급되지 않았고, (D)의 수리 완료 시각을 앞당겨야 한다는 해석은 일정 연기로 여유가 생긴 상황과 맞지 않는다. 'buy time'은 돈으로 시간을 산다는 뜻이 아니라 필요한 시간을 확보한다는 관용 표현이다."
+        },
+        {
+         "n": 175,
+         "tag": "독해: 세부 정보",
+         "level": 2,
+         "question": "What should Ms. Lee do after receiving Mr. Pike's update?",
+         "options": [
+          "Restart her computer before checking the shared files",
+          "Send the client another invitation with an earlier starting time",
+          "Close and reopen the window displaying the shared folder",
+          "Upload her speaking notes to a different file server"
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, Pike는 'After my update, close the folder window and open it again'이라고 안내한다. (A)는 컴퓨터를 재시작할 필요가 없다는 설명과 반대이고, (B)의 더 이른 시각으로 초대장 재발송과 (D)의 다른 서버에 발표 노트 업로드는 요청되지 않았다. 'after'는 작업 순서를 나타내므로 복구 안내를 받은 뒤 폴더 창을 닫았다가 다시 열어야 한다."
+        }
+       ]
+      },
+      {
+       "source": [
+        {
+         "kind": "text",
+         "label": "Email",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "text": "To: Reservations, Bellmere Community Center\nFrom: Lena Morven\nDate: October 6\nSubject: Cedar Hall availability\n\nHello,\n\nI read your room rental notice and would like to reserve Cedar Hall on November 12 from 1:00 to 4:00 P.M. Our organization, Meadowpath Volunteers, expects 32 participants for a training workshop. Our office meeting room seats only 20 people, so holding this session there would be difficult.\n\nWe will need a projector throughout the booking. The three hours requested include our setup and cleanup time. We plan to serve bottled water and packaged snacks, but we will not sell anything. Could you confirm availability and send the payment instructions? We have not yet submitted a reservation form.\n\nThank you,\nLena Morven",
+         "caption": "Questions 176-180 refer to the following email and notice."
+        },
+        {
+         "kind": "text",
+         "label": "Notice",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "text": "BELLMERE COMMUNITY CENTER\nRoom Rental Information\n\nCedar Hall accommodates up to 40 people and costs $70 per hour. Maple Hall accommodates up to 80 people and costs $110 per hour. Both rooms include tables, chairs, and wireless Internet access. Rental periods must include all setup and cleanup activities.\n\nA projector is available for an additional flat charge of $40 per booking. Renters may bring nonalcoholic drinks and packaged snacks. Food preparation, open flames, and merchandise sales are prohibited. Freestanding signs are permitted inside the rented room.\n\nReservations become final only after the center receives a completed reservation form and full payment. Payment instructions are provided after staff members check room availability. Requests should be submitted at least ten days before an event."
+        }
+       ],
+       "items": [
+        {
+         "n": 176,
+         "tag": "독해: 목적",
+         "level": 2,
+         "question": "What is the main purpose of Ms. Morven's email?",
+         "options": [
+          "To request a refund for a canceled workshop",
+          "To report a problem with presentation equipment",
+          "To suggest changes to the center's rental rules",
+          "To inquire about reserving a room for a workshop"
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, 이메일에서 Cedar Hall의 이용 가능 여부와 결제 안내를 요청하고 있다. (A)는 취소나 환불 요청이 없고, (B)는 장비 고장 보고가 아니며, (C)는 이용 규칙의 변경을 제안하지 않아 틀리다. reserve는 ‘예약하다’, confirm availability는 ‘이용 가능 여부를 확인하다’라는 뜻이다."
+        },
+        {
+         "n": 177,
+         "tag": "독해: 세부 정보",
+         "level": 2,
+         "question": "According to the notice, when does a reservation become final?",
+         "options": [
+          "When a renter first asks about room availability",
+          "When the center receives the form and full payment",
+          "When the center sends its payment instructions",
+          "When a renter arrives to set up the room"
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, 공지에는 작성된 예약 양식과 전액 결제를 모두 받아야 예약이 확정된다고 명시되어 있다. (A)의 최초 문의, (C)의 결제 안내 발송, (D)의 행사 당일 도착은 예약 확정 조건이 아니다. only after는 ‘오직 ~한 후에야’라는 뜻으로 필수 선행 조건을 나타낸다."
+        },
+        {
+         "n": 178,
+         "tag": "독해: 교차 참조",
+         "level": 3,
+         "question": "What would the rental and equipment charges for Ms. Morven's requested booking total?",
+         "options": [
+          "$210",
+          "$280",
+          "$370",
+          "$250"
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, 이메일에서 요청한 Cedar Hall의 세 시간 이용료는 공지의 시간당 $70을 적용하면 $210이고, 프로젝터의 예약당 정액 요금 $40을 더하면 $250이다. (A)는 장비 요금을 빠뜨렸고, (B)는 요청한 시간과 요금으로 계산되지 않으며, (C)는 Maple Hall의 세 시간 요금에 장비 요금을 더한 금액이다. flat charge는 사용 시간에 따라 달라지지 않는 ‘정액 요금’을 뜻한다."
+        },
+        {
+         "n": 179,
+         "tag": "독해: NOT",
+         "level": 2,
+         "question": "What is NOT permitted under the center's room rental rules?",
+         "options": [
+          "Lighting candles during an event",
+          "Serving bottled water to participants",
+          "Displaying a freestanding sign inside the room",
+          "Providing packaged snacks for guests"
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, 공지에서 불꽃 사용을 금지하므로 촛불을 켜는 행위는 허용되지 않는다. (B)는 허용된 무알코올 음료 제공에 해당하고, (C)의 독립형 표지판과 (D)의 포장 간식도 명시적으로 허용되어 있다. open flames는 촛불처럼 외부에 노출된 불꽃을 뜻한다."
+        },
+        {
+         "n": 180,
+         "tag": "독해: 추론",
+         "level": 3,
+         "question": "What is suggested about Meadowpath Volunteers' usual meeting space?",
+         "options": [
+          "It cannot seat everyone expected at the workshop.",
+          "It lacks access to a wireless Internet connection.",
+          "It is undergoing repairs during the workshop.",
+          "It prohibits participants from bringing packaged snacks."
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, 사무실 회의실은 20명만 수용하지만 이번 워크숍에는 32명이 참석할 예정이므로 모두 앉을 공간이 부족하다. (B)의 인터넷 연결 여부, (C)의 보수 공사, (D)의 간식 반입 금지는 이메일에 근거가 없다. seat는 동사로 ‘~명이 앉을 자리를 제공하다’라는 뜻이다."
+        }
+       ]
+      },
+      {
+       "source": [
+        {
+         "kind": "text",
+         "label": "Advertisement",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "text": "FENWICK OFFICE FURNISHINGS\nNovember Workspace Offer\n\nEquip your office with practical furniture from our current collection. The Alder desk features a durable surface, two storage drawers, and adjustable feet. Its regular price is $240, but orders containing four or more Alder desks receive a reduced price of $210 per desk. This quantity discount applies only to orders placed from November 1 through November 15.\n\nThe Linden visitor chair costs $85 each and is available in gray or navy. Chair prices remain the same regardless of quantity.\n\nFor deliveries within Norvale, the standard $60 delivery fee is waived when the merchandise subtotal is at least $1,000 after discounts. Customers may request a delivery date, although our scheduling team must confirm it. Assembly is not included; an optional assembly service can be quoted separately.\n\nAll listed prices include applicable taxes. Submit a completed order form to receive a final invoice before payment.",
+         "caption": "Questions 181-185 refer to the following advertisement and completed order form."
+        },
+        {
+         "kind": "table",
+         "label": "Completed Order Form",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "rows": [
+          [
+           "Field",
+           "Details"
+          ],
+          [
+           "Customer",
+           "Mira Tellen, Brookfen Design"
+          ],
+          [
+           "Order date",
+           "November 8"
+          ],
+          [
+           "Delivery address",
+           "42 Wren Lane, Norvale"
+          ],
+          [
+           "Preferred delivery date",
+           "November 18"
+          ],
+          [
+           "Alder desks",
+           "4 × $240 = $960"
+          ],
+          [
+           "Linden visitor chairs, navy",
+           "6 × $85 = $510"
+          ],
+          [
+           "Merchandise subtotal",
+           "$1,470"
+          ],
+          [
+           "Delivery fee",
+           "$0"
+          ],
+          [
+           "Total",
+           "$1,470"
+          ],
+          [
+           "Assembly service",
+           "Not requested"
+          ],
+          [
+           "Customer note",
+           "Please check the November offer and correct any pricing errors before issuing the invoice."
+          ]
+         ]
+        }
+       ],
+       "items": [
+        {
+         "n": 181,
+         "tag": "독해: 세부 정보",
+         "level": 2,
+         "question": "According to the advertisement, which orders qualify for free delivery within Norvale?",
+         "options": [
+          "Orders containing at least six visitor chairs",
+          "Orders requesting the optional furniture assembly service",
+          "Orders with merchandise subtotals of at least $1,000 after discounts",
+          "Orders requesting delivery before the fifteenth of November"
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, 광고는 할인 적용 후 상품 소계가 $1,000 이상인 Norvale 지역 주문에 배송비를 면제한다고 설명한다. (A)의 의자 수량, (B)의 조립 서비스 신청, (D)의 배송 희망일은 무료 배송의 조건이 아니다. subtotal은 ‘소계’이며, after discounts는 할인 적용 이후의 금액을 기준으로 한다는 뜻이다."
+        },
+        {
+         "n": 182,
+         "tag": "독해: 교차 참조",
+         "level": 2,
+         "question": "Which unit price on Ms. Tellen's form should be corrected under the advertised offer?",
+         "options": [
+          "The price of each Alder desk",
+          "The price of each navy Linden chair",
+          "The charge for local delivery",
+          "The charge for optional assembly"
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, 주문일이 할인 기간에 해당하는 11월 8일이고 Alder 책상을 네 개 주문했으므로 개당 $240 대신 $210을 적용해야 한다. (B)의 의자 가격 $85는 광고와 일치하고, (C)의 무료 배송도 조건에 맞으며, (D)는 신청하지 않은 서비스라 청구된 요금이 없다. four or more는 ‘네 개 이상’을 뜻해 네 개를 주문한 경우도 포함한다."
+        },
+        {
+         "n": 183,
+         "tag": "독해: 교차 참조",
+         "level": 3,
+         "question": "What should Ms. Tellen's total be after the advertised discount is applied?",
+         "options": [
+          "$1,410",
+          "$1,470",
+          "$1,350",
+          "$1,290"
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, 할인된 책상 네 개의 금액 $840과 의자 여섯 개의 금액 $510을 합하면 $1,350이고 무료 배송 조건도 유지된다. (A)는 면제되는 배송비 $60을 더한 금액이고, (B)는 책상 할인을 반영하지 않았으며, (D)는 계산된 상품 합계에서 $60을 추가로 뺀 금액이다. 배송비가 waived된다는 것은 해당 요금을 청구하지 않는다는 뜻이지 상품 가격에서 그 금액을 빼 준다는 뜻은 아니다."
+        },
+        {
+         "n": 184,
+         "tag": "독해: 세부 정보",
+         "level": 2,
+         "question": "Which delivery date did Ms. Tellen request on her order form?",
+         "options": [
+          "November 18",
+          "November 8",
+          "November 15",
+          "November 1"
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, 주문서의 배송 희망일 항목에 November 18이 기재되어 있다. (B)는 주문일이고, (C)는 광고의 할인 종료일이며, (D)는 할인 시작일이다. preferred delivery date는 확정된 배송일이 아니라 고객이 희망하는 배송일을 뜻한다."
+        },
+        {
+         "n": 185,
+         "tag": "독해: 어휘",
+         "level": 3,
+         "question": "The word \"waived\" in the advertisement is closest in meaning to",
+         "options": [
+          "postponed",
+          "canceled",
+          "itemized",
+          "increased"
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, 일정 금액 이상 주문하면 배송비를 부과하지 않는다는 문맥이므로 canceled가 가장 가깝다. (A)는 ‘연기된’, (C)는 ‘항목별로 기재된’, (D)는 ‘인상된’이라는 뜻이므로 요금 면제를 나타내지 못한다. waive a fee는 ‘수수료나 요금을 면제하다’라는 표현이다."
+        }
+       ]
+      },
+      {
+       "source": [
+        {
+         "kind": "text",
+         "label": "Email",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "text": "To: Department Coordinators\nFrom: Celia Voss, Event Planner\nDate: May 6\nSubject: Final preparations for the Operations Forum\n\nThe Operations Forum will take place at the Bellwick Conference Center on May 14. Please review the schedule below and share it with your department's participants. [1] Send me your department's total attendance figure by Thursday afternoon. [2] Our caterer will use that number to prepare individual lunches. Participants arranging shared transportation should contact their department coordinator directly. [3]\n\nThe center will provide notebooks, but participants should bring their own laptops for the practical sessions. Printed schedules will be available at registration. [4] Any subsequent changes will appear on the information board beside the registration desk. Thank you for helping us complete the arrangements.",
+         "caption": "Questions 186-190 refer to the following email and schedule and memo."
+        },
+        {
+         "kind": "table",
+         "label": "Schedule",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "rows": [
+          [
+           "Time",
+           "Activity",
+           "Presenter or Host",
+           "Location"
+          ],
+          [
+           "9:00–9:30 A.M.",
+           "Registration and refreshments",
+           "Celia Voss",
+           "Main Lobby"
+          ],
+          [
+           "9:30–10:45 A.M.",
+           "Opening discussion",
+           "Darren Pell",
+           "Cedar Room"
+          ],
+          [
+           "11:00 A.M.–noon",
+           "Budget workshop",
+           "Lena Merton",
+           "Cedar Room"
+          ],
+          [
+           "Noon–1:00 P.M.",
+           "Lunch",
+           "Conference catering staff",
+           "Garden Hall"
+          ],
+          [
+           "1:30–2:30 P.M.",
+           "Supplier evaluation",
+           "Tomas Reed",
+           "Maple Room"
+          ]
+         ]
+        },
+        {
+         "kind": "text",
+         "label": "Memo",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "text": "Date: May 13\nTo: Forum Participants\nSubject: Budget workshop revision\n\nBecause replacement projection equipment will not arrive until 1:00 P.M., the budget workshop will now begin at 1:30 P.M. in the Birch Room. Its presenter and one-hour duration remain unchanged. The supplier evaluation session will proceed as scheduled. Participants wishing to receive materials from both concurrent sessions may request electronic copies at registration. All other arrangements, including lunch, remain unchanged."
+        }
+       ],
+       "items": [
+        {
+         "n": 186,
+         "tag": "독해: 목적",
+         "level": 2,
+         "question": "Why did Celia Voss send the email to department coordinators?",
+         "options": [
+          "To request proposals for a new conference venue",
+          "To coordinate final preparations for an upcoming event",
+          "To announce the cancellation of several practical sessions",
+          "To invite applications for an event planning position"
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, 이메일은 일정 공유와 참석 인원 제출 등 행사 준비에 필요한 협조를 요청한다. (A)는 장소 제안 요청이 없고, (C)는 세션 취소를 알리지 않으며, (D)는 채용과 관련이 없다. final preparations는 ‘최종 준비’를 뜻하며 이메일의 여러 요청을 포괄한다."
+        },
+        {
+         "n": 187,
+         "tag": "독해: 세부 정보",
+         "level": 2,
+         "question": "According to the schedule, where will participants have lunch?",
+         "options": [
+          "In the Main Lobby",
+          "In the Cedar Room",
+          "In the Maple Room",
+          "In the Garden Hall"
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, 일정표의 점심 식사 행에 장소가 Garden Hall로 제시되어 있다. (A)는 등록 장소이고, (B)는 개회 토론과 원래 예산 워크숍 장소이며, (C)는 공급업체 평가 세션 장소이다. 일정표에서는 활동이 있는 행과 Location 열을 연결해 읽어야 한다."
+        },
+        {
+         "n": 188,
+         "tag": "독해: 교차 참조",
+         "level": 3,
+         "question": "Where and when will Lena Merton lead her session under the revised arrangements?",
+         "options": [
+          "In the Cedar Room at 11:00 A.M.",
+          "In the Birch Room at 1:30 P.M.",
+          "In the Maple Room at 1:30 P.M.",
+          "In the Birch Room at 1:00 P.M."
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, 일정표에서 Lena Merton이 예산 워크숍 발표자임을 확인하고 메모의 변경 시간과 장소를 연결해야 한다. (A)는 변경 전 일정이고, (C)는 공급업체 평가 장소이며, (D)는 장비 도착 시간을 세션 시작 시간으로 잘못 해석한 것이다. remain unchanged는 ‘변경되지 않다’라는 뜻으로 발표자는 그대로임을 나타낸다."
+        },
+        {
+         "n": 189,
+         "tag": "독해: 세부 정보",
+         "level": 2,
+         "question": "According to the memo, how can participants obtain materials from both afternoon sessions?",
+         "options": [
+          "By contacting the caterer before lunch",
+          "By collecting printed copies in Garden Hall",
+          "By requesting electronic copies at registration",
+          "By attending a second workshop the following morning"
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, 메모는 동시에 열리는 두 세션의 자료를 원하는 참가자가 등록 데스크에서 전자 사본을 요청할 수 있다고 안내한다. (A)의 급식 담당자 문의, (B)의 식당에서 인쇄물 수령, (D)의 다음 날 워크숍 참석은 제시되지 않았다. concurrent는 ‘동시에 진행되는’을 뜻한다."
+        },
+        {
+         "n": 190,
+         "tag": "독해: 문장 삽입",
+         "level": 3,
+         "question": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong?\n\"That total should include your department's presenters.\"",
+         "options": [
+          "[1]",
+          "[2]",
+          "[3]",
+          "[4]"
+         ],
+         "a": 1,
+         "e": "정답은 (B) [2]입니다. 총참석 인원을 보내 달라는 문장 바로 뒤에 ‘That total’로 받아 발표자를 포함하라고 보충하고, 다음 문장의 ‘that number’가 이어집니다. [1]은 일정표 공유 요청 뒤라 ‘total’이 아직 나오지 않았고, [3]·[4]는 교통·인쇄 일정 이야기라 어울리지 않습니다."
+        }
+       ]
+      },
+      {
+       "source": [
+        {
+         "kind": "text",
+         "label": "Article",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "text": "Riverside Gazette — June 3\nNew Activities Join the Willowbank Festival\n\nThe annual Willowbank Festival will return to Foundry Park on June 15, offering local food, acoustic music, and activities focused on reducing household waste. Admission is free, although food vendors will charge for their products.\n\nThis year's addition is a repair tent, where visitors can bring small household items for assessment by experienced volunteers. All advance appointments were reserved within two days. Festival director Mira Fenwick said the tent is a trial, and organizers will review demand before deciding whether to offer more appointments next year. The festival opens to visitors at 10:00 A.M. and closes at 5:00 P.M.",
+         "caption": "Questions 191-195 refer to the following article and online chat and notice."
+        },
+        {
+         "kind": "text",
+         "label": "Online Chat",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "text": "Mira [3:10 P.M.]: The repair team now has twelve people on its waiting list. Please direct further inquiries to me.\nOmar [3:12 P.M.]: Understood. I'll be helping unload tables and toolboxes on festival morning. Should our van use the east gate?\nMira [3:14 P.M.]: Yes. Let's keep that space clear. The van needs room to turn beside the gate.\nJessa [3:16 P.M.]: I'll move the welcome banner to the south entrance, where visitors will arrive.\nMira [3:18 P.M.]: Thanks. Everyone should follow tomorrow's volunteer notice for check-in instructions."
+        },
+        {
+         "kind": "text",
+         "label": "Notice",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "text": "VOLUNTEER CHECK-IN — JUNE 15\n\nVolunteers unloading furniture or equipment must report to the logistics desk at 8:00 A.M. to collect amber badges. Volunteers greeting visitors should collect blue badges there at 9:15 A.M.\n\nPersonal vehicles must be parked in the west lot. The east gate is reserved for delivery access until 9:30 A.M. Please wear closed-toe shoes and bring a refillable water bottle. Lunch vouchers will be distributed during check-in."
+        }
+       ],
+       "items": [
+        {
+         "n": 191,
+         "tag": "독해: 목적",
+         "level": 2,
+         "question": "What is the main purpose of the newspaper article?",
+         "options": [
+          "To recruit paid employees for a repair business",
+          "To explain changes to the park's parking fees",
+          "To report the results of last year's festival",
+          "To preview a festival and highlight a new activity"
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, 기사는 앞으로 열릴 축제의 기본 정보를 소개하고 새로 추가된 수리 부스를 강조한다. (A)는 유급 직원 모집이 아니고, (B)는 주차 요금 변경을 다루지 않으며, (C)는 지난해 행사 결과를 보고하지 않는다. preview는 개최 전에 내용을 미리 소개한다는 의미이다."
+        },
+        {
+         "n": 192,
+         "tag": "독해: 세부 정보",
+         "level": 2,
+         "question": "According to the article, what requires payment at the festival?",
+         "options": [
+          "Admission to the festival grounds",
+          "Attendance at acoustic music performances",
+          "Reservations for repair tent appointments",
+          "Food purchased from participating vendors"
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, 기사에 음식 판매업체는 판매하는 음식에 대해 요금을 받는다고 명시되어 있다. (A)는 입장이 무료라는 내용과 반대이고, (B)와 (C)는 별도 요금이 필요하다고 언급되지 않았다. charge for는 ‘~에 대해 요금을 청구하다’라는 뜻이다."
+        },
+        {
+         "n": 193,
+         "tag": "독해: 화자 의도",
+         "level": 3,
+         "question": "What does Mira most likely mean when writing, \"Let's keep that space clear\"?",
+         "options": [
+          "The repair tent should stop accepting appointments.",
+          "The west parking lot should remain empty.",
+          "The welcome banner should display fewer words.",
+          "The area beside the east gate should remain unobstructed."
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, Mira는 바로 다음 문장에서 밴이 동쪽 출입구 옆에서 회전할 공간이 필요하다고 설명한다. (A)는 수리 예약과 관련된 해석이고, (B)는 다른 장소를 가리키며, (C)는 현수막 문구에 관한 언급이 없어 틀리다. keep a space clear는 공간에 장애물을 두지 않고 비워 두라는 의미이다."
+        },
+        {
+         "n": 194,
+         "tag": "독해: 교차 참조",
+         "level": 2,
+         "question": "Which badge should Omar collect, and when should he report?",
+         "options": [
+          "A blue badge at 8:00 A.M.",
+          "An amber badge at 8:00 A.M.",
+          "A blue badge at 9:15 A.M.",
+          "An amber badge at 9:30 A.M."
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, 채팅에서 Omar는 탁자와 공구 상자를 내린다고 했고 공지는 가구나 장비 하역 담당자가 오전 8시에 호박색 배지를 받도록 안내한다. (A)는 배지 색상이 다르고, (C)는 방문객 안내 담당자의 일정이며, (D)는 배송용 출입 제한 종료 시간을 보고 시간으로 혼동한 것이다. unload는 ‘짐을 내리다’를 뜻하며 두 문서에서 같은 업무를 연결하는 단서이다."
+        },
+        {
+         "n": 195,
+         "tag": "독해: 추론",
+         "level": 3,
+         "question": "What can be inferred about demand for the repair tent?",
+         "options": [
+          "It exceeds the number of advance appointments available.",
+          "It comes mainly from participating food vendors.",
+          "It has declined since the article was published.",
+          "It has led organizers to extend this year's festival."
+         ],
+         "a": 0,
+         "e": "(A)가 정답이며, 기사는 사전 예약이 모두 찼다고 하고 채팅은 대기자가 열두 명이라고 밝혀 제공된 예약 수보다 수요가 많음을 보여 준다. (B)는 신청자들의 직업을 알 수 없고, (C)는 수요 감소의 근거가 없으며, (D)는 올해 축제 연장이 언급되지 않았다. waiting list는 자리가 생기기를 기다리는 사람들의 명단이므로 미충족 수요를 나타낸다."
+        }
+       ]
+      },
+      {
+       "source": [
+        {
+         "kind": "text",
+         "label": "Letter",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "text": "October 2\nDear Ms. Vale,\n\nWe invite you to join the Norfield Workroom, a shared workspace for independent professionals. Our annual Standard membership costs USD 180 and provides access every day. The annual Weekday membership costs USD 120 and provides access Monday through Friday. Both include four meeting-room hours each month.\n\nA USD 25 enrollment fee normally applies to either plan. We will waive this fee for applicants whose complete applications reach us by October 15. Annual dues are payable after approval.\n\nPlease submit the enclosed form with a photograph for your membership card. Be sure to sign the declaration confirming that you accept our workspace rules. We look forward to welcoming you.\n\nSincerely,\nAnsel Pike\nMembership Coordinator",
+         "caption": "Questions 196-200 refer to the following letter and application form and reply email."
+        },
+        {
+         "kind": "table",
+         "label": "Application Form",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "rows": [
+          [
+           "Field",
+           "Applicant's Entry"
+          ],
+          [
+           "Name",
+           "Rina Vale"
+          ],
+          [
+           "Submission date",
+           "October 12"
+          ],
+          [
+           "Selected membership",
+           "Weekday"
+          ],
+          [
+           "Occupation",
+           "Freelance editor"
+          ],
+          [
+           "Photograph attached",
+           "Yes"
+          ],
+          [
+           "Preferred first meeting-room booking",
+           "October 18, 2:00–3:00 P.M."
+          ],
+          [
+           "Declaration signature",
+           ""
+          ]
+         ]
+        },
+        {
+         "kind": "text",
+         "label": "Reply Email",
+         "credit": "모의고사랩 제작 (원문 창작)",
+         "text": "To: Rina Vale\nFrom: Ansel Pike\nDate: October 13\nSubject: One item needed to complete your application\n\nThank you for your application and photograph. The declaration signature field is blank. Please sign that page and email a scanned copy; you do not need to resend the other materials. If it reaches us by October 15, your application will still qualify for the enrollment offer.\n\nWe will send payment instructions after reviewing the completed application. Membership becomes active once payment is received. Meeting-room reservations can be made only after activation, so the preferred booking entered on your form has not been confirmed."
+        }
+       ],
+       "items": [
+        {
+         "n": 196,
+         "tag": "독해: 세부 정보",
+         "level": 2,
+         "question": "According to the letter, what benefit is included in both membership plans?",
+         "options": [
+          "Unlimited access to meeting rooms",
+          "Four meeting-room hours each month",
+          "Free printing throughout the year",
+          "Workspace access every day of the week"
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, 편지에 두 회원제 모두 매월 회의실 이용 네 시간이 포함된다고 명시되어 있다. (A)는 이용 시간이 무제한이 아니고, (C)는 인쇄 혜택이 언급되지 않으며, (D)는 Standard 회원제에만 해당한다. Both는 앞서 소개한 두 회원제를 모두 가리킨다."
+        },
+        {
+         "n": 197,
+         "tag": "독해: 교차 참조",
+         "level": 2,
+         "question": "What annual dues apply to the membership Rina selected?",
+         "options": [
+          "USD 25",
+          "USD 120",
+          "USD 145",
+          "USD 180"
+         ],
+         "a": 1,
+         "e": "(B)가 정답이며, 신청서에서 Rina가 Weekday 회원제를 선택했음을 확인하고 편지의 해당 연회비 USD 120과 연결해야 한다. (A)는 등록비이고, (C)는 연회비에 일반 등록비를 더한 금액이며, (D)는 Standard 회원제 연회비이다. annual dues는 일회성 등록비와 구별되는 ‘연회비’를 뜻한다."
+        },
+        {
+         "n": 198,
+         "tag": "독해: 세부 정보",
+         "level": 3,
+         "question": "What does Ansel ask Rina to send in his reply?",
+         "options": [
+          "A replacement photograph for her membership card",
+          "A payment receipt for the annual membership",
+          "A new application with a different membership selection",
+          "A scanned copy of the signed declaration page"
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, 답장에서는 선언문 페이지에 서명한 뒤 스캔본을 이메일로 보내 달라고 요청한다. (A)는 사진을 이미 받았으므로 틀리고, (B)는 아직 결제 안내 전이며, (C)는 회원제 변경이나 새 신청서 제출을 요구하지 않는다. signed는 과거분사로 declaration page를 수식하여 ‘서명된 선언문 페이지’를 뜻한다."
+        },
+        {
+         "n": 199,
+         "tag": "독해: 교차 참조",
+         "level": 2,
+         "question": "How much will Rina save if her signed page arrives by October 15?",
+         "options": [
+          "USD 60",
+          "USD 120",
+          "USD 25",
+          "USD 180"
+         ],
+         "a": 2,
+         "e": "(C)가 정답이며, 답장은 서명 페이지가 기한 안에 도착하면 등록 혜택이 적용된다고 하고 편지는 그 혜택이 USD 25 등록비 면제라고 설명한다. (A)는 두 회원제 연회비의 차액이고, (B)와 (D)는 각각의 연회비로 면제 대상이 아니다. waive a fee는 ‘수수료나 비용을 면제하다’를 뜻한다."
+        },
+        {
+         "n": 200,
+         "tag": "독해: 추론",
+         "level": 3,
+         "question": "What is implied about Rina's requested meeting-room booking for October 18?",
+         "options": [
+          "It has been moved to a different time.",
+          "It requires her to select the Standard membership.",
+          "It exceeds her plan's monthly meeting-room allowance.",
+          "It remains unconfirmed until she can reserve as an active member."
+         ],
+         "a": 3,
+         "e": "(D)가 정답이며, 답장은 결제 후 회원 자격이 활성화되어야 예약할 수 있고 신청서의 희망 예약은 확정되지 않았다고 설명한다. (A)는 시간 변경이 없고, (B)는 Weekday 회원제도 회의실 혜택을 제공하며, (C)는 신청한 한 시간이 월 네 시간 한도를 넘지 않는다. preferred booking은 희망 예약을 의미하며 confirmed reservation과 구별해야 한다."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

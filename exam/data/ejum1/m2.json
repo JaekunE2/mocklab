@@ -219,7 +219,16 @@
         ]
        ],
        "pts": 10,
-       "e": "$\\triangle ABC$: $AC^2 = 2^2+3^2-2\\cdot2\\cdot3\\cos\\theta = 13-12\\cos\\theta$.\n$\\triangle ACD$: $\\cos(180^\\circ-\\theta)=-\\cos\\theta$ 이므로 $AC^2 = 3^2+5^2+2\\cdot3\\cdot5\\cos\\theta = 34+30\\cos\\theta$.\n두 식을 같게 놓으면 $13-12\\cos\\theta = 34+30\\cos\\theta$ → $\\cos\\theta = -\\frac{21}{42} = -\\frac12$ → NOP=−1/2 ($\\theta=120^\\circ$).\n$AC^2 = 13+6 = 19$ → $AC=\\sqrt{19}$ → QR=19.\n\n넓이: $\\sin\\theta = \\sin(180^\\circ-\\theta) = \\frac{\\sqrt3}{2}$.\n$\\frac12\\cdot2\\cdot3\\cdot\\frac{\\sqrt3}{2} + \\frac12\\cdot3\\cdot5\\cdot\\frac{\\sqrt3}{2} = \\frac{6\\sqrt3}{4}+\\frac{15\\sqrt3}{4} = \\frac{21\\sqrt3}{4}$ → ST=21, U=3, V=4.\n\n외접원 = $\\triangle ABC$의 외접원. 사인법칙 $\\frac{AC}{\\sin\\theta}=2R$ → $R = \\frac{\\sqrt{19}}{2\\cdot\\frac{\\sqrt3}{2}} = \\frac{\\sqrt{19}}{\\sqrt3} = \\frac{\\sqrt{57}}{3}$ → WX=57, Y=3."
+       "e": "$\\triangle ABC$: $AC^2 = 2^2+3^2-2\\cdot2\\cdot3\\cos\\theta = 13-12\\cos\\theta$.\n$\\triangle ACD$: $\\cos(180^\\circ-\\theta)=-\\cos\\theta$ 이므로 $AC^2 = 3^2+5^2+2\\cdot3\\cdot5\\cos\\theta = 34+30\\cos\\theta$.\n두 식을 같게 놓으면 $13-12\\cos\\theta = 34+30\\cos\\theta$ → $\\cos\\theta = -\\frac{21}{42} = -\\frac12$ → NOP=−1/2 ($\\theta=120^\\circ$).\n$AC^2 = 13+6 = 19$ → $AC=\\sqrt{19}$ → QR=19.\n\n넓이: $\\sin\\theta = \\sin(180^\\circ-\\theta) = \\frac{\\sqrt3}{2}$.\n$\\frac12\\cdot2\\cdot3\\cdot\\frac{\\sqrt3}{2} + \\frac12\\cdot3\\cdot5\\cdot\\frac{\\sqrt3}{2} = \\frac{6\\sqrt3}{4}+\\frac{15\\sqrt3}{4} = \\frac{21\\sqrt3}{4}$ → ST=21, U=3, V=4.\n\n외접원 = $\\triangle ABC$의 외접원. 사인법칙 $\\frac{AC}{\\sin\\theta}=2R$ → $R = \\frac{\\sqrt{19}}{2\\cdot\\frac{\\sqrt3}{2}} = \\frac{\\sqrt{19}}{\\sqrt3} = \\frac{\\sqrt{57}}{3}$ → WX=57, Y=3.",
+       "source": {
+        "kind": "image",
+        "src": "img/m2-II2.svg",
+        "alt": "원에 내접하는 사각형 ABCD. 변의 길이 AB=2, BC=3, CD=3, DA=5와 대각선 AC(점선)를 나타낸 그림.",
+        "width": 340,
+        "height": 300,
+        "caption": "円に内接する四角形 ABCD（概形）",
+        "credit": "모의고사랩 자체 제작 그림(概形・가상의 자료)"
+       }
       }
      ]
     },
@@ -368,7 +377,16 @@
         ]
        ],
        "pts": 30,
-       "e": "(1) 方べきの定理: $PT^2 = PA\\cdot PB = 4\\cdot(4+5) = 36$ → $PT=6$ → A=6.\n\n(2) 接弦定理: 접선 $PT$와 현 $TA$가 이루는 각 $\\angle PTA$는 현 $TA$에 대한 원주각 $\\angle TBA = \\angle PBT$와 같다 → B=①.\n$\\angle P$ 공통이므로 $\\triangle PTA \\backsim \\triangle PBT$, 닮음비 $PT:PB = 6:9 = 2:3$. 따라서 $\\frac{TA}{TB}=\\frac{2}{3}$ → C=2, D=3.\n\n(3) $TB=6$ 이면 $TA=4$. $\\triangle TAB$ ($TA=4, TB=6, AB=5$)에서\n$\\cos\\angle ATB = \\frac{16+36-25}{2\\cdot4\\cdot6} = \\frac{27}{48} = \\frac{9}{16}$ → E=9, FG=16.\n$\\sin\\angle ATB = \\sqrt{1-\\frac{81}{256}} = \\frac{5\\sqrt7}{16}$. 원 $O$는 $\\triangle TAB$의 외접원이므로 $2R = \\frac{AB}{\\sin\\angle ATB} = \\frac{5\\cdot16}{5\\sqrt7}$ → $R = \\frac{8}{\\sqrt7} = \\frac{8\\sqrt7}{7}$ → H=8, I=7, J=7.\n\n(4) 각의 이등분선의 성질: $AC:CB = TA:TB = 2:3$ → $AC = 5\\cdot\\frac25 = 2$ → K=2.\n$PC = PA + AC = 6 = PT$ 이므로 $\\triangle PTC$는 $PT=PC$인 이등변삼각형 → L=①.\n(일반적으로 $\\angle PTC = \\angle PTA + \\angle ATC = \\angle TBC + \\angle CTB = \\angle PCT$ 이 되어 항상 성립한다.)\n\n(5) $TC$: 이등변삼각형 $PTC$ 에서 $\\cos\\angle TPC$ 를 $\\triangle PTA$ 로 구하면 $\\cos P = \\frac{6^2+4^2-4^2}{2\\cdot6\\cdot4} = \\frac34$.\n$TC^2 = 6^2+6^2-2\\cdot6\\cdot6\\cdot\\frac34 = 18$ → $TC = 3\\sqrt2$ → M=3, N=2.\n점 $C$에서 方べきの定理: $CA\\cdot CB = CT\\cdot CD$ → $2\\cdot3 = 3\\sqrt2\\cdot CD$ → $CD = \\sqrt2$ → O=2.\n$\\triangle CAD \\backsim \\triangle CTB$ (원주각 $\\angle CAD = \\angle BAD = \\angle BTD = \\angle CTB$, 맞꼭지각) → $\\frac{DA}{BT} = \\frac{CD}{CB} = \\frac{\\sqrt2}{3}$ → $DA = 6\\cdot\\frac{\\sqrt2}{3} = 2\\sqrt2$ → P=2, Q=2."
+       "e": "(1) 方べきの定理: $PT^2 = PA\\cdot PB = 4\\cdot(4+5) = 36$ → $PT=6$ → A=6.\n\n(2) 接弦定理: 접선 $PT$와 현 $TA$가 이루는 각 $\\angle PTA$는 현 $TA$에 대한 원주각 $\\angle TBA = \\angle PBT$와 같다 → B=①.\n$\\angle P$ 공통이므로 $\\triangle PTA \\backsim \\triangle PBT$, 닮음비 $PT:PB = 6:9 = 2:3$. 따라서 $\\frac{TA}{TB}=\\frac{2}{3}$ → C=2, D=3.\n\n(3) $TB=6$ 이면 $TA=4$. $\\triangle TAB$ ($TA=4, TB=6, AB=5$)에서\n$\\cos\\angle ATB = \\frac{16+36-25}{2\\cdot4\\cdot6} = \\frac{27}{48} = \\frac{9}{16}$ → E=9, FG=16.\n$\\sin\\angle ATB = \\sqrt{1-\\frac{81}{256}} = \\frac{5\\sqrt7}{16}$. 원 $O$는 $\\triangle TAB$의 외접원이므로 $2R = \\frac{AB}{\\sin\\angle ATB} = \\frac{5\\cdot16}{5\\sqrt7}$ → $R = \\frac{8}{\\sqrt7} = \\frac{8\\sqrt7}{7}$ → H=8, I=7, J=7.\n\n(4) 각의 이등분선의 성질: $AC:CB = TA:TB = 2:3$ → $AC = 5\\cdot\\frac25 = 2$ → K=2.\n$PC = PA + AC = 6 = PT$ 이므로 $\\triangle PTC$는 $PT=PC$인 이등변삼각형 → L=①.\n(일반적으로 $\\angle PTC = \\angle PTA + \\angle ATC = \\angle TBC + \\angle CTB = \\angle PCT$ 이 되어 항상 성립한다.)\n\n(5) $TC$: 이등변삼각형 $PTC$ 에서 $\\cos\\angle TPC$ 를 $\\triangle PTA$ 로 구하면 $\\cos P = \\frac{6^2+4^2-4^2}{2\\cdot6\\cdot4} = \\frac34$.\n$TC^2 = 6^2+6^2-2\\cdot6\\cdot6\\cdot\\frac34 = 18$ → $TC = 3\\sqrt2$ → M=3, N=2.\n점 $C$에서 方べきの定理: $CA\\cdot CB = CT\\cdot CD$ → $2\\cdot3 = 3\\sqrt2\\cdot CD$ → $CD = \\sqrt2$ → O=2.\n$\\triangle CAD \\backsim \\triangle CTB$ (원주각 $\\angle CAD = \\angle BAD = \\angle BTD = \\angle CTB$, 맞꼭지각) → $\\frac{DA}{BT} = \\frac{CD}{CB} = \\frac{\\sqrt2}{3}$ → $DA = 6\\cdot\\frac{\\sqrt2}{3} = 2\\sqrt2$ → P=2, Q=2.",
+       "source": {
+        "kind": "image",
+        "src": "img/m2-IV.svg",
+        "alt": "원 O, 외부의 점 P에서 그은 접선 PT와 원과 두 점 A, B에서 만나는 직선 PAB를 나타낸 그림(대략적인 모양).",
+        "width": 420,
+        "height": 300,
+        "caption": "円 O と接線 PT・直線 PAB（概形）",
+        "credit": "모의고사랩 자체 제작 그림(概形・가상의 자료)"
+       }
       }
      ]
     }

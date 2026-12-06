@@ -68,3 +68,14 @@
   .tp-secs.ex-secs-3{grid-template-columns:repeat(2,minmax(0,1fr))}
   .ex-tags li{grid-template-columns:minmax(0,1fr) 80px 44px;gap:8px}
 }
+/* [fidelity] 자료 상자 확장: 제목(heading)·머리글 표(th)·메모(note)·チラシ형 테두리(box). 기존 자료에는 영향 없음 */
+.ex-src-title{font-weight:700;font-size:16.5px;text-align:center;letter-spacing:.04em;padding-bottom:2px}
+.ex-src-table th{border:1px solid var(--lab-rule-strong);padding:6px 10px;background:color-mix(in srgb,var(--lab-ground) 70%,var(--lab-paper));font-weight:600;text-align:center}
+.ex-src-note{font-size:13px;color:var(--lab-muted);line-height:1.7}
+.ex-src.box{border:2px solid var(--lab-ink,currentColor);border-radius:18px;background:var(--lab-paper);padding:18px 22px;max-width:76ch}
+.ex-src svg,.ex-src img[src$=".svg"]{max-width:100%;height:auto}
+.ex-src-sub{font-weight:600;font-size:14.5px;margin-top:4px}
+.ex-src.box .ex-src-text{white-space:pre-wrap}
+.ex-src.box .ex-src-table td{white-space:pre-line}
+.ex-src.box .ex-src-table td:first-child{white-space:normal;text-align:left}
+.ex-src.box .ex-src-table{width:100%}

@@ -71,6 +71,7 @@
   <p class="jd-n" id="jd-n" aria-live="polite">사전을 불러오는 중…</p>
   <ul class="jd-list" id="jd-list"></ul>
   <div class="jd-more" id="jd-more"></div>
+  <div class="dol dc-online" id="jd-onl"></div>
   <section class="tp-sec">
     <div class="tp-sec-h"><h2>이 사전은</h2></div>
     <ul class="tp-notes">
@@ -111,6 +112,7 @@
 <nav class="lab-tabbar" aria-label="빠른 이동"><a href="../index.html" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5h-5v5H5a1 1 0 0 1-1-1z"/></svg><span>홈</span></a><a href="../exams.html" data-tab="exams"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2"/><circle cx="9.5" cy="9" r="1.6"/><circle cx="14.5" cy="9" r="1.6"/><circle cx="9.5" cy="14.5" r="1.6"/><path d="M13 14.5h3"/></svg><span>시험</span></a><a href="../jlpt/learn.html" aria-current="page" data-tab="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C6.5 4.3 9.3 4.4 12 6c2.7-1.6 5.5-1.7 8-.5V19c-2.5-1.2-5.3-1.1-8 .5-2.7-1.6-5.5-1.7-8-.5z"/><path d="M12 6v13.5"/></svg><span>학습</span></a><a href="../search.html" data-tab="search" data-search-open><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m15.5 15.5 4.5 4.5"/></svg><span>검색</span></a><a href="../me.html" data-tab="me"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><span>내 학습</span></a></nav>
 
 <script src="../assets/lookup-ja.js" data-root="main" data-eager defer></script>
+<script src="../assets/dict-online.js" defer></script>
 <script>
 (function () {
   var q = document.getElementById("jd-q"), list = document.getElementById("jd-list"), nEl = document.getElementById("jd-n"), more = document.getElementById("jd-more");
@@ -119,10 +121,22 @@
   function row(x) {
     return '<li><span class="jd-w" lang="ja">' + esc(x.w) + (x.r && x.r !== x.w ? "<small>" + esc(x.r) + "</small>" : "") + '</span><span class="jd-k"><em>' + esc(x.pos) + "</em>" + esc(x.ko) + (x.deck ? ' <em>카드</em>' : "") + (x.tip ? '<span class="tip">' + esc(x.tip) + "</span>" : "") + "</span></li>";
   }
+  /* [dict-online] 인터넷 사전: 우리 사전에 없으면 자동 조회(타자 멈춘 뒤), 있어도 '인터넷 사전에서 보기' 단추 */
+  var lastOnl = "";
+  function onl(s, auto) {
+    var O = window.MocklabOnline, h = document.getElementById("jd-onl");
+    if (!h) return;
+    var key = s + "|" + auto;
+    if (key === lastOnl) return;
+    lastOnl = key; h.textContent = "";
+    if (!O || !s || !/[぀-ヿ㐀-鿿]/.test(s)) return;
+    O.mount(h, { lang: "ja", term: s, auto: auto, delay: auto ? 700 : 0 });
+  }
   function recent() { try { return (JSON.parse(localStorage.getItem("mocklab-jadict-v1")) || {}).recent || []; } catch (e) { return []; } }
   function draw() {
     var J = window.MocklabJa; if (!J) return;
     var s = q.value.trim(), out = [];
+    if (!s) onl("", false);
     if (s) out = J.search(s, { limit: 400 }).map(function (r) { return J.get(r.i); });
     else {
       var rc = recent().map(function (r) { var ids = J.resolve(r.w); return ids.length ? J.get(ids[0]) : null; }).filter(Boolean);
@@ -132,6 +146,7 @@
     if (filt === "deck") out = out.filter(function (x) { return x.deck; });
     nEl.textContent = s ? (out.length ? "‘" + s + "’ 찾은 결과 " + out.length + "개" : "‘" + s + "’에 맞는 낱말이 없어요. 한자·히라가나·뜻으로 다시 찾아보세요.") : "전체 " + out.length + "개 (가나다·あいう 순 아님 · 카드 덱 먼저)";
     list.innerHTML = out.slice(0, lim).map(row).join("");
+    onl(s, !out.length);
     more.innerHTML = out.length > lim ? '<button type="button" class="tp-btn" id="jd-mb">' + (out.length - lim) + "개 더 보기</button>" : "";
   }
   var t = null;

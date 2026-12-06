@@ -79,7 +79,16 @@
         ]
        ],
        "pts": 8,
-       "e": "(1) 완전제곱(平方完成): $y = \\{x-(a+1)\\}^2 + 3a^2-2a+1-(a+1)^2 = \\{x-(a+1)\\}^2 + 2a^2-4a$.\n따라서 꼭짓점(頂点)은 $(a+1,\\ 2a^2-4a)$ → A=1, B=2, C=4.\n꼭짓점의 $y$좌표 $2a^2-4a = 2(a-1)^2-2$ 이므로 $a=1$ 일 때 최솟값 $-2$ → D=1, EF=−2.\n\n(2) 축(軸) $x=a+1$ 의 위치에 따라 경우를 나눈다.\n- $0\\leqq a+1\\leqq 2$, 즉 $-1\\leqq a\\leqq1$: 축이 구간 안 → $m = 2a^2-4a$.\n- $a+1>2$, 즉 $a>1$: 구간에서 감소 → $m=f(2)=4-4(a+1)+3a^2-2a+1 = 3a^2-6a+1$ → G=3, H=6.\n- $a<-1$: 구간에서 증가 → $m=f(0)=3a^2-2a+1$.\n\n$m=-1$ 풀기:\n- $-1\\leqq a\\leqq1$: $2a^2-4a+1=0 \\Rightarrow a=\\dfrac{2\\pm\\sqrt2}{2}$. 범위 안은 $\\dfrac{2-\\sqrt2}{2}\\ (\\approx0.29)$.\n- $a>1$: $3a^2-6a+2=0 \\Rightarrow a=\\dfrac{3\\pm\\sqrt3}{3}$. 범위 안은 $\\dfrac{3+\\sqrt3}{3}\\ (\\approx1.58)$.\n- $a<-1$: $3a^2-2a+2=0$ 의 판별식 $4-24<0$ → 해 없음.\n따라서 $a=\\dfrac{2-\\sqrt2}{2},\\ \\dfrac{3+\\sqrt3}{3}$ → IJK=2,2,2 / LMN=3,3,3."
+       "e": "(1) 완전제곱(平方完成): $y = \\{x-(a+1)\\}^2 + 3a^2-2a+1-(a+1)^2 = \\{x-(a+1)\\}^2 + 2a^2-4a$.\n따라서 꼭짓점(頂点)은 $(a+1,\\ 2a^2-4a)$ → A=1, B=2, C=4.\n꼭짓점의 $y$좌표 $2a^2-4a = 2(a-1)^2-2$ 이므로 $a=1$ 일 때 최솟값 $-2$ → D=1, EF=−2.\n\n(2) 축(軸) $x=a+1$ 의 위치에 따라 경우를 나눈다.\n- $0\\leqq a+1\\leqq 2$, 즉 $-1\\leqq a\\leqq1$: 축이 구간 안 → $m = 2a^2-4a$.\n- $a+1>2$, 즉 $a>1$: 구간에서 감소 → $m=f(2)=4-4(a+1)+3a^2-2a+1 = 3a^2-6a+1$ → G=3, H=6.\n- $a<-1$: 구간에서 증가 → $m=f(0)=3a^2-2a+1$.\n\n$m=-1$ 풀기:\n- $-1\\leqq a\\leqq1$: $2a^2-4a+1=0 \\Rightarrow a=\\dfrac{2\\pm\\sqrt2}{2}$. 범위 안은 $\\dfrac{2-\\sqrt2}{2}\\ (\\approx0.29)$.\n- $a>1$: $3a^2-6a+2=0 \\Rightarrow a=\\dfrac{3\\pm\\sqrt3}{3}$. 범위 안은 $\\dfrac{3+\\sqrt3}{3}\\ (\\approx1.58)$.\n- $a<-1$: $3a^2-2a+2=0$ 의 판별식 $4-24<0$ → 해 없음.\n따라서 $a=\\dfrac{2-\\sqrt2}{2},\\ \\dfrac{3+\\sqrt3}{3}$ → IJK=2,2,2 / LMN=3,3,3.",
+       "source": {
+        "kind": "image",
+        "src": "img/m1-I1.svg",
+        "alt": "아래로 볼록한 포물선 ①의 모양을 한 예로 그린 그림. 축이 구간 0≦x≦2 안에 있는 경우를 예로 들었을 뿐 a의 값에 따라 꼭짓점 위치는 달라진다.",
+        "width": 420,
+        "height": 280,
+        "caption": "2次関数 ① のグラフの一例（軸が区間内にある場合を例として描いた概形）",
+        "credit": "모의고사랩 자체 제작 그림(概形・가상의 자료)"
+       }
       },
       {
        "n": 2,
@@ -185,7 +194,16 @@
         ]
        ],
        "pts": 10,
-       "e": "코사인법칙(余弦定理): $BC^2=3^2+5^2-2\\cdot3\\cdot5\\cos120^\\circ=9+25+15=49$ → $BC=7$ (A=7).\n넓이(面積): $\\dfrac12\\cdot3\\cdot5\\sin120^\\circ=\\dfrac12\\cdot15\\cdot\\dfrac{\\sqrt3}{2}=\\dfrac{15\\sqrt3}{4}$ → B=1, C=5, D=3, E=4.\n사인법칙(正弦定理): $2R=\\dfrac{BC}{\\sin120^\\circ}=\\dfrac{7}{\\sqrt3/2}=\\dfrac{14}{\\sqrt3}$ → $R=\\dfrac{7}{\\sqrt3}=\\dfrac{7\\sqrt3}{3}$ (분모 유리화) → F=7, G=3, H=3.\n$\\cos\\angle ABC=\\dfrac{AB^2+BC^2-CA^2}{2\\cdot AB\\cdot BC}=\\dfrac{9+49-25}{42}=\\dfrac{33}{42}=\\dfrac{11}{14}$ → IJ=11, KL=14.\n각의 이등분선: $\\triangle ABD+\\triangle ADC=\\triangle ABC$ 에서 $\\dfrac12\\cdot3\\cdot AD\\sin60^\\circ+\\dfrac12\\cdot5\\cdot AD\\sin60^\\circ=\\dfrac{15\\sqrt3}{4}$\n→ $\\dfrac{8\\sqrt3}{4}AD=\\dfrac{15\\sqrt3}{4}$ → $AD=\\dfrac{15}{8}$ → MN=15, O=8."
+       "e": "코사인법칙(余弦定理): $BC^2=3^2+5^2-2\\cdot3\\cdot5\\cos120^\\circ=9+25+15=49$ → $BC=7$ (A=7).\n넓이(面積): $\\dfrac12\\cdot3\\cdot5\\sin120^\\circ=\\dfrac12\\cdot15\\cdot\\dfrac{\\sqrt3}{2}=\\dfrac{15\\sqrt3}{4}$ → B=1, C=5, D=3, E=4.\n사인법칙(正弦定理): $2R=\\dfrac{BC}{\\sin120^\\circ}=\\dfrac{7}{\\sqrt3/2}=\\dfrac{14}{\\sqrt3}$ → $R=\\dfrac{7}{\\sqrt3}=\\dfrac{7\\sqrt3}{3}$ (분모 유리화) → F=7, G=3, H=3.\n$\\cos\\angle ABC=\\dfrac{AB^2+BC^2-CA^2}{2\\cdot AB\\cdot BC}=\\dfrac{9+49-25}{42}=\\dfrac{33}{42}=\\dfrac{11}{14}$ → IJ=11, KL=14.\n각의 이등분선: $\\triangle ABD+\\triangle ADC=\\triangle ABC$ 에서 $\\dfrac12\\cdot3\\cdot AD\\sin60^\\circ+\\dfrac12\\cdot5\\cdot AD\\sin60^\\circ=\\dfrac{15\\sqrt3}{4}$\n→ $\\dfrac{8\\sqrt3}{4}AD=\\dfrac{15\\sqrt3}{4}$ → $AD=\\dfrac{15}{8}$ → MN=15, O=8.",
+       "source": {
+        "kind": "image",
+        "src": "img/m1-II1.svg",
+        "alt": "△ABC에서 AB=3, CA=5, ∠BAC=120°이고 ∠A의 이등분선이 변 BC와 만나는 점이 D인 그림(대략적인 모양).",
+        "width": 360,
+        "height": 250,
+        "caption": "△ABC と ∠A の二等分線 AD（概形）",
+        "credit": "모의고사랩 자체 제작 그림(概形・가상의 자료)"
+       }
       },
       {
        "n": 4,
@@ -379,7 +397,16 @@
         ]
        ],
        "pts": 30,
-       "e": "(1) $\\triangle ABE$ 와 직선 $DC$ 에 메넬라우스 정리(メネラウスの定理):\n$\\dfrac{AD}{DB}\\cdot\\dfrac{BP}{PE}\\cdot\\dfrac{EC}{CA}=1 \\Rightarrow \\dfrac21\\cdot\\dfrac{BP}{PE}\\cdot\\dfrac34=1 \\Rightarrow \\dfrac{BP}{PE}=\\dfrac23$ → $BP:PE=2:3$.\n$\\triangle ACD$ 와 직선 $BE$: $\\dfrac{AE}{EC}\\cdot\\dfrac{CP}{PD}\\cdot\\dfrac{DB}{BA}=1 \\Rightarrow \\dfrac13\\cdot\\dfrac{CP}{PD}\\cdot\\dfrac13=1 \\Rightarrow CP:PD=9:1$.\n체바의 정리(チェバの定理): $\\dfrac{AD}{DB}\\cdot\\dfrac{BF}{FC}\\cdot\\dfrac{CE}{EA}=1 \\Rightarrow 2\\cdot\\dfrac{BF}{FC}\\cdot3=1 \\Rightarrow BF:FC=1:6$.\n넓이비(面積比): $BP:PE=2:3$ 이므로 $\\triangle PBC=\\dfrac25\\triangle EBC$, $EC:CA=3:4$ 이므로 $\\triangle EBC=\\dfrac34\\triangle ABC$.\n→ $\\triangle PBC=\\dfrac25\\cdot\\dfrac34\\triangle ABC=\\dfrac{3}{10}\\triangle ABC$ → G=3, HI=10.\n\n(2) $AD=4$, $AB=6$, $AE=2$, $AC=8$. 방멱의 정리(方べきの定理): $AD\\cdot AB=AG\\cdot AC \\Rightarrow 24=8\\,AG \\Rightarrow AG=3$ → J=3.\n$E$ 는 $AE=2$, $G$ 는 $AG=3$ (같은 반직선 위) → $EG=1$ → K=1.\n접선의 길이 $t$: $t^2=AD\\cdot AB=24 \\Rightarrow t=2\\sqrt6$ → L=2, M=6.\n\n(3) 코사인법칙: $\\cos\\angle BAC=\\dfrac{36+64-121}{2\\cdot6\\cdot8}=\\dfrac{-21}{96}=-\\dfrac{7}{32}$ → NO=−7, PQ=32 (부호는 분자에).\n$\\cos<0$ 이므로 둔각(鈍角) → R=②.\n$\\sin\\angle BAC=\\sqrt{1-\\dfrac{49}{1024}}=\\dfrac{\\sqrt{975}}{32}=\\dfrac{5\\sqrt{39}}{32}$.\n$\\triangle ABC=\\dfrac12\\cdot6\\cdot8\\cdot\\dfrac{5\\sqrt{39}}{32}=\\dfrac{15\\sqrt{39}}{4}$, $\\triangle PBC=\\dfrac{3}{10}\\cdot\\dfrac{15\\sqrt{39}}{4}=\\dfrac{9\\sqrt{39}}{8}$ → S=9, TU=39, V=8."
+       "e": "(1) $\\triangle ABE$ 와 직선 $DC$ 에 메넬라우스 정리(メネラウスの定理):\n$\\dfrac{AD}{DB}\\cdot\\dfrac{BP}{PE}\\cdot\\dfrac{EC}{CA}=1 \\Rightarrow \\dfrac21\\cdot\\dfrac{BP}{PE}\\cdot\\dfrac34=1 \\Rightarrow \\dfrac{BP}{PE}=\\dfrac23$ → $BP:PE=2:3$.\n$\\triangle ACD$ 와 직선 $BE$: $\\dfrac{AE}{EC}\\cdot\\dfrac{CP}{PD}\\cdot\\dfrac{DB}{BA}=1 \\Rightarrow \\dfrac13\\cdot\\dfrac{CP}{PD}\\cdot\\dfrac13=1 \\Rightarrow CP:PD=9:1$.\n체바의 정리(チェバの定理): $\\dfrac{AD}{DB}\\cdot\\dfrac{BF}{FC}\\cdot\\dfrac{CE}{EA}=1 \\Rightarrow 2\\cdot\\dfrac{BF}{FC}\\cdot3=1 \\Rightarrow BF:FC=1:6$.\n넓이비(面積比): $BP:PE=2:3$ 이므로 $\\triangle PBC=\\dfrac25\\triangle EBC$, $EC:CA=3:4$ 이므로 $\\triangle EBC=\\dfrac34\\triangle ABC$.\n→ $\\triangle PBC=\\dfrac25\\cdot\\dfrac34\\triangle ABC=\\dfrac{3}{10}\\triangle ABC$ → G=3, HI=10.\n\n(2) $AD=4$, $AB=6$, $AE=2$, $AC=8$. 방멱의 정리(方べきの定理): $AD\\cdot AB=AG\\cdot AC \\Rightarrow 24=8\\,AG \\Rightarrow AG=3$ → J=3.\n$E$ 는 $AE=2$, $G$ 는 $AG=3$ (같은 반직선 위) → $EG=1$ → K=1.\n접선의 길이 $t$: $t^2=AD\\cdot AB=24 \\Rightarrow t=2\\sqrt6$ → L=2, M=6.\n\n(3) 코사인법칙: $\\cos\\angle BAC=\\dfrac{36+64-121}{2\\cdot6\\cdot8}=\\dfrac{-21}{96}=-\\dfrac{7}{32}$ → NO=−7, PQ=32 (부호는 분자에).\n$\\cos<0$ 이므로 둔각(鈍角) → R=②.\n$\\sin\\angle BAC=\\sqrt{1-\\dfrac{49}{1024}}=\\dfrac{\\sqrt{975}}{32}=\\dfrac{5\\sqrt{39}}{32}$.\n$\\triangle ABC=\\dfrac12\\cdot6\\cdot8\\cdot\\dfrac{5\\sqrt{39}}{32}=\\dfrac{15\\sqrt{39}}{4}$, $\\triangle PBC=\\dfrac{3}{10}\\cdot\\dfrac{15\\sqrt{39}}{4}=\\dfrac{9\\sqrt{39}}{8}$ → S=9, TU=39, V=8.",
+       "source": {
+        "kind": "image",
+        "src": "img/m1-IV.svg",
+        "alt": "삼각형 ABC. 변 AB 위의 점 D, 변 AC 위의 점 E, 선분 BE와 CD의 교점 P, 직선 AP와 변 BC의 교점 F를 나타낸 그림(대략적인 모양). (2)(3)의 길이와 각은 그림과 일치하지 않는다.",
+        "width": 380,
+        "height": 260,
+        "caption": "△ABC と点 D・E・P・F（概形。(2)(3) の長さ・角は図とは一致しない）",
+        "credit": "모의고사랩 자체 제작 그림(概形・가상의 자료)"
+       }
       }
      ]
     }

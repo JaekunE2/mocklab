@@ -11,6 +11,7 @@
  * - window.MocklabLookup = { lookup(word), close(), ready, resolve(word), phrase(text), lemmaCandidates(word), has(key), entry(key) }
  * - window.MocklabMyDeck  = { list(), has(w), add(item), remove(w) }
  * - 사전을 못 읽으면 아무것도 하지 않는다(브라우저 기본 메뉴 그대로).
+ * - [dict-online] 우리 사전에 없으면 assets/dict-online.js가 인터넷 사전에서 찾아 팝업에 붙이고, 있어도 '인터넷 사전에서 보기' 단추(새 탭)를 둔다.
  */
 (function () {
   "use strict";
@@ -540,9 +541,36 @@
     if (row.children.length) p.appendChild(row);
   }
 
+  /* [dict-online] 인터넷 사전 조각(dict-online.js)을 늦게 불러와 팝업에 붙인다 */
+  let onlineP = null;
+  function loadOnline() {
+    if (window.MocklabOnline) return Promise.resolve(window.MocklabOnline);
+    if (!onlineP) onlineP = new Promise((res, rej) => {
+      const s = document.createElement("script");
+      s.id = "dol-js"; s.async = true; s.src = SITE_ROOT + "assets/dict-online.js";
+      s.onload = () => res(window.MocklabOnline); s.onerror = () => { onlineP = null; rej(new Error("dict-online")); };
+      document.head.appendChild(s);
+    });
+    return onlineP;
+  }
+  kick.then(() => { loadOnline().catch(() => {}); });
+  // term: 인터넷 사전에서 찾을 말, auto: 우리 사전에 없어 바로 조회할지(있으면 '인터넷 뜻 보기' 단추만)
+  function attachOnline(p, term, auto, x, y) {
+    if (!term || !/[A-Za-z]/.test(term)) return;
+    let row = p.querySelector(".lk-acts");
+    if (!row) { row = el("div", "lk-acts"); p.appendChild(row); }
+    loadOnline().then(O => {
+      if (!O || !row.isConnected || p.hidden) return;
+      O.mount(p, { lang: "en", term, auto, before: row, row, actClass: "lk-act", onChange: () => place(x, y) });
+      place(x, y);
+    }, () => { /* 인터넷 사전 조각을 못 받아도 우리 사전 결과는 그대로 */ });
+  }
+  /* [/dict-online] */
+
   // term(단어 또는 구절)을 찾아 팝업에 띄우고 결과를 돌려준다. node: 누른 자리의 글 노드(예문 추출용, 선택)
   function show(term, x, y, node) {
     const p = ensurePop();
+    try { if (window.MocklabOnline && window.MocklabOnline.closePop) window.MocklabOnline.closePop(); } catch (e) { /* 무시 */ }
     p.textContent = "";
     p.dataset.term = term;
     const btn = el("button", "lk-close", "×");
@@ -551,20 +579,21 @@
     p.appendChild(btn);
 
     const words = term.match(WORD_RE) || [];
-    let found = false, key = null, phraseHit = false, entry = null;
+    let found = false, key = null, phraseHit = false, entry = null, onTerm = term, onAuto = false;
     if (words.length > 1) {
       phraseHit = true;
       const ph = phrase(term);
       if (ph) {
         const r = { word: ph.exact ? term : ph.key, key: ph.key, e: G[ph.key], notes: ph.exact ? [] : [`선택한 “${term}”에 들어 있는 표현`] };
         renderEntry(p, r, false);
-        found = true; key = ph.key; entry = G[ph.key];
+        found = true; key = ph.key; entry = G[ph.key]; onTerm = ph.key;
       } else {
         const head = el("div", "lk-head");
         head.appendChild(el("span", "lk-word", term));
         head.appendChild(el("span", "lk-pos", "구절"));
         p.appendChild(head);
         p.appendChild(el("div", "lk-form", "구절 전체는 사전에 없어 단어별 뜻을 보여드려요."));
+        onAuto = true;
         words.forEach(w => {
           const r = resolve(w);
           if (!r.notFound) found = true;
@@ -577,8 +606,11 @@
       found = !r.notFound;
       key = r.key || null;
       entry = r.e || null;
+      onTerm = r.key || r.word || words[0] || term;
+      onAuto = !!r.notFound;
     }
     actions(p, key, entry, node ? sentenceAround(node, words.length > 1 ? term : (words[0] || term)) : "");
+    attachOnline(p, onTerm, onAuto, x, y);   // [dict-online]
 
     p.hidden = false;
     place(x, y);

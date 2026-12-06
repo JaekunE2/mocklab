@@ -243,8 +243,8 @@
   const markText = (s) => mark(esc(s || ""));
   const HAS = /\[\[|\{\{\d|\{[㐀-鿿豈-﫿々〆ヶ]{1,12}\|[ぁ-ゖー]{1,24}\}/;
   function decorate(root, jl) {
-    const sel = "#app .tp-stem, #app .tp-doc, #app .tp-opt span, #app .tp-passage, #app .tp-script, #app .ex-src-text"
-      + (jl ? ", #app .tp-dir, #app .ex-src-table td, #app .tp-exp" : "");   // [furigana] 聴解 지시문·情報検索 표·해설
+    const sel = "#app .tp-stem, #app .tp-doc, #app .tp-opt span, #app .tp-passage, #app .tp-script, #app .ex-src-text, #app .ex-src-title, #app .ex-src-sub, #app .ex-src-note"
+      + (jl ? ", #app .tp-dir, #app .ex-src-table td, #app .ex-src-table th, #app .tp-exp" : "");   // [furigana] 聴解 지시문·情報検索 표·해설
     (root || document).querySelectorAll(sel).forEach((el) => {
       if (el.dataset.jl || !HAS.test(el.innerHTML)) return;
       if (el.closest("[data-jl]") && el.closest("[data-jl]") !== el) return;   // 바깥 칸(.tp-exp 등)에서 이미 그림
