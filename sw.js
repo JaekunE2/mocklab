@@ -12,7 +12,7 @@
  * 손대지 않는 것: GET이 아닌 요청, 다른 출처(광고·통계), /api/*, agent.html, ?nosw
  */
 "use strict";
-const VERSION = "d97dd0d96a";
+const VERSION = "5324d131d0";
 const DEV = false;
 const PRECACHE = ["./", "offline.html", "site.webmanifest", "assets/account.css", "assets/account.js", "assets/agent-online.js", "assets/app.js", "assets/apple-touch-icon.png", "assets/community-run.js", "assets/community.css", "assets/community.js", "assets/dict-ko.css", "assets/dict-ko.js", "assets/dict.css", "assets/dict.js", "assets/dictation.css", "assets/dictation.js", "assets/eju-lang.js", "assets/eju.css", "assets/eju.js", "assets/exam-core.js", "assets/exam.css", "assets/favicon-32.png", "assets/favicon.svg", "assets/feedback.js", "assets/fonts/plex-mono-400.woff2", "assets/fonts/plex-mono-600.woff2", "assets/fonts/source-serif-4.woff2", "assets/icon-192.png", "assets/img-zoom.js", "assets/jlpt-calc.js", "assets/jlpt.css", "assets/jlpt.js", "assets/learn-hub.css", "assets/learn-hub.js", "assets/lecture-player.css", "assets/lecture-player.js", "assets/lessons.css", "assets/lessons.js", "assets/library.css", "assets/library.js", "assets/lookup-ja.js", "assets/lookup-ko.js", "assets/lookup.js", "assets/me.js", "assets/mobile.css", "assets/mock-request.css", "assets/mock-request.js", "assets/nav-ui.css", "assets/nav.js", "assets/plan.css", "assets/plan.js", "assets/platform.css", "assets/practice.css", "assets/practice.js", "assets/result-extras.js", "assets/search.js", "assets/site.css", "assets/static.css", "assets/teps-calc.js", "assets/teps-score.js", "assets/teps.css", "assets/teps.js", "assets/voca.css", "assets/voca.js"];
 const CORE = "mocklab-core-" + VERSION;
