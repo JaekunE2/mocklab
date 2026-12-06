@@ -187,6 +187,11 @@
     const f = $("#lb-f"), grid = $("#lb-grid"), more = $("#lb-more"), empty = $("#lb-empty"), rails = $("#lb-rails");
     const groupsSec = $("#lb-groups-sec"), flat = $("#lb-flat"), fp = $("#lb-fp"), sheetBg = $("#lb-sheet-bg");
     const qs = new URLSearchParams(location.search);
+    // 이용자가 만든 모의고사는 '모두의 모의고사'(community/index.html)로 분리 — 예전 주소(?src=community)는 그리로 보낸다
+    if (qs.get("src") === "community") {
+      const p = new URLSearchParams(); for (const k of ["q", "cat", "tag", "sort"]) if (qs.get(k)) p.set(k, qs.get(k));
+      location.replace(href("community/index.html") + (p.toString() ? "?" + p : "")); return;
+    }
     const st = { subj: qs.get("subject") || "", src: qs.get("src") || "", q: qs.get("q") || "", cat: qs.get("cat") || qs.get("category") || "", diff: qs.get("diff") || "",
       size: qs.get("size") || "", time: qs.get("time") || "", sort: qs.get("sort") || "popular", tag: qs.get("tag") || "", exam: qs.get("exam") || "" };
     let shownOff = PAGE, cmPage = 1, cmMore = false;
@@ -195,11 +200,11 @@
     const cm = { on: false, user: null };
     const bk = await backend();
     cm.on = !!bk.available; cm.user = bk.user;
-    if (cm.on) $$(".lb-cm-only").forEach((el) => (el.hidden = false));
-    else if (st.src === "community" || st.sort === "top") { st.src = st.src === "community" ? "" : st.src; st.sort = st.sort === "top" ? "popular" : st.sort; }
-    if (!cm.on && DATA.backend) rails.innerHTML = `<div class="lb-cm-off">${IC.users}<div><b>커뮤니티는 준비 중이에요</b><span>이용자가 만들어 공개한 모의고사는 계정 서버가 열리면 이곳에 공식 모의고사와 함께 보여요. 지금은 공식 모의고사를 모두 풀 수 있어요.</span></div></div>`;
+    // 공식 라이브러리는 공식 모의고사만 — 출처·평점 단추(lb-cm-only)는 쓰지 않는다
+    st.src = ""; if (st.sort === "top") st.sort = "popular";
+    if (cm.on) $$(".lb-cm-link").forEach((el) => (el.hidden = false));
     const range = (v) => { const [a, b] = (v || "").split("-").map((x) => +x || 0); return [a, b]; };
-    const searching = () => !!(st.q || st.cat || st.diff || st.size || st.time || st.tag || st.exam || st.src === "community" || st.sort !== "popular");
+    const searching = () => !!(st.q || st.cat || st.diff || st.size || st.time || st.exam || st.sort !== "popular");
     const nFilters = () => ["cat", "diff", "size", "time"].filter((k) => st[k]).length + (st.tag ? 1 : 0);
     const syncUI = () => {
       $$("[data-src]", f).forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.src === st.src)));
@@ -214,7 +219,7 @@
     };
     const subjOf = (it) => (it.subj || (DATA.series && DATA.series[it.exam] && DATA.series[it.exam].subj) || "");
     const offMatch = (it) => {
-      if (st.src === "community" || st.tag) return false;    // 태그는 커뮤니티 태그
+      if (st.tag && !(it.tags || []).includes(st.tag)) return false;
       if (st.subj && subjOf(it) !== st.subj) return false;
       if (st.exam && it.exam !== st.exam) return false;
       if (st.cat && it.category !== st.cat) return false;
@@ -256,20 +261,20 @@
       $$(".lb-subj", groupsSec).forEach((sec) => (sec.hidden = !!st.subj && sec.dataset.subj !== st.subj));
       if (!find && st.subj) { const sec = $(`.lb-subj.is-shut[data-subj="${CSS.escape(st.subj)}"]`, groupsSec); if (sec) expandSubject(sec); }
       rails.hidden = find || !!st.subj;
-      const showFlat = find || cm.on;
+      const showFlat = find;
       flat.hidden = !showFlat;
-      $("#lb-all-h").textContent = find ? "찾은 모의고사" : "커뮤니티 모의고사";
+      $("#lb-all-h").textContent = "찾은 모의고사";
       if (!showFlat) return;
       // 공식: 찾기 보기에서만(묶음 보기의 공식은 위 묶음에 있다)
       if (!append) { shownOff = PAGE; cmPage = 1; }
-      if (find && st.src !== "community") {
+      if (find) {
         if (!append) grid.innerHTML = skel(3);
         const all = await allOfficial();
         if (my !== seq) return;
         offList = order(all.filter(offMatch));
       } else offList = [];
       let cmList = [];
-      const wantCm = cm.on && st.src !== "official" && (!append || shownOff >= offList.length);
+      const wantCm = false;   // 이용자 모의고사는 공식 목록에 섞지 않는다(모두의 모의고사로 분리)
       if (wantCm) {
         if (!append) grid.insertAdjacentHTML("beforeend", skel(2));
         try {
@@ -294,10 +299,10 @@
       const hasMore = shownOff < nOff || cmMore;
       if (hasMore) more.innerHTML = `<button type="button" class="pf-btn ghost" data-more>더 보기 <small>${shownOff < nOff ? `${Math.min(PAGE, nOff - shownOff)}개` : ""}</small></button>`;
       else if (!more.querySelector(".lb-err")) more.innerHTML = "";
-      $("#lb-count").textContent = cm.on ? (find && st.src !== "community" ? `공식 ${nOff}개 · 커뮤니티 ${nCm}${cmMore ? "개+" : "개"}` : `커뮤니티 ${nCm}${cmMore ? "개+" : "개"}`) : `공식 ${nOff}개`;
+      $("#lb-count").textContent = `공식 ${nOff}개`;
       const fpn = $("#lb-fp-n"); if (fpn) fpn.textContent = find ? `${nOff + nCm}${cmMore ? "+" : ""}개 보기` : "보기";
       empty.hidden = nOff + nCm > 0 || !!more.querySelector(".lb-err");
-      if (!empty.hidden) $("#lb-empty-s").textContent = cm.on ? "검색어나 필터를 바꿔 보세요. 원하는 시험이 없다면 직접 만들어 공개할 수도 있어요." : "검색어나 필터를 바꿔 보세요.";
+      if (!empty.hidden) $("#lb-empty-s").innerHTML = cm.on ? `검색어나 필터를 바꿔 보세요. 이용자가 만든 시험은 <a href="${href("community/index.html" + (st.q ? "?q=" + encodeURIComponent(st.q) : ""))}">모두의 모의고사</a>에서 찾을 수 있어요.` : "검색어나 필터를 바꿔 보세요.";
     }
     // 묶음 보기: 접혀 있던 과목 펼치기(시험 종류마다 회차 4개 + 더 보기)
     async function expandSubject(sec) {
@@ -371,38 +376,26 @@
     if (cm.on) {
       officialStats().then((s) => { fillStats(app, s); if (st.sort === "popular" && searching()) load(); });
       drawRails(rails, cm.user);
-      countCommunity();
     }
     // 과목 칩 줄: 고른 칩이 보이게
     const on = $(`#lb-schips [data-subj="${CSS.escape(st.subj)}"]`); if (on && st.subj) on.scrollIntoView({ block: "nearest", inline: "center" });
     await load();
-    async function countCommunity() {
-      // 전체 개수 API가 없어서 50개씩 세어 본다(최대 200)
-      let n = 0;
-      for (let p = 1; p <= 4; p++) {
-        try { const d = await A().api(`community/exams?limit=50&page=${p}`); n += (d.exams || []).length; if (!d.more) { $("#lb-cm-count").textContent = String(n); return; } } catch (e) { return; }
-      }
-      $("#lb-cm-count").textContent = n + "+";
-    }
   }
 
-  /* 레일: 이번 주 인기(공식+커뮤니티) · 새로 올라온 · 내 방 */
+  /* 레일: 이번 주 인기(공식만) · 모두의 모의고사 바로가기 · 내 방 */
   async function drawRails(box, user) {
     box.innerHTML = `<section class="lb-rail-sec"><div class="pf-sec-h"><h2>이번 주 인기</h2><span>최근 7일 완료 수</span></div><div class="lb-rail">${skel(3)}</div></section>`;
     const api = A().api;
-    const [wk, nw, st, rooms] = await Promise.all([
-      api("community/exams?sort=week&limit=8").catch(() => ({ exams: [] })),
-      api("community/exams?sort=new&limit=8").catch(() => ({ exams: [] })),
+    const [st, rooms] = await Promise.all([
       officialStats(),
       user ? api("me/rooms").catch(() => ({ rooms: [] })) : Promise.resolve(null),
     ]);
-    const hot = [...(await allOfficial()).filter((x) => x.scoring !== undefined).map((x) => ({ o: x, w: (st[x.key] && st[x.key].week) || 0, p: (st[x.key] && st[x.key].plays) || 0 })),
-      ...(wk.exams || []).map((e) => ({ c: e, w: +e.week || 0, p: +e.plays || 0 }))].sort((a, b) => b.w - a.w || b.p - a.p).slice(0, 8);
+    const hot = (await allOfficial()).filter((x) => x.scoring !== undefined).map((x) => ({ o: x, w: (st[x.key] && st[x.key].week) || 0, p: (st[x.key] && st[x.key].plays) || 0 }))
+      .sort((a, b) => b.w - a.w || b.p - a.p).slice(0, 8);
     let h = "";
-    if (hot.length) h += `<section class="lb-rail-sec" aria-labelledby="lb-r1"><div class="pf-sec-h"><h2 id="lb-r1">이번 주 인기</h2><span>공식 + 커뮤니티 · 최근 7일 완료 수</span></div>
+    if (hot.length) h += `<section class="lb-rail-sec" aria-labelledby="lb-r1"><div class="pf-sec-h"><h2 id="lb-r1">이번 주 인기</h2><span>공식 모의고사 · 최근 7일 완료 수</span></div>
       <div class="lb-rail" tabindex="0" aria-label="이번 주 인기 모의고사">${hot.map((x, i) => `<div class="lb-rank"><span class="lb-rank-n" aria-hidden="true">${i + 1}</span>${x.o ? officialCardHTML(x.o) : communityCardHTML(x.c)}</div>`).join("")}</div></section>`;
-    if ((nw.exams || []).length) h += `<section class="lb-rail-sec" aria-labelledby="lb-r2"><div class="pf-sec-h"><h2 id="lb-r2">새로 올라온</h2><span>이용자가 만든 최신 모의고사</span></div>
-      <div class="lb-rail" tabindex="0" aria-label="새로 올라온 모의고사">${nw.exams.map(communityCardHTML).join("")}</div></section>`;
+    h += `<a class="lb-cm-off lb-cm-go" href="${href("community/index.html")}">${IC.users}<div><b>모두의 모의고사</b><span>이용자가 포인트로 만들어 공개한 모의고사·강의는 공식 모의고사와 따로 모여 있어요. 나만의 모의고사를 만들어 공개할 수도 있어요.</span></div></a>`;
     if (rooms) {
       const rs = rooms.rooms || [];
       h += `<section class="lb-rail-sec" aria-labelledby="lb-r3"><div class="pf-sec-h"><h2 id="lb-r3">내 방</h2><span><a href="${href("community/rooms.html")}">방 전체</a></span></div>
@@ -425,20 +418,8 @@
     if (pop) fillMine(pop);
     recommend();
     const bk = await backend();
-    if (!bk.available) {
-      const off = $("#home-cm-off");
-      if (off && DATA.backend) off.hidden = false;
-      return;
-    }
-    if (pop) {
-      officialStats().then((s) => fillStats(pop, s));
-      pop.insertAdjacentHTML("beforeend", skel(2));
-      try {
-        const d = await A().api("community/exams?sort=week&limit=6");
-        $$(".lb-skel", pop).forEach((x) => x.remove());
-        pop.insertAdjacentHTML("beforeend", (d.exams || []).slice(0, 6).map(communityCardHTML).join(""));
-      } catch (e) { $$(".lb-skel", pop).forEach((x) => x.remove()); }
-    }
+    if (!bk.available) return;
+    if (pop) officialStats().then((s) => fillStats(pop, s));   // 홈 인기 목록도 공식만(이용자 모의고사는 모두의 모의고사에)
   }
   // [ia-nav] 이 브라우저에 시험 기록(풀던 시험·결과)이 하나라도 있나
   function hasLocal() { return keys().some((k) => /^mocklab-(teps|exam-[a-z0-9-]+)-run-|^mocklab-(teps|exam-[a-z0-9-]+)-v1$|^hy-grad-eng/.test(k)); }

@@ -164,3 +164,22 @@
 .cm-wrap>h2{font-size:20px;letter-spacing:-.01em;margin:32px 0 10px}
 .cm-wrap>p,.cm-wrap>ul{line-height:1.75;font-size:15px;max-width:72ch}
 .cm-wrap>ul{padding-left:20px}
+
+/* 모두의 모의고사 허브(community/index.html) · 이용자 강의(community/lecture.html) */
+.cm-hub-head{display:flex;gap:16px;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;margin-bottom:6px}
+.cm-hub-head>div:first-child{flex:1 1 420px;min-width:0}
+.cm-hub-make{margin:0 0 14px}
+.cm-tabs{display:flex;gap:4px;border-bottom:1px solid var(--lab-rule);margin:6px 0 14px;overflow-x:auto}
+.cm-tabs button{appearance:none;border:0;background:none;padding:10px 14px;font:600 15px var(--lab-sans);color:var(--lab-muted);border-bottom:2px solid transparent;margin-bottom:-1px;cursor:pointer;white-space:nowrap;min-height:44px}
+.cm-tabs button[aria-selected="true"]{color:var(--lab-ink);border-bottom-color:var(--lab-omr)}
+.cm-hub-tools{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
+.cm-hub-tools[hidden],.cm-hub-tags[hidden]{display:none}
+.cm-hub-tools input[type=search]{flex:1 1 220px;min-height:40px;padding:0 12px;border:1px solid var(--lab-rule-strong);border-radius:var(--lab-r-pill);background:var(--lab-paper);color:var(--lab-ink);font:15px var(--lab-sans)}
+.cm-hub-tools select{min-height:40px;padding:0 10px;border:1px solid var(--lab-rule-strong);border-radius:var(--lab-r-pill);background:var(--lab-paper);color:var(--lab-ink);font:14px var(--lab-sans)}
+.cm-hub-tags{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}
+.cm-empty-big{grid-column:1/-1;display:flex;flex-direction:column;gap:8px;align-items:flex-start;padding:22px;border:1px dashed var(--lab-rule-strong);border-radius:var(--lab-r-lg);color:var(--lab-muted);line-height:1.6}
+.cm-empty-big b{color:var(--lab-ink);font-size:16px}
+.cm-mine-list{grid-column:1/-1}
+#cm-hub-more{display:flex;justify-content:center;margin-top:16px}
+.cm-lec-stage{margin:14px 0 4px}
+.cm-outline{margin:0;padding-left:22px;line-height:1.8;color:var(--lab-ink)}

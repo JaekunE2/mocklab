@@ -8,6 +8,9 @@
  * 단일 강의 페이지(정적 글 페이지에 끼워 넣기): data-single="<id>" data-page-href="{id}.html" — 해시를 쓰지 않고 그 강의만 띄운다. ?export=1#/v/<id> 는 화면만 띄우는 녹화 모드(window.LecturePlayer.renderAt).
  * 모든 화면 상태는 음성의 현재 시각 t 하나로 계산한다(render(t)) — 그래서 시크·배속·녹화가 같은 코드로 맞는다.
  * 기록은 localStorage("mocklab-lectures-v1")에만: {pos,max,done,quiz,cc,rate,last}
+ * [user-lec] 이용자 강의(모두의 모의고사): data-src-api="…/api/community/lectures/{id}/data" data-single="<id>" — 음성 파일 없이
+ *   원고를 서버에서 받아 시각을 글 길이로 계산(timeLecture)하고, 브라우저 음성 합성(Web Speech)으로 읽는 가짜 Audio(speechClock)를 쓴다.
+ *   음성 합성이 없거나 '음성 끄기'면 자막만 시각대로 흐른다. 말이 예상보다 길면 화면 시각이 그 구간 끝에서 기다린다.
  */
 (function () {
   "use strict";
@@ -25,6 +28,7 @@
   const PAGE_HREF = DS.pageHref || "";
   const vHref = (id) => (PAGE_HREF ? PAGE_HREF.replace("{id}", id) : "#/v/" + id);
   const EXPORT = /[?&]export=1/.test(location.search);
+  const TTS = !!DS.srcApi;                  // [user-lec]
   const W = 960, H = 540;                   // 무대 논리 크기(16:9)
   const RATES = [0.75, 1, 1.25, 1.5];
   const LET = /^(eju|jlpt)$/.test(DS.subject) /* [jlpt] */ ? ["1", "2", "3", "4", "5"] : ["a", "b", "c", "d", "e"];   // [eju-lec] EJU는 선택지 번호 1–4
@@ -43,7 +47,7 @@
   function load() {
     try {
       const v = JSON.parse(localStorage.getItem(KEY)) || {};
-      return { pos: v.pos || {}, max: v.max || {}, done: v.done || {}, quiz: v.quiz || {}, cc: v.cc !== false, rate: RATES.includes(v.rate) ? v.rate : 1, last: v.last || null };
+      return { pos: v.pos || {}, max: v.max || {}, done: v.done || {}, quiz: v.quiz || {}, cc: v.cc !== false, rate: RATES.includes(v.rate) ? v.rate : 1, last: v.last || null, mute: !!v.mute };
     } catch (e) { return { pos: {}, max: {}, done: {}, quiz: {}, cc: true, rate: 1, last: null }; }
   }
   function save() { if (EXPORT) return; try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
@@ -81,6 +85,7 @@
     note: svg('<circle cx="8" cy="8" r="6"/><path d="M8 7.2V11M8 5v.1"/>'),
     left: svg('<path d="M10 4L6 8l4 4"/>'),
     restart: svg('<path d="M2.5 8a5.5 5.5 0 1 0 1.7-4"/><path d="M2.5 2.5V5H5"/>'),
+    voice: svg('<path d="M2.5 6h2.5L8.5 3v10L5 10H2.5z"/><path d="M11 5.5a3.5 3.5 0 0 1 0 5M12.8 3.5a6 6 0 0 1 0 9"/>'),   // [user-lec]
     pin: svg('<path d="M8 14s4.5-4.2 4.5-7.5a4.5 4.5 0 0 0-9 0C3.5 9.8 8 14 8 14z"/><circle cx="8" cy="6.5" r="1.6"/>'),
   };
   const secOf = (k) => SECS[k] || { name: k, c: "var(--lab-accent)" };
@@ -352,6 +357,7 @@
     h += `<span class="lp-time"><span class="lp-now">0:00</span> / ${mmss(dur)}</span>`;
     h += `<span class="lp-chap"></span>`;
     h += `<label class="lp-rate-l"><span class="lab-sr">재생 속도</span><select class="lp-rate">${RATES.map((r) => `<option value="${r}"${r === st.rate ? " selected" : ""}>${r}×</option>`).join("")}</select></label>`;
+    if (TTS) h += `<button type="button" class="lp-b lp-voice" data-act="voice" aria-pressed="${!st.mute}" aria-label="음성 읽기" title="음성 읽기 켜기·끄기(끄면 자막만)">${IC.voice}</button>`;   // [user-lec]
     h += `<button type="button" class="lp-b" data-act="cc" aria-pressed="${st.cc}" aria-label="자막">${IC.cc}</button>`;
     h += `<button type="button" class="lp-b" data-act="fs" aria-label="전체 화면">${IC.full}</button>`;
     h += `</div></div></div>`;   // ctrl, video
@@ -369,6 +375,7 @@
       m.practice.forEach((p) => { h += `<li><a href="${esc(PRACTICE_BASE + p.href)}">${IC.go}<span><b>${esc(p.label)}</b>${p.note ? `<small>${esc(p.note)}</small>` : ""}</span></a></li>`; });
       h += `</ul></section>`;
     }
+    if (TTS) h += `<p class="tp-hint lp-ai lp-tts-note">이용자가 만든 강의예요. 내레이션은 이 기기의 음성 합성으로 읽어요${window.speechSynthesis ? "" : " — 이 브라우저는 음성 합성을 지원하지 않아 <b>자막으로만</b>보여요"}. 운영자가 내용의 정확성을 확인하지 않아요.</p>`;   // [user-lec]
     if (!SINGLE) h += `<p class="tp-hint lp-ai">내레이션과 예문 음성은 AI 합성 음성(Supertonic)으로 만들었습니다. 예문과 퀴즈는 모의고사랩이 새로 쓴 것입니다.</p>`;
     h += SINGLE ? `</div>` : `</div><nav class="lp-pn"><a class="lp-pn-a" href="#/">${IC.left}<span><small>목록</small>영상 강의 전체</span></a>${next ? `<a class="lp-pn-a next" href="${esc(vHref(next.id))}"><span><small>다음 강의</small>${esc(next.title)}</span>${IC.go}</a>` : ""}</nav>`;
     h += `</article>`;
@@ -377,9 +384,11 @@
 
     const Q = (sel) => app.querySelector(sel);
     const stage = Q(".lp-stage"), screen = Q(".lp-screen"), video = Q(".lp-video");
-    const audio = new Audio();
-    audio.preload = "metadata";      // 강의 음성(수 MB)은 재생을 누를 때 받는다 — 글만 읽는 방문(휴대폰 데이터)을 아끼려고
-    audio.src = BASE + m.id + "/" + (lec.audio || "audio.mp3");
+    const audio = TTS ? speechClock(lec) : new Audio();   // [user-lec]
+    if (!TTS) {
+      audio.preload = "metadata";      // 강의 음성(수 MB)은 재생을 누를 때 받는다 — 글만 읽는 방문(휴대폰 데이터)을 아끼려고
+      audio.src = BASE + m.id + "/" + (lec.audio || "audio.mp3");
+    }
     audio.playbackRate = st.rate;
     const C = cur = {
       lec, meta, dur, audio, stage, video, scenes: compile(lec, stage), si: -1, prevT: 0, gate: null, raf: 0, lastSave: 0,
@@ -412,7 +421,7 @@
     } else C.ui.bigT.textContent = "강의 시작";
     seek(C.resume || 0, true);
     updateDone();
-    offlineButton(C, m);
+    if (!TTS) offlineButton(C, m);
 
     // 이벤트
     app.querySelector(".lp-player").addEventListener("click", onClick);
@@ -421,7 +430,7 @@
     audio.addEventListener("pause", () => { if (C.swapping) return; clearTimeout(C.gateTimer); C.seekT = posNow(C); setPlaying(false); persist(true); });
     audio.addEventListener("ended", () => {
       onEnded();
-      if (window.MocklabApp && window.MocklabApp.cacheAfterPlay) window.MocklabApp.cacheAfterPlay(audio.currentSrc);
+      if (!TTS && window.MocklabApp && window.MocklabApp.cacheAfterPlay) window.MocklabApp.cacheAfterPlay(audio.currentSrc);
     });
     audio.addEventListener("timeupdate", () => { if (audio.paused) return; tick(); });
     audio.addEventListener("error", () => { if (!C.blobbing) C.ui.bigT.textContent = "음성을 불러오지 못했어요"; });
@@ -625,6 +634,7 @@
       case "restart": st.quiz[C.meta.id] = {}; save(); Object.keys(C.quizEls).forEach(paintQuiz); C.resume = 0; seek(0); play(); break;
       case "back": seek(curT() - 5); break;
       case "fwd": seek(curT() + 5); break;
+      case "voice": st.mute = !st.mute; save(); b.setAttribute("aria-pressed", String(!st.mute)); if (C.audio.setMute) C.audio.setMute(st.mute); break;   // [user-lec]
       case "cc": st.cc = !st.cc; save(); C.video.dataset.cc = st.cc ? "on" : "off"; b.setAttribute("aria-pressed", st.cc); break;
       case "fs": fullscreen(); break;
     }
@@ -761,6 +771,123 @@
   };
   if (EXPORT) document.documentElement.classList.add("lp-export");
 
+  /* =================== [user-lec] 이용자 강의: 시각 계산 + 음성 합성 시계 =================== */
+  // 장면 시작 → 0.45초 → 구간1 → gap(0.28) → 구간2 … → hold(0.7) → 다음 장면 (lecture_tts.py와 같은 규칙, 구간 길이만 글 길이로 어림)
+  function timeLecture(lec) {
+    let t = 0;
+    lec.scenes.forEach((sc) => {
+      sc.say = sc.say || []; sc.els = sc.els || [];
+      sc.t0 = t;
+      let u = t + 0.45;
+      sc.say.forEach((g) => {
+        const txt = String(g.say || plain(g.text || ""));
+        const cps = g.lang === "en" ? 14 : g.lang === "ja" ? 8 : 7;
+        g.t0 = u; g.t1 = u + Math.max(1.2, txt.length / cps);
+        u = g.t1 + (g.gap != null ? +g.gap : 0.28);
+      });
+      sc.t1 = (sc.say.length ? sc.say[sc.say.length - 1].t1 : t + 1.5) + (sc.hold != null ? +sc.hold : 0.7);
+      t = sc.t1;
+    });
+    lec.duration = t;
+    return lec;
+  }
+  // Audio 대신 쓰는 시계: play·pause·currentTime·playbackRate·paused·이벤트(play/pause/timeupdate/ended)만 흉내 낸다
+  function speechClock(lec) {
+    const segs = lec.scenes.flatMap((sc) => sc.say);
+    const synth = window.speechSynthesis && window.SpeechSynthesisUtterance ? window.speechSynthesis : null;
+    const L = {};
+    let base = 0, wall = 0, paused = true, rate = 1, speaking = -1, holdTo = null, holdTimer = 0, iv = 0, mute = !!st.mute, voices = null;
+    const fire = (ev) => (L[ev] || []).slice().forEach((f) => { try { f({ type: ev }); } catch (e) { console.warn(e); } });
+    const segAt = (x) => segs.findIndex((g) => x >= g.t0 - 1e-3 && x < g.t1);
+    const anchor = (x) => { base = x; wall = performance.now(); };
+    function now() {
+      if (paused) return base;
+      let x = base + ((performance.now() - wall) / 1000) * rate;
+      if (holdTo != null && x > holdTo) x = holdTo;
+      return Math.min(x, lec.duration);
+    }
+    function pickVoice(lang) {
+      if (!voices || !voices.length) voices = synth.getVoices() || [];
+      const k = lang.slice(0, 2);
+      return voices.find((v) => v.lang === lang && v.localService) || voices.find((v) => v.lang === lang) || voices.find((v) => (v.lang || "").slice(0, 2) === k) || null;
+    }
+    function stopSpeech() { speaking = -1; holdTo = null; clearTimeout(holdTimer); if (synth) { try { synth.cancel(); } catch (e) {} } }
+    function release(i, g) {   // 말이 끝남: 일찍 끝났으면 구간 끝으로 건너뛰고, 붙잡고 있었으면 놓는다
+      if (speaking !== i) return;
+      clearTimeout(holdTimer);
+      const x = now();
+      holdTo = null;
+      if (!paused) anchor(Math.max(x, g.t1 - 0.02));
+    }
+    function speak(i) {
+      stopSpeech();
+      speaking = i;
+      if (!synth || mute) return;
+      const g = segs[i];
+      const u = new SpeechSynthesisUtterance(String(g.say || plain(g.text || "")));
+      u.lang = g.lang === "en" ? "en-US" : g.lang === "ja" ? "ja-JP" : "ko-KR";
+      const v = pickVoice(u.lang); if (v) u.voice = v;
+      u.rate = rate;
+      holdTo = g.t1 - 0.05;        // 말이 끝날 때까지 이 구간 끝(퀴즈 멈춤 지점) 바로 앞에서 기다린다
+      u.onend = u.onerror = () => release(i, g);
+      // onend가 오지 않는 브라우저 대비: 예상 길이의 2.5배 + 3초가 지나면 놓는다
+      holdTimer = setTimeout(() => release(i, g), (((g.t1 - g.t0) * 2.5) / rate + 3) * 1000);
+      try { synth.speak(u); } catch (e) { holdTo = null; }
+    }
+    function tick() {
+      const x = now();
+      if (x >= lec.duration - 1e-3) {
+        stopSpeech(); anchor(lec.duration); paused = true; clearInterval(iv);
+        fire("timeupdate"); fire("pause"); fire("ended");
+        return;
+      }
+      const i = segAt(x);
+      if (i >= 0 && i !== speaking) speak(i);
+      fire("timeupdate");
+    }
+    if (synth && synth.addEventListener) synth.addEventListener("voiceschanged", () => { voices = null; });
+    return {
+      src: "", currentSrc: "", preload: "none", readyState: 4, duration: lec.duration,
+      seekable: { length: 1, start: () => 0, end: () => lec.duration },
+      get paused() { return paused; },
+      get currentTime() { return now(); },
+      set currentTime(x) { const was = !paused; stopSpeech(); anchor(Math.max(0, Math.min(lec.duration, +x || 0))); if (was) tick(); },
+      get playbackRate() { return rate; },
+      set playbackRate(r) { anchor(now()); rate = +r || 1; if (!paused && speaking >= 0) { const i = speaking; anchor(segs[i].t0); speak(i); } },
+      play() {
+        if (!paused) return Promise.resolve();
+        const x = base >= lec.duration - 0.05 ? 0 : base;
+        const i = segAt(x);
+        anchor(i >= 0 ? segs[i].t0 : x);       // 구간 가운데서 다시 시작하면 그 구간을 처음부터 읽는다
+        paused = false; speaking = -1;
+        clearInterval(iv); iv = setInterval(tick, 80);
+        fire("play"); tick();
+        return Promise.resolve();
+      },
+      pause() { if (paused) return; anchor(now()); paused = true; clearInterval(iv); stopSpeech(); fire("pause"); },
+      setMute(on) { mute = !!on; if (!paused) { const i = speaking; stopSpeech(); if (i >= 0) { anchor(segs[i].t0); speak(i); } } },
+      addEventListener(ev, fn, opt) {
+        const list = (L[ev] = L[ev] || []);
+        if (opt && opt.once) { const w = (e) => { this.removeEventListener(ev, w); fn(e); }; list.push(w); } else list.push(fn);
+      },
+      removeEventListener(ev, fn) { L[ev] = (L[ev] || []).filter((f) => f !== fn); },
+      removeAttribute() {}, load() {},
+    };
+  }
+  if (TTS) {
+    const qid = new URLSearchParams(location.search).get("id") || DS.single || "";
+    window.LecturePlayer.ready = (/^[a-z0-9-]{2,40}$/.test(qid) ? fetch(DS.srcApi.replace("{id}", encodeURIComponent(qid)), { credentials: "same-origin", cache: "no-store" }) : Promise.reject(new Error("id")))
+      .then((r) => r.json().then((d) => { if (!r.ok || !d || d.ok === false) throw new Error((d && d.error) || "HTTP " + r.status); return d; }))
+      .then((d) => {
+        const lec = timeLecture({ meta: Object.assign({}, d.meta, { id: qid }), scenes: d.scenes || [] });
+        const m = lec.meta;
+        INDEX = [{ id: qid, title: m.title, sec: m.sec || "ALL", level: m.level, summary: m.summary, duration: lec.duration, scenes: lec.scenes.map((s) => ({ id: s.id, title: s.title })), _i: 0 }];
+        document.body.dataset.lpView = "player";
+        buildPlayer(lec, INDEX[0]);
+        return true;
+      })
+      .catch((e) => { app.innerHTML = `<p class="tp-hint">강의를 불러오지 못했어요. ${esc(e && e.message !== "id" ? e.message : "")}</p>`; return false; });
+  } else   // [/user-lec]
   window.LecturePlayer.ready = fetch(BASE + "index.json", { cache: "no-cache" })
     .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then((d) => {

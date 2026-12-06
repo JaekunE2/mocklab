@@ -342,3 +342,4 @@ a.lb-tool:hover{border-color:var(--lab-ink)}
 .hs-how{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:14.5px;color:var(--lab-muted);line-height:1.6}
 .hs-how b{color:var(--lab-ink);margin-right:8px}
 /* [/ia-nav] */
+.lb-cm-go{text-decoration:none}.lb-cm-go:hover{border-color:var(--lab-omr);color:var(--lab-ink)}

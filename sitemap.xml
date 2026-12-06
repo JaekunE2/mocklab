@@ -6,8 +6,8 @@
   <url><loc>https://jaekune2.github.io/mocklab/eju/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/eju/lectures</loc><lastmod>2026-10-07</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/eju/lessons</loc><lastmod>2026-10-07</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/exams</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/exams</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/dict</loc><lastmod>2026-10-07</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/lectures</loc><lastmod>2026-10-07</lastmod></url>
@@ -29,7 +29,7 @@
   <url><loc>https://jaekune2.github.io/mocklab/teps/plan</loc><lastmod>2026-11-06</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/teps/score</loc><lastmod>2026-11-06</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/teps/voca</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/terms</loc><lastmod>2026-10-03</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/terms</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/exam/teps-t1</loc><lastmod>2026-10-01</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/exam/teps-t2</loc><lastmod>2026-10-02</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/exam/teps-t3</loc><lastmod>2026-10-03</lastmod></url>
@@ -54,88 +54,99 @@
   <url><loc>https://jaekune2.github.io/mocklab/exam/jlptn2-r2</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/exam/jlptn1-r1</loc><lastmod>2026-10-07</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/exam/jlptn1-r2</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/map</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/time-65</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/plan</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-p1</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-p2</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-traps</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-p1-dissect</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-dict</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-p3</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-p45</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-p45-first</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/v-p1</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/v-cards-colloq</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/v-p2</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/v-colloc-drill</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/v-method</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/g-agree-tense</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/g-sva-parse</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/g-part-rel</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/g-parse-rel</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/g-mood-inv</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/g-p3</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/g-p3-hints</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/r-parse-long</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/r-p1</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/r-p1-first</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/r-p2</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/r-p34</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/r-p34-traps</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-l-p1</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-l-p2</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-l-p3</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-l-p4</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-l-p5</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-v</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-g12</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-g3</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-r-p1</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-r-p2</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-r-p3</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-r-p4</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/adv-550</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-adv-intent</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-adv-idiom</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-adv-accent</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-adv-p45</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/v-adv-nuance</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/v-adv-form</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/v-adv-phrasal</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/g-adv-invert</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/g-adv-mood-voice</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/g-adv-p3</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/r-adv-infer</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/r-adv-connect</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-flow</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-source</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-prehistory</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-three-kingdoms</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-north-south</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-goryeo-politics</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-goryeo-foreign</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-joseon-early</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-joseon-politics</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-late-joseon</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-modern-reform</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-modern-order</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-colonial</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-contemporary</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-theme-land</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-theme-edu</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-theme-foreign</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-theme-region</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-heritage</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-compare</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-strategy</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-exam-traps</loc><lastmod>2026-10-04</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/map</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/time-65</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/plan</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/two-left</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-p1</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-p2</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-traps</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-p1-dissect</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-dict</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-p3</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-p45</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-p45-first</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-notes</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/v-p1</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/v-cards-colloq</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/v-p2</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/v-colloc-drill</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/v-method</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/g-agree-tense</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/g-sva-parse</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/g-part-rel</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/g-parse-rel</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/g-conj-prep</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/g-mood-inv</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/g-p3</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/g-p3-hints</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/r-parse-long</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/r-p1</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/r-p1-first</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/r-p2</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/r-p34</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/r-p34-traps</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/r-paraphrase</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-l-p1</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-l-p2</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-l-p3</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-l-p4</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-l-p5</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-v</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-g12</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-g3</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-r-p1</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-r-p2</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-r-p3</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/wt-r-p4</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/adv-550</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-adv-intent</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-adv-idiom</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-adv-accent</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/l-adv-p45</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/v-adv-nuance</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/v-adv-form</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/v-adv-phrasal</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/g-adv-invert</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/g-adv-mood-voice</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/g-adv-p3</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/r-adv-infer</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/teps/lessons/r-adv-connect</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-flow</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-source</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-prehistory</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-three-kingdoms</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-north-south</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-ancient-culture</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-goryeo-politics</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-goryeo-foreign</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-goryeo-culture</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-joseon-early</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-joseon-early-culture</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-joseon-politics</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-late-joseon</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-late-joseon-culture</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-modern-reform</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-modern-order</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-colonial</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-contemporary</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-theme-land</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-theme-edu</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-theme-foreign</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-theme-region</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-heritage</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-compare</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-strategy</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lessons/kh-exam-traps</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/kh/lectures/kh-prehistory</loc><lastmod>2026-10-04</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/kh/lectures/kh-three-kingdoms</loc><lastmod>2026-10-04</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/kh/lectures/kh-north-south</loc><lastmod>2026-10-04</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/kh/lectures/kh-goryeo-early</loc><lastmod>2026-10-21</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/kh/lectures/kh-goryeo-foreign</loc><lastmod>2026-10-21</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/kh/lectures/kh-goryeo-late</loc><lastmod>2026-10-21</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lectures/kh-joseon-early</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lectures/kh-joseon-war</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/kh/lectures/kh-joseon-late</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/kh/dict/ancient</loc><lastmod>2026-10-04</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/kh/dict/goryeo</loc><lastmod>2026-10-04</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/kh/dict/joseon-early</loc><lastmod>2026-10-04</lastmod></url>
@@ -144,15 +155,19 @@
   <url><loc>https://jaekune2.github.io/mocklab/kh/dict/colonial</loc><lastmod>2026-10-04</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/kh/dict/contemporary</loc><lastmod>2026-10-04</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/kh/credits</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-overview</loc><lastmod>2026-10-07</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-reading</loc><lastmod>2026-10-07</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-listening</loc><lastmod>2026-10-07</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-kijutsu</loc><lastmod>2026-10-07</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-math-mark</loc><lastmod>2026-10-07</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-connectives</loc><lastmod>2026-10-07</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-course2</loc><lastmod>2026-10-07</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-sogo</loc><lastmod>2026-10-07</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-rika</loc><lastmod>2026-10-07</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-overview</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-reading</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-listening</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-kijutsu</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-math-mark</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-connectives</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-course2</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-sogo</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-rika</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-zuhyo</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-math-prob</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-sogo-seiji</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-chem-mol</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/eju/lectures/eju-overview</loc><lastmod>2026-10-06</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/eju/lectures/eju-reading-types</loc><lastmod>2026-10-07</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/eju/lectures/eju-math-course</loc><lastmod>2026-10-07</lastmod></url>
@@ -169,13 +184,16 @@
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/lessons/jlpt-bunmyaku-kango</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/lessons/jlpt-bunmyaku-wago</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/lessons/jlpt-fukushi</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/jlpt/lessons/jlpt-onomatope</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/lessons/jlpt-iikae</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/lessons/jlpt-iikae-phrase</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/jlpt/lessons/jlpt-kanyouku-body</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/lessons/jlpt-youhou</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/lessons/jlpt-youhou-kango</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/lessons/jlpt-wt-vocab</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/lessons/jlpt-grammar-connect</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/lessons/jlpt-grammar-traps</loc><lastmod>2026-11-26</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/jlpt/lessons/jlpt-g-keishiki</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/lessons/jlpt-g-n2-time-cond</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/lessons/jlpt-g-n2-judge</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/lessons/jlpt-g-n2-relation</loc><lastmod>2026-11-26</lastmod></url>
@@ -204,9 +222,12 @@
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/lessons/jlpt-listening-dictation</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/lessons/jlpt-listening-strategy</loc><lastmod>2026-11-26</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/lectures/jlpt-structure</loc><lastmod>2026-10-07</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/jlpt/lectures/jlpt-vocab</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/lectures/jlpt-star</loc><lastmod>2026-10-07</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/lectures/jlpt-n2-grammar</loc><lastmod>2026-10-07</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/jlpt/lectures/jlpt-n1-grammar</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/lectures/jlpt-reading</loc><lastmod>2026-10-07</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/jlpt/lectures/jlpt-claim</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/lectures/jlpt-listening</loc><lastmod>2026-10-07</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/teps/lectures/l-traps</loc><lastmod>2026-10-02</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/teps/lectures/l-p3</loc><lastmod>2026-10-02</lastmod></url>

@@ -2,7 +2,9 @@
  *  - 백엔드 확인: GET api/status 한 번. 정적 서버·백엔드 없는 배포는 빌드가 넣은 site/api/status({"app":"static"})를 받아 조용히 꺼진다
  *    (콘솔 오류 없음). 꺼졌다는 판단은 이 탭(sessionStorage)에 5분 동안 기억한다.
  *  - 머리말 계정 단추(로그인 / 머리글자 동그라미 + 포인트) → 메뉴(포인트·출석·내 학습·커뮤니티·방·로그아웃)
- *  - 로그인 시트: Google Identity Services(필요할 때만 스크립트를 불러옴), 개발용 로그인(서버가 dev_login일 때만)
+ *  - 로그인 시트: Google Identity Services(필요할 때만 스크립트를 불러옴), 카카오(서버에 KAKAO_REST_KEY가 있을 때만 — 인가 코드 방식이라
+ *    /api/auth/kakao/start로 이동했다가 ?login=kakao[&bonus=N] / ?login=kakao_error&why=…를 달고 돌아온다), 개발용 로그인(서버가 dev_login일 때만)
+ *  - 백엔드 없는 배포(GitHub Pages 등)에 config "backend_origin"이 있으면: 머리말에 '로그인' 링크만 — 같은 페이지의 계정 서버 사이트로 보낸다
  *  - 기록 동기화: 로그인 후 이 브라우저의 기록(풀이·VOCA·레슨·강의)을 한 번 올릴지 묻고, 이후 바뀐 것만 주고받는다
  *  - 응시 토큰: 실행기가 보내는 mocklab:run-start / mocklab:run-submit 이벤트를 받아 서버에 시작·제출을 알린다(포인트·순위표)
  *  공개 API: window.MocklabAccount  { ready, available, user, api(), openLogin(), logout(), refresh(), on(), toast() }
@@ -11,6 +13,7 @@
   "use strict";
   const me = document.currentScript;
   const ROOT = (me && me.dataset.root) || "./";
+  const ORIGIN = ((me && me.dataset.backendOrigin) || "").replace(/\/+$/, "");   // 계정 서버가 있는 다른 사이트(정적 배포용)
   const API = new URL(ROOT + "api/", location.href).href;
   const ss = { get(k) { try { return sessionStorage.getItem(k); } catch (_) { return null; } }, set(k, v) { try { sessionStorage.setItem(k, v); } catch (_) {} } };
   const ls = {
@@ -76,9 +79,29 @@
     await loadCSS();
     renderHeader();
     done(true);
-    if (Acct.user) afterLogin(false);
+    const back = loginReturn();
+    if (Acct.user) afterLogin(back === "ok");
+  }
+  /* 카카오 로그인에서 돌아옴: ?login=kakao[&bonus=N] 또는 ?login=kakao_error&why=… → 알림 후 주소에서 지운다 */
+  function loginReturn() {
+    const q = new URLSearchParams(location.search);
+    const v = q.get("login");
+    if (!v || !/^kakao/.test(v)) return "";
+    const bonus = +q.get("bonus") || 0, why = q.get("why") || "";
+    ["login", "bonus", "why"].forEach((k) => q.delete(k));
+    try { history.replaceState(history.state, "", location.pathname + (q.toString() ? "?" + q : "") + location.hash); } catch (e) {}
+    if (v === "kakao" && Acct.user) {
+      toast(bonus ? `반가워요, ${Acct.user.nickname}님! 첫 로그인 +${bonus}P` : `${Acct.user.nickname}님, 카카오로 로그인했어요.`);
+      emit("account", { available: true, user: Acct.user, login: true });
+      return "ok";
+    }
+    const MSG = { denied: "카카오 로그인을 취소했어요.", state: "로그인 시간이 지났거나 다른 창에서 시작했어요. 다시 시도해 주세요.", banned: "이용이 제한된 계정이에요.",
+      rate: "로그인 시도가 너무 잦아요. 잠시 뒤 다시 해 주세요.", not_configured: "카카오 로그인이 아직 설정되지 않았어요." };
+    setTimeout(() => toast(MSG[why] || "카카오 로그인에 실패했어요. 잠시 뒤 다시 해 주세요."), 300);
+    return "error";
   }
   function done(av) {
+    if (!av && ORIGIN && ORIGIN !== location.origin) remoteLogin();
     document.documentElement.classList.toggle("has-api", av);
     resolveReady({ available: av, user: Acct.user });
     emit("account", { available: av, user: Acct.user });
@@ -102,6 +125,24 @@
     return Acct.user;
   }
 
+  /* 정적 배포 + backend_origin: 로그인·포인트·모두의 모의고사는 계정 서버 사이트(같은 페이지)에서 */
+  function remoteLogin() {
+    const el = document.getElementById("lab-acct");
+    if (!el) return;
+    let rel = "";
+    try {
+      const base = new URL(ROOT, location.href).pathname;
+      rel = location.pathname.startsWith(base) ? location.pathname.slice(base.length) : "";
+    } catch (e) { rel = ""; }
+    if (!/^[\w\-./%]*$/.test(rel)) rel = "";
+    loadCSS().then(() => {
+      el.hidden = false;
+      document.documentElement.classList.add("has-acct");
+      const host = ORIGIN.replace(/^https?:\/\//, "");
+      el.innerHTML = `<a class="lab-acct-login" href="${esc(ORIGIN + "/" + rel + location.search)}" title="로그인·포인트·모두의 모의고사는 ${esc(host)}에서 열려요">로그인</a>`;
+    });
+  }
+
   /* ---------- 머리말 ---------- */
   const slot = () => document.getElementById("lab-acct");
   let menuOpen = false;
@@ -119,12 +160,13 @@
         <span class="lab-av" style="--av:${COLORS[u.color % COLORS.length]}" aria-hidden="true">${esc(u.initial)}</span><span class="lab-acct-pts">${fmtP(u.balance)}</span></button>
       <div class="lab-acct-menu" role="menu" hidden>
         <div class="lab-acct-who"><span class="lab-av lg" style="--av:${COLORS[u.color % COLORS.length]}" aria-hidden="true">${esc(u.initial)}</span>
-          <div><b>${esc(u.nickname)}</b><small>${u.role === "admin" ? "관리자 · " : ""}${u.provider === "google" ? "Google 계정" : u.provider === "dev" ? "개발용 계정" : esc(u.provider)}</small></div></div>
+          <div><b>${esc(u.nickname)}</b><small>${u.role === "admin" ? "관리자 · " : ""}${u.provider === "google" ? "Google 계정" : u.provider === "kakao" ? "카카오 계정" : u.provider === "dev" ? "개발용 계정" : esc(u.provider)}</small></div></div>
         <div class="lab-acct-bal"><span>내 포인트</span><b data-acct-bal>${fmtP(u.balance)}</b></div>
         <button type="button" role="menuitem" class="lab-acct-attend" data-acct="attend"${u.attended_today ? " disabled" : ""}>${u.attended_today ? "오늘 출석 완료" : "출석 체크 하기"}</button>
         <a role="menuitem" href="${ROOT}me.html#account">내 학습 · 포인트 내역</a>
-        <a role="menuitem" href="${ROOT}exams.html?src=community">커뮤니티 모의고사</a>
-        <a role="menuitem" href="${ROOT}community/upload.html">모의고사 올리기</a>
+        <a role="menuitem" href="${ROOT}community/index.html">모두의 모의고사</a>
+        <a role="menuitem" href="${ROOT}community/index.html?tab=mine">내 모의고사·강의</a>
+        <a role="menuitem" href="${ROOT}agent.html">Agent 창으로 만들기</a>
         <a role="menuitem" href="${ROOT}community/rooms.html">방</a>
         <a role="menuitem" href="${ROOT}points.html">포인트 안내</a>
         <a role="menuitem" href="${ROOT}account.html">계정 설정</a>
@@ -194,13 +236,13 @@
     }
     const b = sheet.querySelector(".acct-sheet-b");
     b.innerHTML = `${reason ? `<p class="acct-reason">${esc(reason)}</p>` : ""}
-      <ul class="acct-why"><li>모의고사를 풀고 출석하면 <b>포인트</b>가 쌓여요</li><li>내가 만든 모의고사를 <b>커뮤니티</b>에 올리고, 다른 사람이 풀면 포인트를 받아요</li><li>풀이 기록이 <b>다른 기기</b>에서도 이어져요</li></ul>
+      <ul class="acct-why"><li>모의고사를 풀고 출석하면 <b>포인트</b>가 쌓여요</li><li>포인트로 <b>나만의 모의고사·강의</b>를 만들어 <b>모두의 모의고사</b>에 올리고, 다른 사람이 풀면 포인트를 받아요</li><li>풀이 기록이 <b>다른 기기</b>에서도 이어져요</li></ul>
       <div class="acct-providers">
         ${cfg.google_client_id ? `<div class="acct-google" id="acct-google"><span class="acct-loading">Google 로그인 단추를 불러오는 중…</span></div>` : `<p class="acct-off">Google 로그인은 아직 설정되지 않았어요.</p>`}
-        <button type="button" class="acct-kakao" disabled title="준비 중">카카오로 계속하기 <small>준비 중</small></button>
+        ${cfg.kakao ? `<a class="acct-kakao" href="${esc(API + "auth/kakao/start?return=" + encodeURIComponent(location.pathname + location.search + location.hash))}"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 1.6C4.6 1.6 1 4.4 1 7.9c0 2.2 1.5 4.2 3.7 5.3l-.9 3.4c-.1.3.3.5.5.4l4.1-2.7h.6c4.4 0 8-2.8 8-6.4S13.4 1.6 9 1.6z"/></svg><span>카카오 로그인</span></a>` : ""}
         ${cfg.dev_login ? `<form class="acct-dev" data-dev><label for="acct-dev-name">개발용 로그인 <small>이 PC에서 띄운 개발 서버에서만</small></label><div><input id="acct-dev-name" name="name" value="tester" maxlength="30" autocomplete="off"><button type="submit">들어가기</button></div></form>` : ""}
       </div>
-      <p class="acct-fine">로그인하지 않아도 모든 모의고사를 풀 수 있어요. 로그인하면 <a href="${ROOT}terms.html">이용약관</a>과 <a href="${ROOT}privacy.html">개인정보처리방침</a>에 동의한 것으로 봐요. Google에서는 이메일·이름·계정 번호만 받아요.</p>
+      <p class="acct-fine">로그인하지 않아도 모든 모의고사를 풀 수 있어요. 로그인하면 <a href="${ROOT}terms.html">이용약관</a>과 <a href="${ROOT}privacy.html">개인정보처리방침</a>에 동의한 것으로 봐요. Google에서는 이메일·이름·계정 번호만, 카카오에서는 닉네임·회원번호만 받아요.</p>
       <p class="acct-err" role="alert" hidden></p>`;
     sheet.hidden = false;
     document.documentElement.classList.add("acct-sheet-open");

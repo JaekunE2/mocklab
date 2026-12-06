@@ -207,3 +207,4 @@ details.lab-fold:not([open]) > .lab-fold-b{display:none}
 .lab-badge:focus-visible{outline:2px solid var(--lab-accent,#1F3A68);outline-offset:2px}
 @media (max-width:760px){.lab-badge{padding:2px 6px;font-size:9.5px}}
 @media print{.lab-badge{display:none}}
+@media (max-width:900px) and (min-width:761px){ .lab-links .lab-nav-cm{display:none} }   /* [user-lec] 좁은 데스크톱은 계정 메뉴의 링크로 */

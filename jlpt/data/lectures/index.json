@@ -2,6 +2,71 @@
  "subject": "jlpt",
  "lectures": [
   {
+   "id": "jlpt-claim",
+   "subject": "jlpt",
+   "title": "主張理解·統合理解: 필자의 주장 찾기",
+   "sec": "R",
+   "order": 2,
+   "level": "심화",
+   "lesson_id": "jlpt-r-claim",
+   "lesson_ids": [
+    "jlpt-r-claim",
+    "jlpt-r-integrated"
+   ],
+   "summary": "인용과 필자의 판단을 구분하고, 역접·결론 신호로 주장을 찾아요. 두 글의 공통점과 차이점을 비교한 뒤 새 지문 퀴즈로 확인해요.",
+   "duration": 472.3,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "what",
+     "title": "두 유형이 묻는 것"
+    },
+    {
+     "id": "voice",
+     "title": "누구의 말인가"
+    },
+    {
+     "id": "turn",
+     "title": "역접과 결론 신호"
+    },
+    {
+     "id": "demo",
+     "title": "시연: 인용에서 주장으로"
+    },
+    {
+     "id": "quiz1",
+     "title": "퀴즈: 필자의 주장"
+    },
+    {
+     "id": "integ",
+     "title": "두 글의 비교 기준"
+    },
+    {
+     "id": "integ_demo",
+     "title": "시연: A·B 비교표"
+    },
+    {
+     "id": "quiz2",
+     "title": "퀴즈: 두 글의 입장"
+    },
+    {
+     "id": "traps",
+     "title": "오답 유형 세 가지"
+    },
+    {
+     "id": "order",
+     "title": "푸는 순서"
+    },
+    {
+     "id": "wrap",
+     "title": "정리와 연습"
+    }
+   ]
+  },
+  {
    "id": "jlpt-listening",
    "subject": "jlpt",
    "title": "聴解 즉시응답·통합이해 전략",
@@ -63,6 +128,72 @@
     {
      "id": "outro",
      "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "jlpt-n1-grammar",
+   "subject": "jlpt",
+   "title": "N1 빈출 문법: 강조·조건·감정 문형",
+   "sec": "V",
+   "order": 3,
+   "level": "심화",
+   "lesson_id": "jlpt-g-n1-emph",
+   "lesson_ids": [
+    "jlpt-g-n1-emph",
+    "jlpt-g-n1-cond",
+    "jlpt-g-n1-feel"
+   ],
+   "summary": "여러 학습 자료가 공통으로 꼽는 문형을 강조·조건·감정으로 묶어 살펴봐요. 핵심 문형 14개의 접속과 의미를 새 예문으로 익히고, 문법 형식 판단 퀴즈로 확인해요. 빈출은 공식 통계를 뜻하지 않아요.",
+   "duration": 450.2,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "about",
+     "title": "접속에서 문맥으로"
+    },
+    {
+     "id": "emph",
+     "title": "강조·정도·한정"
+    },
+    {
+     "id": "emph2",
+     "title": "한정 표현의 뒷자리"
+    },
+    {
+     "id": "quiz1",
+     "title": "퀴즈 1: 文法形式の判断"
+    },
+    {
+     "id": "cond",
+     "title": "조건·역접·양보"
+    },
+    {
+     "id": "cond2",
+     "title": "필요조건과 무시 구별"
+    },
+    {
+     "id": "feel",
+     "title": "감정·강제·목적 문말"
+    },
+    {
+     "id": "feel2",
+     "title": "ず·ん 형태와 의미"
+    },
+    {
+     "id": "quiz2",
+     "title": "퀴즈 2: 文法形式の判断"
+    },
+    {
+     "id": "tips",
+     "title": "접속과 예문으로 외우기"
+    },
+    {
+     "id": "wrap",
+     "title": "정리와 연습"
     }
    ]
   },
@@ -311,6 +442,72 @@
     {
      "id": "outro",
      "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "jlpt-vocab",
+   "subject": "jlpt",
+   "title": "文脈規定·言い換え·用法: 어휘 3유형 푸는 법",
+   "sec": "V",
+   "order": 0,
+   "level": "기본",
+   "lesson_id": "jlpt-bunmyaku-kango",
+   "lesson_ids": [
+    "jlpt-bunmyaku-kango",
+    "jlpt-iikae",
+    "jlpt-youhou"
+   ],
+   "summary": "문맥은 짝말과 조사로, 바꿔 말하기는 정도와 평가로, 용법은 단어의 대상과 결합으로 판단해요.",
+   "duration": 449.8,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "뜻을 알아도 헷갈리는 어휘"
+    },
+    {
+     "id": "map",
+     "title": "세 유형의 질문과 위치"
+    },
+    {
+     "id": "bunmyaku",
+     "title": "한자어는 짝말로 고르기"
+    },
+    {
+     "id": "bunmyaku2",
+     "title": "和語·관용구·의태어의 단서"
+    },
+    {
+     "id": "quiz1",
+     "title": "퀴즈 1: 문맥에 맞는 한자어"
+    },
+    {
+     "id": "iikae",
+     "title": "바꿔 넣고 정도·평가 확인"
+    },
+    {
+     "id": "iikae2",
+     "title": "반쯤 맞는 선택지"
+    },
+    {
+     "id": "youhou",
+     "title": "용법: 앞뒤 두 마디"
+    },
+    {
+     "id": "youhou2",
+     "title": "용법 함정 세 가지"
+    },
+    {
+     "id": "quiz2",
+     "title": "퀴즈 2: 바른 용법 고르기"
+    },
+    {
+     "id": "study",
+     "title": "단어를 덩어리로 기억하기"
+    },
+    {
+     "id": "wrap",
+     "title": "정리와 실전 연습"
     }
    ]
   }

@@ -46,8 +46,13 @@ html.acct-sheet-open{overflow:hidden}
 .acct-providers{display:flex;flex-direction:column;gap:10px;align-items:stretch}
 .acct-google{min-height:44px;display:flex;justify-content:center}
 .acct-loading,.acct-off{font-size:13px;color:var(--lab-muted);margin:0;text-align:center}
-.acct-kakao{min-height:44px;border-radius:var(--lab-r-pill);border:1px solid var(--lab-rule);background:#FEE500;color:#191600;font:600 14px var(--lab-sans);opacity:.55;cursor:not-allowed}
-.acct-kakao small{font-weight:500;margin-left:4px}
+/* 카카오 로그인 단추 — 카카오 디자인 가이드: 바탕 #FEE500, 심볼 #000000, 글자 rgba(0,0,0,.85), 모서리 12px, '카카오 로그인' */
+.acct-kakao{position:relative;display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;width:100%;max-width:320px;margin:0 auto;box-sizing:border-box;
+  border-radius:12px;border:0;background:#FEE500;color:rgba(0,0,0,.85);font:600 15px var(--lab-sans);text-decoration:none;cursor:pointer}
+.acct-kakao svg{position:absolute;left:16px;width:18px;height:18px;fill:#000}
+.acct-kakao:hover{background:#F5DC00}
+.acct-kakao:focus-visible{outline:2px solid var(--lab-ink);outline-offset:2px}
+a.lab-acct-login{display:inline-flex;align-items:center;text-decoration:none}
 .acct-dev{border:1px dashed var(--lab-rule-strong);border-radius:var(--lab-r);padding:10px 12px}
 .acct-dev label{display:block;font-size:13px;font-weight:600;margin-bottom:6px}
 .acct-dev label small{font-weight:400;color:var(--lab-muted)}

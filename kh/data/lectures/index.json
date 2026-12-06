@@ -193,6 +193,201 @@
    ]
   },
   {
+   "id": "kh-joseon-early",
+   "subject": "kh",
+   "title": "조선의 건국과 통치 체제",
+   "sec": "T",
+   "order": 7,
+   "level": "기초",
+   "lesson_id": "kh-joseon-early",
+   "summary": "조선의 건국 과정과 태조부터 성종까지의 정책, 중앙과 지방의 통치 체제를 살펴봐요. 사림의 성장과 사화, 붕당의 시작을 연결하고 세종 때의 과학과 문화도 정리해요.",
+   "duration": 465.4,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "조선의 첫 시간"
+    },
+    {
+     "id": "flow",
+     "title": "건국에서 사림의 성장까지"
+    },
+    {
+     "id": "taejo",
+     "title": "태조와 태종"
+    },
+    {
+     "id": "sejong",
+     "title": "세종의 정치와 문화"
+    },
+    {
+     "id": "science",
+     "title": "생활을 돕는 과학"
+    },
+    {
+     "id": "sejo",
+     "title": "세조와 성종"
+    },
+    {
+     "id": "try1",
+     "title": "직접 풀어 보기 1"
+    },
+    {
+     "id": "gov",
+     "title": "중앙 통치 기구"
+    },
+    {
+     "id": "local",
+     "title": "지방 통치와 향촌"
+    },
+    {
+     "id": "sarim",
+     "title": "훈구와 사림, 4대 사화"
+    },
+    {
+     "id": "seowon",
+     "title": "서원과 향약, 붕당의 시작"
+    },
+    {
+     "id": "try2",
+     "title": "직접 풀어 보기 2"
+    },
+    {
+     "id": "wrap",
+     "title": "오늘의 정리"
+    }
+   ]
+  },
+  {
+   "id": "kh-joseon-late",
+   "subject": "kh",
+   "title": "조선 후기의 경제·사회·문화",
+   "sec": "T",
+   "order": 9,
+   "level": "기초",
+   "lesson_id": "kh-late-joseon",
+   "summary": "수취 제도 개편과 농업·상업의 성장, 신분 변동, 실학·국학·서민 문화와 새로운 사상을 살펴봐요.",
+   "duration": 465.2,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "tax",
+     "title": "수취 제도 세 가지"
+    },
+    {
+     "id": "agri",
+     "title": "농업의 변화"
+    },
+    {
+     "id": "trade",
+     "title": "상업과 생산의 성장"
+    },
+    {
+     "id": "try1",
+     "title": "직접 풀어 보기 1"
+    },
+    {
+     "id": "society",
+     "title": "신분 질서의 변화"
+    },
+    {
+     "id": "silhak",
+     "title": "실학의 두 흐름"
+    },
+    {
+     "id": "gukhak",
+     "title": "국학과 지도"
+    },
+    {
+     "id": "folk",
+     "title": "서민 문화의 성장"
+    },
+    {
+     "id": "art",
+     "title": "그림과 공예"
+    },
+    {
+     "id": "religion",
+     "title": "새로운 사상과 종교"
+    },
+    {
+     "id": "try2",
+     "title": "직접 풀어 보기 2"
+    },
+    {
+     "id": "wrap",
+     "title": "정리"
+    }
+   ]
+  },
+  {
+   "id": "kh-joseon-war",
+   "subject": "kh",
+   "title": "왜란과 호란, 붕당에서 세도 정치까지",
+   "sec": "T",
+   "order": 8,
+   "level": "기초",
+   "lesson_id": "kh-joseon-politics",
+   "summary": "임진왜란과 전후 변화, 광해군의 외교와 두 호란, 예송과 환국, 영조·정조의 탕평, 세도 정치와 농민 봉기를 정리해요.",
+   "duration": 472.5,
+   "scenes": [
+    {
+     "id": "intro",
+     "title": "들어가며"
+    },
+    {
+     "id": "flow",
+     "title": "왜란에서 세도까지"
+    },
+    {
+     "id": "imjin",
+     "title": "임진왜란의 전개"
+    },
+    {
+     "id": "postwar",
+     "title": "전쟁이 남긴 변화"
+    },
+    {
+     "id": "horan",
+     "title": "인조반정과 두 호란"
+    },
+    {
+     "id": "try1",
+     "title": "직접 풀어 보기 1"
+    },
+    {
+     "id": "yesong",
+     "title": "현종 때의 예송"
+    },
+    {
+     "id": "hwanguk",
+     "title": "숙종 때의 환국"
+    },
+    {
+     "id": "yeongjo",
+     "title": "영조의 탕평과 민생"
+    },
+    {
+     "id": "jeongjo",
+     "title": "정조의 개혁 정치"
+    },
+    {
+     "id": "sedo",
+     "title": "세도 정치와 농민 봉기"
+    },
+    {
+     "id": "try2",
+     "title": "직접 풀어 보기 2"
+    },
+    {
+     "id": "wrap",
+     "title": "정리"
+    }
+   ]
+  },
+  {
    "id": "kh-north-south",
    "subject": "kh",
    "title": "남북국 시대: 통일 신라와 발해",

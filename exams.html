@@ -3,22 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-<title>모의고사 라이브러리 — 공식·커뮤니티 모의고사 전체 — 모의고사랩</title>
-<meta name="description" content="모의고사랩에서 풀 수 있는 모의고사 전체. 운영자가 만든 공식 모의고사(TEPS, JLPT, EJU, 한국사능력검정시험)와 이용자가 만들어 공개한 커뮤니티 모의고사를 과목·난이도·문항 수·시간으로 찾아 바로 풀어요.">
+<title>모의고사 라이브러리 — 공식 모의고사 전체 — 모의고사랩</title>
+<meta name="description" content="모의고사랩에서 풀 수 있는 공식 모의고사 전체. 운영자가 실제 시험 형식대로 만든 TEPS, JLPT, EJU, 한국사능력검정시험 모의고사를 과목·난이도·문항 수·시간으로 찾아 바로 풀어요.">
 <link rel="canonical" href="https://jaekune2.github.io/mocklab/exams">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="모의고사랩">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://jaekune2.github.io/mocklab/exams">
-<meta property="og:title" content="모의고사 라이브러리 — 공식·커뮤니티 모의고사 전체 — 모의고사랩">
-<meta property="og:description" content="모의고사랩에서 풀 수 있는 모의고사 전체. 운영자가 만든 공식 모의고사(TEPS, JLPT, EJU, 한국사능력검정시험)와 이용자가 만들어 공개한 커뮤니티 모의고사를 과목·난이도·문항 수·시간으로 찾아 바로 풀어요.">
+<meta property="og:title" content="모의고사 라이브러리 — 공식 모의고사 전체 — 모의고사랩">
+<meta property="og:description" content="모의고사랩에서 풀 수 있는 공식 모의고사 전체. 운영자가 실제 시험 형식대로 만든 TEPS, JLPT, EJU, 한국사능력검정시험 모의고사를 과목·난이도·문항 수·시간으로 찾아 바로 풀어요.">
 <meta property="og:image" content="https://jaekune2.github.io/mocklab/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="모의고사랩 — 실제 시험처럼 마음껏 푸는 모의고사">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="모의고사 라이브러리 — 공식·커뮤니티 모의고사 전체 — 모의고사랩">
-<meta name="twitter:description" content="모의고사랩에서 풀 수 있는 모의고사 전체. 운영자가 만든 공식 모의고사(TEPS, JLPT, EJU, 한국사능력검정시험)와 이용자가 만들어 공개한 커뮤니티 모의고사를 과목·난이도·문항 수·시간으로 찾아 바로 풀어요.">
+<meta name="twitter:title" content="모의고사 라이브러리 — 공식 모의고사 전체 — 모의고사랩">
+<meta name="twitter:description" content="모의고사랩에서 풀 수 있는 공식 모의고사 전체. 운영자가 실제 시험 형식대로 만든 TEPS, JLPT, EJU, 한국사능력검정시험 모의고사를 과목·난이도·문항 수·시간으로 찾아 바로 풀어요.">
 <meta name="theme-color" content="#F4F4EF" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111419" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -51,6 +51,7 @@
     <nav class="lab-links" aria-label="주요 메뉴">
       <a href="exams.html" aria-current="page" data-nav="exams">모의고사</a>
       <a href="teps/learn.html" data-nav="learn">학습</a>
+      <a href="https://mocklab.pages.dev/community/index.html" data-nav="community" class="lab-nav-cm">모두의 모의고사</a>
       <a href="me.html" data-nav="me">내 학습</a>
     </nav>
     <a class="lab-search-btn" href="search.html" data-search-open role="button" aria-label="검색 (단축키 /)"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.4 10.4l3.3 3.3"/></svg><span class="lab-search-ph">시험·레슨·단어 검색</span><kbd>/</kbd></a>
@@ -64,16 +65,15 @@
   <!-- [ia-nav] 라이브러리: 과목 칩(가로로 넘김) → 과목 → 시험 → 회차 묶음(처음 4개 + 더 보기). 검색·필터·정렬을 쓰면 한 줄 목록(24개씩 더 보기). 전체 회차는 data/library/official.json을 그때 받는다 -->
   <div class="lb-head">
     <h1 class="pf-h1">모의고사 라이브러리</h1>
-    <p class="pf-lede lb-lede">운영자가 실제 시험 형식대로 만든 <b>공식 모의고사</b>와 이용자가 만들어 공개한 <b>커뮤니티 모의고사</b>를 한곳에서 찾아 풀어요. 회원가입 없이 바로 풀 수 있어요.</p>
-    <dl class="pf-stats lb-stats-top"><div><dt>공식 모의고사</dt><dd>24</dd></div><div class="lb-cm-only" hidden><dt>커뮤니티</dt><dd id="lb-cm-count">–</dd></div><div><dt>준비 중인 시험</dt><dd>1</dd></div></dl>
+    <p class="pf-lede lb-lede">운영자가 실제 시험 형식대로 만들고 검수한 <b>공식 모의고사</b>를 찾아 풀어요. 회원가입 없이 바로 풀 수 있어요.<span class="lb-cm-link" hidden> 이용자가 만든 모의고사·강의는 <a href="community/index.html">모두의 모의고사</a>에 따로 모여 있어요.</span></p>
+    <dl class="pf-stats lb-stats-top"><div><dt>공식 모의고사</dt><dd>24</dd></div><div><dt>준비 중인 시험</dt><dd>1</dd></div></dl>
   </div>
 
   <form class="lb-tools" id="lb-f" role="search" aria-label="모의고사 찾기">
-    <div class="lb-search"><svg class="lb-ic" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.4 10.4l3.3 3.3"/></svg><input id="lb-q" name="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="시험 이름·과목·태그·만든 사람" aria-label="모의고사 검색"></div>
+    <div class="lb-search"><svg class="lb-ic" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.4 10.4l3.3 3.3"/></svg><input id="lb-q" name="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="시험 이름·과목·태그" aria-label="모의고사 검색"></div>
     <div class="lb-schips" id="lb-schips" role="group" aria-label="과목"><button type="button" class="lb-schip" data-subj="" aria-pressed="true">전체</button><button type="button" class="lb-schip" data-subj="teps" aria-pressed="false"><i class="lab-dot c-l" aria-hidden="true"></i>TEPS<small>5</small></button><button type="button" class="lb-schip" data-subj="kh" aria-pressed="false"><i class="lab-dot c-r" aria-hidden="true"></i>한국사<small>5</small></button><button type="button" class="lb-schip" data-subj="jlpt" aria-pressed="false"><i class="lab-dot c-v" aria-hidden="true"></i>JLPT<small>4</small></button><button type="button" class="lb-schip" data-subj="eju" aria-pressed="false"><i class="lab-dot c-v" aria-hidden="true"></i>EJU<small>10</small></button></div>
     <div class="lb-row">
-      <div class="lb-seg lb-cm-only" role="group" aria-label="출처" hidden><button type="button" data-src="" aria-pressed="true">전체</button><button type="button" data-src="official" aria-pressed="false">공식</button><button type="button" data-src="community" aria-pressed="false">커뮤니티</button></div>
-      <div class="lb-seg" role="group" aria-label="정렬"><button type="button" data-sort="popular" aria-pressed="true">인기</button><button type="button" data-sort="new" aria-pressed="false">최신</button><button type="button" data-sort="top" aria-pressed="false" class="lb-cm-only" hidden>평점</button></div>
+      <div class="lb-seg" role="group" aria-label="정렬"><button type="button" data-sort="popular" aria-pressed="true">인기</button><button type="button" data-sort="new" aria-pressed="false">최신</button></div>
       <button type="button" class="lb-ftoggle" id="lb-ft" aria-expanded="false" aria-controls="lb-fp"><svg class="lb-ic" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2.5 4.5h11M4.5 8h7M6.5 11.5h3"/></svg>필터<b id="lb-nf" hidden></b></button>
     </div>
     <div class="lb-fpanel" id="lb-fp" hidden role="group" aria-labelledby="lb-fp-h">
@@ -256,7 +256,7 @@
   </details>
 
   <section class="lb-sec lb-notes" aria-label="안내">
-    <p class="pf-hint"><b>공식</b> 표시가 붙은 모의고사는 운영자가 실제 시험 형식(문항 수·시간·배점)에 맞춰 직접 만들고 검수했어요. <span class="lb-cm-only" hidden><b>커뮤니티</b> 모의고사는 이용자가 만든 것으로, 운영자가 문항의 정확성을 확인하지 않아요. 정답·해설이 틀렸거나 남의 글을 베낀 것 같으면 시험 화면의 <b>신고</b>를 눌러 주세요.</span></p>
+    <p class="pf-hint"><b>공식</b> 표시가 붙은 모의고사는 운영자가 실제 시험 형식(문항 수·시간·배점)에 맞춰 직접 만들고 검수했어요. <span class="lb-cm-link" hidden>이용자가 만든 모의고사는 <a href="community/index.html">모두의 모의고사</a>에서 따로 보여요(운영자 미확인).</span></p>
     <p class="pf-hint">시험마다 푼 기록, 점수 추이, 약점 유형, 오답은 <a href="me.html">내 학습</a>에서 한꺼번에 볼 수 있어요. 과목마다 레슨·강의·카드는 <a href="subjects.html">전체 과목</a>에서 찾아가요.</p>
   </section>
 
@@ -285,11 +285,11 @@
       <a href="privacy.html"><b>개인정보처리방침</b></a>
     </nav>
     </div>
-    <p class="lab-foot-note">모의고사랩의 모든 문항·지문·음성은 자체 제작한 연습용이며 실제 시험 문항이 아닙니다. TEPS는 서울대학교 TEPS관리위원회의 시험이며, 모의고사랩은 시험 주관 기관과 관계없는 비공식 연습 사이트입니다. 로그인하지 않으면 학습 기록은 이용자의 브라우저에만 저장됩니다. 커뮤니티 모의고사는 이용자가 만든 것으로, 운영자가 내용의 정확성을 확인하지 않습니다.</p>
+    <p class="lab-foot-note">모의고사랩의 모든 문항·지문·음성은 자체 제작한 연습용이며 실제 시험 문항이 아닙니다. TEPS는 서울대학교 TEPS관리위원회의 시험이며, 모의고사랩은 시험 주관 기관과 관계없는 비공식 연습 사이트입니다. 로그인하지 않으면 학습 기록은 이용자의 브라우저에만 저장됩니다. 모두의 모의고사(이용자가 만든 모의고사·강의)는 운영자가 내용의 정확성을 확인하지 않습니다.</p>
     <p class="lab-foot-copy">© 2026 모의고사랩</p>
   </div>
 </footer>
-<script src="assets/account.js" data-root="" defer></script>
+<script src="assets/account.js" data-root="" data-backend-origin="https://mocklab.pages.dev" defer></script>
 <script src="assets/feedback.js" data-api="https://mocklab.pages.dev/api/feedback" defer></script>
 <nav class="lab-tabbar" aria-label="빠른 이동"><a href="index.html" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5h-5v5H5a1 1 0 0 1-1-1z"/></svg><span>홈</span></a><a href="exams.html" aria-current="page" data-tab="exams"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2"/><circle cx="9.5" cy="9" r="1.6"/><circle cx="14.5" cy="9" r="1.6"/><circle cx="9.5" cy="14.5" r="1.6"/><path d="M13 14.5h3"/></svg><span>시험</span></a><a href="teps/learn.html" data-tab="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C6.5 4.3 9.3 4.4 12 6c2.7-1.6 5.5-1.7 8-.5V19c-2.5-1.2-5.3-1.1-8 .5-2.7-1.6-5.5-1.7-8-.5z"/><path d="M12 6v13.5"/></svg><span>학습</span></a><a href="search.html" data-tab="search" data-search-open><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m15.5 15.5 4.5 4.5"/></svg><span>검색</span></a><a href="me.html" data-tab="me"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><span>내 학습</span></a></nav>
 

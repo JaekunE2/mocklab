@@ -265,3 +265,14 @@
 /* 유형 고르기 팝업: 좁은·낮은 화면에서 머리말 밑으로 숨지 않게 위로 올리고, 넘치면 안에서 스크롤 (모바일 잘림 점검 2026-10-03) */
 @media (max-width:760px){ .ag-pop{z-index:46;max-height:calc(var(--lab-vvh,100dvh) - 140px);overflow-y:auto;overscroll-behavior:contain} }
 @media (orientation:landscape) and (max-height:500px){ .ag-side{padding-left:max(12px,env(safe-area-inset-left,0px))} }
+/* 온라인: 모의고사 | 강의 전환, 결과 카드의 바로 공개 */
+.ag-mode{display:inline-flex;border:1px solid var(--lab-rule-strong);border-radius:var(--lab-r-pill);padding:2px;margin:0 0 6px;background:var(--lab-paper)}
+.ag-mode button{appearance:none;border:0;background:none;border-radius:var(--lab-r-pill);padding:5px 14px;font:600 13px var(--lab-sans);color:var(--lab-muted);cursor:pointer;min-height:32px}
+.ag-mode button[aria-pressed="true"]{background:var(--lab-ink);color:var(--lab-paper)}
+.ag-opts[hidden]{display:none}
+.ago-lcost{font-weight:700;color:var(--lab-ink);padding-right:11px}
+.ago-lcost:empty{display:none}
+.ago-pub{margin-top:12px;padding-top:12px;border-top:1px solid var(--lab-rule)}
+.ago-pub-c{display:flex;gap:8px;align-items:flex-start;font-size:13.5px;line-height:1.5;margin-bottom:8px}
+.ago-pub-c input{margin-top:3px}
+.ag-ok{margin:0;color:var(--lab-ok, #1a7f37);font-weight:600}

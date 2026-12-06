@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-11-05",
+ "updated": "2026-12-06",
  "lang": "en",
  "note": "레슨 본문·예문·확인 문제는 모두 모의고사랩이 새로 작성. 참고 자료 목록은 SOURCES.md. 블록 형식은 content/lessons/SCHEMA.md, 학습 경로는 units.",
  "units": [
@@ -12,7 +12,8 @@
    "lessons": [
     "map",
     "time-65",
-    "plan"
+    "plan",
+    "two-left"
    ]
   },
   {
@@ -36,7 +37,8 @@
    "lessons": [
     "l-p3",
     "l-p45",
-    "l-p45-first"
+    "l-p45-first",
+    "l-notes"
    ]
   },
   {
@@ -56,12 +58,13 @@
    "id": "g-core",
    "sec": "G",
    "title": "문법 ① 문장의 뼈대",
-   "desc": "주어·동사를 찾는 눈. 수 일치·시제·수식어·가정법.",
+   "desc": "주어·동사를 찾는 눈. 수 일치·시제·수식어·연결어·가정법.",
    "lessons": [
     "g-agree-tense",
     "g-sva-parse",
     "g-part-rel",
     "g-parse-rel",
+    "g-conj-prep",
     "g-mood-inv"
    ]
   },
@@ -91,10 +94,11 @@
    "id": "r-long",
    "sec": "R",
    "title": "독해 ② 긴 지문 (Part 3–4)",
-   "desc": "주제·세부·추론. 오답 유형에 이름을 붙여 빠르게 지워요.",
+   "desc": "주제·세부·추론. 오답 유형에 이름을 붙이고, 바꿔 쓴 정답을 알아봐요.",
    "lessons": [
     "r-p34",
-    "r-p34-traps"
+    "r-p34-traps",
+    "r-paraphrase"
    ]
   },
   {
@@ -699,6 +703,303 @@
      "title": "TEPS 정기시험 기출문제 공개 (공식 샘플)",
      "site": "TEPS관리위원회",
      "url": "https://www.teps.or.kr/home/Sample"
+    }
+   ]
+  },
+  {
+   "id": "two-left",
+   "sec": "ALL",
+   "title": "선택지 두 개가 남았을 때: 마지막 한 개를 지우는 기준",
+   "minutes": 8,
+   "summary": "두 후보 사이에서 망설일 때 질문의 대상, 근거의 범위와 강도, 추가 가정이 필요한지를 차례로 대조해요. 비교를 마쳐도 결정하기 어렵다면 시간을 지키는 기준으로 넘어가요.",
+   "tags": [
+    "teps.R.detail",
+    "teps.R.infer",
+    "teps.L.detail",
+    "teps.L.infer"
+   ],
+   "body": [
+    {
+     "t": "p",
+     "x": "두 개까지 지웠는데 남은 둘이 모두 맞아 보이나요? 선택지 전체를 번갈아 읽기 전에 **둘이 달라지는 표현**을 찾아요. 질문의 대상인지, 가능성인지, 시점인지 차이를 좁히면 다시 확인할 근거도 정해져요. 아래 순서는 이 레슨에서 연습할 비교 절차예요."
+    },
+    {
+     "t": "ol",
+     "items": [
+      "**질문에 맞추기:** 주제인지 세부인지, 화자와 청자 중 누구인지, 과거와 앞으로 중 언제인지 확인해요. 사실인 선택지도 질문에 답하지 않으면 지워요.",
+      "**범위·강도 맞추기:** often과 always, may와 will, some과 most처럼 두 후보가 갈리는 표현을 근거와 대조해요.",
+      "**추가 가정 세기:** 둘 다 관련 근거가 있다면, 질문에 답하면서 추가 가정 없이 성립하는 쪽을 골라요. 여러 문장을 합치는 추론도 괜찮지만, 그 사이에 지문에 없는 사정을 넣어야 하면 멈춰요.",
+      "**비교 끝내기:** 질문 → 차이 표현 → 근거를 한 차례 대조해도 결정이 안 되면 표시하고 넘어가요. 돌아올 시간이 없다면 남은 둘 중 하나를 바로 골라 답을 남겨요."
+     ]
+    },
+    {
+     "t": "traps",
+     "title": "독해 Part 3 · 둘 다 지문과 관련 있지만, 무엇이 글 전체를 설명할까요?",
+     "lead": "먼저 두 후보를 남겨 보세요. 남은 둘 중 질문의 범위에 맞는 것을 골라요.",
+     "lines": [
+      "At Norvale University, laboratory equipment that one department no longer needs often sits unused while another department buys an identical item. A new internal exchange aims to reduce this duplication. Staff can list available instruments, and technicians check each item before it is transferred. The university will also offer short training sessions so that unfamiliar equipment can be used safely. Although the exchange may lower purchasing costs, its broader purpose is to make existing resources accessible across departmental boundaries. The pilot will begin with three science departments before any decision is made about expansion."
+     ],
+     "q": "What is the main purpose of the passage?",
+     "opts": [
+      "To describe how technicians check instruments before a transfer",
+      "To introduce a university initiative for sharing existing laboratory equipment",
+      "To announce a ban on purchasing new laboratory instruments",
+      "To report the results of a completed university-wide exchange"
+     ],
+     "a": 1,
+     "why": [
+      {
+       "k": "남은 후보·부분 정보",
+       "x": "technicians check each item은 실제로 나온 내용이에요. 하지만 질문은 글의 주된 목적을 물어요. 점검 절차만으로는 중복 구매 문제, 부서 간 공유 목적, 시범 운영 계획을 설명하지 못해요."
+      },
+      {
+       "k": "정답 · 전체 요지",
+       "x": "new internal exchange와 accessible across departmental boundaries를 묶었어요. 기존 장비를 부서끼리 공유하는 사업을 소개한다는 설명이 문제 제기부터 운영 계획까지 포괄해요."
+      },
+      {
+       "k": "1차 소거 · 언급 없음",
+       "x": "reduce this duplication은 중복 구매를 줄인다는 말이에요. 새 장비 구매를 금지한다는 ban은 없어요."
+      },
+      {
+       "k": "1차 소거 · 시점과 범위 왜곡",
+       "x": "The pilot will begin이라고 했어요. 이미 끝난 대학 전체 사업의 결과를 보고하는 글이 아니에요."
+      }
+     ],
+     "e": "첫째와 둘째 선택지는 모두 지문과 관련 있어요. 마지막 비교에서는 ‘사실인가’에 더해 **주된 목적을 설명하는가**를 물어요. 더 넓은 선택지도 지문 범위를 넘어가면 정답이 될 수 없어요."
+    },
+    {
+     "t": "traps",
+     "title": "청해 Part 4 · 검토 중인 일을 확정해도 될까요?",
+     "lead": "담화 스크립트로 두 후보를 비교해요. 실제 청해에서는 선택지도 소리로만 들려요.",
+     "lines": [
+      "Good afternoon, everyone. The conservation workshop scheduled for Saturday will take place in Room 204, as planned. Registration is now closed because all twenty places have been filled. We are considering an additional workshop next month, but it will go ahead only if a second instructor is available. We have not yet received confirmation from an instructor, so please do not make travel arrangements for another session. If we can offer it, we will post the date on our website. Participants in this Saturday's workshop should bring a notebook; all other materials will be provided."
+     ],
+     "q": "What does the speaker say about the additional workshop?",
+     "opts": [
+      "It has been confirmed for next month.",
+      "It will replace this Saturday's workshop.",
+      "It may be offered next month if another instructor is available.",
+      "It is currently accepting registrations."
+     ],
+     "a": 2,
+     "why": [
+      {
+       "k": "남은 후보·확정으로 강화",
+       "x": "next month는 들었지만 considering과 not yet received confirmation을 놓쳤어요. has been confirmed는 아직 검토 중인 계획을 확정된 일정으로 바꿔요."
+      },
+      {
+       "k": "1차 소거 · 사실과 반대",
+       "x": "토요일 워크숍은 as planned대로 열려요. additional은 추가 회차이지 기존 회차를 대체한다는 뜻이 아니에요."
+      },
+      {
+       "k": "정답 · 조건 보존",
+       "x": "only if a second instructor is available이라는 조건과 아직 미확정이라는 상태를 may와 if로 함께 보존했어요."
+      },
+      {
+       "k": "1차 소거 · 언급 없음",
+       "x": "추가 회차는 개최 여부도 정해지지 않았어요. 등록을 받고 있다는 말은 없고, registration is now closed는 이번 토요일 회차에 관한 말이에요."
+      }
+     ],
+     "e": "첫째와 셋째가 남으면 공통 표현인 next month를 다시 볼 필요는 없어요. **confirmed와 may … if**의 차이에 집중하고, 기억한 근거가 ‘확정’인지 ‘조건부’인지 확인해요."
+    },
+    {
+     "t": "ex",
+     "label": "독해 Part 4 유형 · 추론 비교",
+     "note": "두 문항 중 추론 한 문항에 집중하는 연습이에요. 둘째와 넷째를 남겼다고 생각하고 비교해 보세요.",
+     "lines": [
+      "The Bellford Archive recently digitized the catalog entries for its handwritten letters. Researchers can now identify relevant letters online, but the letters themselves have not been scanned. To read them, researchers must still visit the reading room. Since the catalog went online, staff have received fewer requests to identify letters on a particular topic. Reading-room bookings, however, have remained unchanged. The director plans to collect another six months of data before deciding whether to digitize the letters themselves."
+     ],
+     "q": "What can be inferred about the online catalog?",
+     "opts": [
+      "It allows researchers to read the full letters remotely.",
+      "It has reduced the need for staff assistance in locating relevant letters.",
+      "It has led the director to approve digitization of all the letters.",
+      "It has reduced the number of researchers who need to visit the reading room."
+     ],
+     "a": 1,
+     "e": "① 1차 소거: the letters themselves have not been scanned이므로 편지 전문을 원격으로 읽을 수 없어요. ② 남은 후보·직접 근거: 온라인에서 관련 편지를 찾을 수 있고, 편지를 찾아 달라는 요청도 줄었어요. 추가 가정 없이 직원의 검색 도움을 받을 필요가 줄었다고 추론할 수 있어요. ③ 1차 소거: before deciding이므로 디지털화 승인은 아직이에요. ④ 남은 후보 · 근거 부족: 검색이 편해졌으니 방문도 줄겠지 생각하면 끌리는 선택지예요. 하지만 전문을 읽으려면 still visit해야 해요. 방문이 필요한 연구자가 줄었다고 볼 근거가 없고, reading-room bookings have remained unchanged처럼 예약 수가 그대로라는 점은 오히려 그 반대 신호예요."
+    },
+    {
+     "t": "hints",
+     "title": "독해 Part 1 · 빈칸 앞의 근거와 두 후보 대조하기",
+     "lines": [
+      "A coastal museum tested two labels for the same display. One used technical terms without explanation; the other defined those terms in everyday language. Visitors who read the second label answered more questions correctly about the display. However, both groups spent roughly the same amount of time reading their labels. For this display, the findings suggest that defining unfamiliar terms can ____."
+     ],
+     "q": "Which option best completes the passage?",
+     "opts": [
+      "improve understanding without increasing reading time",
+      "improve understanding by making visitors read for longer",
+      "remove the need to use any technical vocabulary",
+      "make visitors prefer written labels to guided tours"
+     ],
+     "a": 0,
+     "hints": [
+      "셋째와 넷째 문장에서 정답률과 읽는 시간을 각각 확인하세요.",
+      "첫째와 둘째 선택지는 모두 이해가 나아졌다고 해요. 차이는 without increasing과 by making … read for longer예요.",
+      "roughly the same amount of time처럼 읽는 시간이 대체로 같으므로, 더 오래 읽어서 이해가 좋아졌다는 설명은 뒷받침되지 않아요."
+     ],
+     "solution": "첫째가 정답이에요. answered more questions correctly는 improve understanding을, roughly the same amount of time은 without increasing reading time을 뒷받침해요. 읽는 시간이 대체로 같으므로, 둘째처럼 더 오래 읽어서 이해가 좋아졌다는 설명은 뒷받침되지 않아요. 셋째는 용어를 설명한 일을 용어 자체를 없앤 일로 바꿨어요. 넷째의 guided tours와 선호 비교는 지문에 없어요."
+    },
+    {
+     "t": "drill",
+     "title": "어느 쪽이 지문과 더 맞나?",
+     "lead": "매번 두 선택지가 달라지는 표현 하나를 짚고 골라요.",
+     "goal": 5,
+     "rule": "질문의 대상 → 범위·강도·주체·시점 → 근거 순으로 비교해요.",
+     "items": [
+      {
+       "q": "근거: Some of the surveyed clinics offer evening appointments, but most do not.\n질문: What is true of the surveyed clinics?",
+       "opts": [
+        "Some offer appointments in the evening.",
+        "Most offer appointments in the evening."
+       ],
+       "a": 0,
+       "e": "차이는 Some과 Most예요. some은 근거와 같고, most do not이 Most offer를 직접 배제해요."
+      },
+      {
+       "q": "근거: The ferry may resume service on Thursday, but the operator has not confirmed a date.\n질문: What is the status of the ferry service?",
+       "opts": [
+        "It will resume on Thursday.",
+        "It may resume on Thursday."
+       ],
+       "a": 1,
+       "e": "may와 not confirmed가 가능성만 뒷받침해요. will은 재개 날짜를 확정해 버려요."
+      },
+      {
+       "q": "근거: The curator asked the electrician to inspect the display lights before Friday.\n질문: Who was asked to inspect the lights?",
+       "opts": [
+        "The curator was asked to inspect them.",
+        "The electrician was asked to inspect them."
+       ],
+       "a": 1,
+       "e": "asked the electrician to inspect에서 점검 요청을 받은 사람은 electrician이에요. curator는 요청한 사람이에요."
+      },
+      {
+       "q": "근거: W: As we agreed, you'll contact the shortlisted applicants this afternoon to arrange their interviews. Meanwhile, I'll review the remaining applications and send you any additional names before tomorrow's meeting.\n질문: What will the speaker do while the listener contacts the applicants?",
+       "opts": [
+        "Review the remaining applications.",
+        "Contact the shortlisted applicants to arrange interviews."
+       ],
+       "a": 0,
+       "e": "두 행동 모두 예정되어 있지만 질문은 화자의 행동을 물어요. Meanwhile, I'll review는 화자가 할 일이고, you'll contact는 청자가 할 일이에요. 같은 채용 절차에 속해도 행동의 주체를 바꾸면 답이 되지 않아요."
+      },
+      {
+       "q": "근거: The sensor often detects small leaks, although it occasionally misses them.\n질문: How reliably does the sensor detect small leaks?",
+       "opts": [
+        "It detects every small leak.",
+        "It detects small leaks frequently, but not invariably."
+       ],
+       "a": 1,
+       "e": "often은 frequently와 맞고 occasionally misses는 not invariably와 맞아요. every는 놓치는 경우가 있다는 근거와 충돌해요."
+      },
+      {
+       "q": "근거: For this year's exhibition, the museum rented equipment from a local supplier. Rental charges were the same as last year, but transportation expenses were lower. The report did not compare any other exhibition costs.\n질문: Which conclusion is supported by the report?",
+       "opts": [
+        "The combined cost of equipment rental and transportation was lower than last year.",
+        "The total cost of the exhibition was lower than last year."
+       ],
+       "a": 0,
+       "e": "rental charges는 같고 transportation expenses는 줄었으므로 두 비용의 합이 줄었다는 결론은 직접 뒷받침돼요. 전시 전체 비용도 줄었을 법하지만, 다른 비용은 비교하지 않았어요. 전체 비용이 줄었다고 하려면 다른 비용의 증가가 운송비 절감분을 상쇄하지 않았다는 추가 가정이 필요해요."
+      },
+      {
+       "q": "근거: M: We were going to hold the training in the main hall, but it's been moved to Room 3 because of the renovation.\n질문: Where will the training be held?",
+       "opts": [
+        "In the main hall",
+        "In Room 3"
+       ],
+       "a": 1,
+       "e": "main hall은 원래 계획(were going to)이고, it's been moved to Room 3가 바뀐 현재 계획이에요. 먼저 들린 장소보다 마지막에 바뀐 내용을 확인해요."
+      },
+      {
+       "q": "근거: The revised route is shorter, but it takes longer because it passes through several busy intersections.\n질문: How does the revised route compare with the previous one?",
+       "opts": [
+        "It covers less distance but requires more travel time.",
+        "It covers less distance and requires less travel time."
+       ],
+       "a": 0,
+       "e": "shorter는 둘 다 반영했어요. 마지막에는 takes longer와 맞는 more travel time을 골라요. 짧은 길이면 빠를 것이라는 상식은 근거를 바꿀 수 없어요."
+      }
+     ]
+    },
+    {
+     "t": "tip",
+     "title": "한 차례 대조했다면 결정을 마쳐요",
+     "items": [
+      "독해에서는 두 후보의 차이 표현을 정한 뒤 해당 근거를 한 번 다시 확인해요. 같은 문장과 선택지를 이유 없이 왕복하지 않아요.",
+      "청해에서는 기억한 근거와 질문의 대상을 대조해요. 지난 문항의 두 후보를 계속 고민하다가 다음 음성의 정보를 놓치지 않도록 답을 정해요.",
+      "청해에서는 지나간 음성을 다시 들을 수 없으니, 판단이 어려워도 남은 둘 중 하나를 바로 골라요.",
+      "이 비교 순서는 학습용 절차예요. 선택지 길이나 정답 번호 배열처럼 내용 근거가 없는 찍기 규칙을 덧붙이지 않아요."
+     ]
+    },
+    {
+     "t": "trap",
+     "title": "마지막 비교를 흐리는 습관",
+     "items": [
+      "내 상식으로 빈틈 메우기: ‘온라인으로 찾으니 방문도 줄겠지’처럼 지문에 없는 연결을 더해요.",
+      "더 그럴듯한 설명 고르기: 원인까지 매끈하게 설명해도 그 원인이 지문에 없으면 지워요.",
+      "지문 단어가 많은 쪽 고르기: 같은 단어가 반복돼도 주체·시점·강도가 바뀌면 뜻이 달라져요.",
+      "조심스러운 표현을 무조건 고르기: may가 늘 정답인 것은 아니에요. 근거가 확정하는 내용은 그 확정 수준에 맞춰 판단해요."
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "근거: The committee is expected to approve the renovation next week.\n질문: What does the passage say about the renovation?\n두 후보 중 근거의 확정 수준을 정확히 반영한 것은?",
+     "opts": [
+      "The renovation has been approved.",
+      "Approval of the renovation is anticipated next week."
+     ],
+     "a": 1,
+     "e": "is expected to approve는 다음 주 승인이 예상된다는 뜻이에요. 둘째의 is anticipated next week가 그 예상 수준과 시점을 보존해요. 첫째의 has been approved는 예상된 승인을 이미 완료된 사실로 바꿔요."
+    },
+    {
+     "q": "독해 Part 4 둘째 지문을 풀고 있어요. 남은 시간은 6분이고, 현재 문항을 포함해 아직 안 푼 문항은 8개예요. 두 후보의 차이 표현과 해당 근거를 한 차례 대조했지만 1분째 결정하지 못하고 있어요. 가장 알맞은 행동은?",
+     "opts": [
+      "확신이 생길 때까지 현재 문항의 두 선택지를 계속 번갈아 읽어요.",
+      "남은 시간이 짧으므로 더 긴 선택지를 정답으로 간주해요.",
+      "둘 중 근거에 더 가까운 쪽을 지금 골라 답을 남기고, 문제 번호에 ?를 표시한 뒤 다음 문제로 넘어가요.",
+      "지문 단어가 더 많이 들어간 선택지를 정답으로 확정해요."
+     ],
+     "a": 2,
+     "optsLang": "ko",
+     "e": "차이 표현과 근거는 이미 대조했고, 6분 안에 8문항이 남았어요. 다시 돌아올 시간이 넉넉하지 않으니 지금 하나를 골라 답을 남기고 ?만 표시해 두세요. 시간이 남으면 그때 다시 봐요. 같은 두 선택지를 계속 왕복하면 남은 문항을 풀 시간이 줄고, 선택지 길이나 단어 반복은 정답 근거가 될 수 없어요."
+    }
+   ],
+   "practice": [
+    {
+     "label": "제3회 실전 모의고사",
+     "href": "test.html?t=t3"
+    },
+    {
+     "label": "제5회 독해 연습",
+     "href": "test.html?t=t5&mode=practice&sec=R"
+    },
+    {
+     "label": "맞춤 모의고사: 약점 유형 풀기",
+     "href": "../practice/",
+     "note": "두 후보가 남았던 세부·추론 문항에서 차이 표현과 근거를 다시 대조해요."
+    }
+   ],
+   "sources": [
+    {
+     "title": "영역별 꿀팁 + OMR 마킹 타이밍 [텝스 시뮬레이션] 2부",
+     "site": "YouTube · 텝스의 모든 것, 텝스19",
+     "url": "https://www.youtube.com/watch?v=Sz6NNX48vWc"
+    },
+    {
+     "title": "시험 전날 10분 영상보고 독해 15점 올리는 꿀팁!",
+     "site": "YouTube · 텝스의신",
+     "url": "https://www.youtube.com/watch?v=9LYCnZHExKQ"
+    },
+    {
+     "title": "텝스 어휘·문법·독해 통합! 점수대별 시간 분배 + 300점대 찍을 문제 정해드림!",
+     "site": "YouTube · 컨설텝스",
+     "url": "https://www.youtube.com/watch?v=EX4xFJ6HQtA"
+    },
+    {
+     "title": "텝스 청해 유형별 접근법 대.공.개!",
+     "site": "YouTube · 해커스",
+     "url": "https://www.youtube.com/watch?v=rJ_k8rsAtBU"
     }
    ]
   },
@@ -2203,6 +2504,351 @@
      "title": "핵심만 파악하는 텝스 청해 풀이스킬!",
      "site": "YouTube · 해커스",
      "url": "https://www.youtube.com/watch?v=BiYEOQeFczM"
+    }
+   ]
+  },
+  {
+   "id": "l-notes",
+   "sec": "L",
+   "title": "청해 노트테이킹: Part 3–5 메모를 짧고 쓸모 있게",
+   "minutes": 8,
+   "summary": "화자·숫자·대조·결론을 짧은 기호로 남겨요. Part 3의 두 칸 메모와 Part 4–5의 질문별 메모를 직접 고르고 비교해 봐요.",
+   "tags": [
+    "teps.L.detail",
+    "teps.L.main",
+    "teps.L.infer"
+   ],
+   "body": [
+    {
+     "t": "p",
+     "x": "메모는 나중에 선택지와 대조할 근거를 남기는 것이에요. **누가 말했는지, 무엇이 바뀌었는지, 결국 무엇을 하는지**가 다시 보이면 충분해요. 이 레슨에서는 같은 내용을 더 짧게 적되, 정답을 가르는 숫자·단위·부정·조건을 남기는 연습을 해요. 아래 지문과 선택지는 메모 연습용으로 보여 줘요. 실제 청해 선택지는 시험지에 인쇄되지 않고 소리로만 나와요."
+    },
+    {
+     "t": "table",
+     "head": [
+      "파트",
+      "메모할 때",
+      "남길 모양"
+     ],
+     "rows": [
+      [
+       "Part 3 · 1회 재생",
+       "상황 안내에서는 화자 관계·문제만 적어요. 대화 중에는 화자별 의견과 최종 결정을 붙여요.",
+       "M: 의견 / 할 일 / W: 의견 / 할 일"
+      ],
+      [
+       "Part 4 · 2회 재생",
+       "첫 재생에는 요지 한 줄을 남겨요. 질문을 들은 뒤 둘째 재생에서 필요한 숫자·대조·조건을 보충해요.",
+       "요지 한 줄 / 질문 근거: 수치 + 조건"
+      ],
+      [
+       "Part 5 · 2회 재생",
+       "첫 재생에는 큰 흐름을 적어요. 이어지는 두 질문을 들으면 키워드를 먼저 적고, 둘째 재생에서 각각의 근거를 붙여요.",
+       "Q1 키워드: 근거 / Q2 키워드: 근거"
+      ]
+     ]
+    },
+    {
+     "t": "tip",
+     "title": "길이보다 복원 가능성",
+     "x": "영어와 한국어를 섞어도 괜찮아요. 다만 ‘12’만 남기면 시간인지 금액인지 알 수 없어요. **대상 + 숫자·단위**, **화자 + 결정**처럼 관계를 묶으세요. 아래 기호는 연습용 약속이에요. 익숙한 것부터 골라 써요."
+    },
+    {
+     "t": "cards",
+     "title": "바로 쓸 수 있는 메모 기호 7개",
+     "cards": [
+      {
+       "h": "↑ / ↓: 증가와 감소",
+       "x": "변한 대상과 시작값·끝값을 붙여요.",
+       "ex": "Weekly attendance fell from eighty to sixty after the venue changed.",
+       "ko": "장소가 바뀐 뒤 주간 참석 인원이 80명에서 60명으로 줄었어요.",
+       "tip": "참석/주: 80→60명 ↓"
+      },
+      {
+       "h": "→: 이유와 결과, 다음 행동",
+       "x": "원인인지 순서인지 알아볼 수 있게 짧은 말을 붙여요.",
+       "ex": "Because the loading dock is blocked, deliveries will use the side entrance.",
+       "ko": "하역장이 막혀 있어서 배송 물품은 측면 출입구로 들어와요.",
+       "tip": "하역장 막힘 → 배송: 측면"
+      },
+      {
+       "h": "vs / ≠: 차이 남기기",
+       "x": "비교하는 두 대상과 서로 다른 속성을 함께 적어요.",
+       "ex": "The online workshop is free, whereas the classroom session costs thirty dollars.",
+       "ko": "온라인 워크숍은 무료지만 대면 수업은 30달러예요.",
+       "tip": "online $0 vs classroom $30"
+      },
+      {
+       "h": "×: 취소와 부정",
+       "x": "안 하는 행동 바로 뒤에 붙여요. 일부 취소를 전체 취소로 넓히지 않도록 대상을 적어요.",
+       "ex": "The afternoon tour has been canceled, but the morning tour will run as scheduled.",
+       "ko": "오후 투어는 취소됐지만 오전 투어는 예정대로 진행돼요.",
+       "tip": "오후 투어 × / 오전 유지"
+      },
+      {
+       "h": "?: 제안과 미확정",
+       "x": "이 레슨에서는 아직 결정되지 않은 내용에 붙여요. 확정되면 물음표를 지워요.",
+       "ex": "We might extend the trial if the initial results are encouraging.",
+       "ko": "초기 결과가 좋으면 시험 운영을 연장할 수도 있어요.",
+       "tip": "결과 좋음 → trial 연장?"
+      },
+      {
+       "h": "숫자 + 단위: 조건까지 붙이기",
+       "x": "시간·금액·기간을 구분하고, 이상·미만 같은 범위도 남겨요.",
+       "ex": "Groups of at least twelve people receive a fifteen percent discount.",
+       "ko": "12명 이상인 단체는 15퍼센트 할인을 받아요.",
+       "tip": "단체 ≥12명 → 15% 할인"
+      },
+      {
+       "h": "M / W: 화자별 두 칸",
+       "x": "남자와 여자의 의견을 나눠요. 다른 사람의 말을 전달하는 경우에는 그 사람 이름도 붙여요.",
+       "ex": "W: I'll draft the survey, but Daniel will need to analyze the responses.",
+       "ko": "여자가 설문 초안을 만들고, 응답 분석은 대니얼이 해야 해요.",
+       "tip": "W: 설문 초안 / Daniel: 응답 분석"
+      }
+     ],
+     "check": {
+      "q": "다음 문장을 가장 정확하게 줄인 메모는?\nThe inspection was moved from Tuesday to Thursday, but the inspector has not changed.",
+      "opts": [
+       "inspection: Tue→Thu / inspector same",
+       "inspection: Thu→Tue / inspector same",
+       "inspection: Tue→Thu / inspector changed",
+       "inspection: Tue / inspector same"
+      ],
+      "a": 0,
+      "e": "**from Tuesday to Thursday**는 화요일에서 목요일로 옮긴다는 뜻이에요. **has not changed**이므로 검사 담당자는 그대로예요. 둘째 메모는 날짜 방향, 셋째 메모는 담당자 변경 여부가 틀렸어요."
+     }
+    },
+    {
+     "t": "drill",
+     "title": "이 문장에서 메모할 것은?",
+     "goal": 5,
+     "rule": "문장의 결정·변화·조건을 짧게 보존한 메모를 골라요. 배경만 남기거나 뜻을 뒤집은 메모는 제외해요.",
+     "items": [
+      {
+       "q": "Although the laboratory opens at eight, visitors cannot enter until nine.",
+       "opts": [
+        "lab 9 / visitors 8~",
+        "lab 8 / visitors 8~",
+        "lab 8 / visitors 9~"
+       ],
+       "a": 2,
+       "e": "**opens at eight**는 연구실, **cannot enter until nine**은 방문객 입장 시각이에요. 첫째는 두 시각의 대상을 바꿨고, 둘째는 방문객도 8시부터 들어갈 수 있다고 적었어요."
+      },
+      {
+       "q": "The revised budget allocates six thousand dollars to equipment and two thousand to training.",
+       "opts": [
+        "equipment $6,000 / training $2,000",
+        "equipment $2,000 / training $6,000",
+        "equipment $6,000 / training $6,000"
+       ],
+       "a": 0,
+       "e": "**six thousand dollars to equipment**, **two thousand to training**을 각각 연결해요. 둘째는 두 금액의 대상을 서로 바꿨고, 셋째는 교육 예산까지 6,000달러로 적었어요."
+      },
+      {
+       "q": "We considered replacing the server, but ultimately decided to repair it.",
+       "opts": [
+        "server: replace × / repair 미정",
+        "server: replace 결정 / repair 결정",
+        "server: replace × / repair 결정"
+       ],
+       "a": 2,
+       "e": "**ultimately decided to repair**가 최종 결정이에요. 교체는 검토만 했어요. 첫째는 수리 결정을 미정으로 바꿨고, 둘째는 검토한 교체까지 확정된 행동으로 적었어요."
+      },
+      {
+       "q": "The subscription costs eighteen dollars per month, with no separate registration fee.",
+       "opts": [
+        "subscription $18/year / registration $0",
+        "subscription $18/month / registration $0",
+        "subscription $18/week / registration $0"
+       ],
+       "a": 1,
+       "e": "**per month**와 **no separate registration fee**를 함께 남겨요. 첫째는 월 단위를 연 단위로, 셋째는 주 단위로 바꿨어요."
+      },
+      {
+       "q": "W: I'll reserve the room once Marcus confirms how many people are coming.",
+       "opts": [
+        "Marcus: 인원 확인 → W: room 예약",
+        "Marcus: 인원 확인 → Marcus: room 예약",
+        "Marcus: 인원 확인 전 → W: room 예약"
+       ],
+       "a": 0,
+       "e": "**once Marcus confirms**가 예약의 선행 조건이고, **I'll reserve**의 화자는 여자예요. 둘째는 예약 담당자를 Marcus로 바꿨고, 셋째는 인원 확인 뒤라는 조건을 확인 전으로 뒤집었어요."
+      },
+      {
+       "q": "Output rose by twelve percent, although the number of employees stayed the same.",
+       "opts": [
+        "output ↑12% / staff ↑12%",
+        "output ↑12% / staff same",
+        "output ↓12% / staff same"
+       ],
+       "a": 1,
+       "e": "**Output rose by twelve percent**이고 직원 수는 **stayed the same**이에요. 첫째는 직원 수도 늘었다고, 셋째는 생산량이 줄었다고 적었어요."
+      },
+      {
+       "q": "The shuttle will stop at the library instead of the sports center during construction.",
+       "opts": [
+        "공사 후: sports center × / library 정차",
+        "공사 중: sports center × / library 정차 미정",
+        "공사 중: sports center × / library 정차"
+       ],
+       "a": 2,
+       "e": "**during construction**은 공사 중이라는 조건이고, **will stop ... instead of**는 정차 장소를 바꾼다는 확정된 안내예요. 첫째는 적용 시기를 공사 후로 바꿨고, 둘째는 확정된 도서관 정차를 미정으로 적었어요."
+      },
+      {
+       "q": "The director may approve remote interviews, but no decision has been made yet.",
+       "opts": [
+        "director: remote interviews 승인 미정",
+        "director: remote interviews 승인 확정",
+        "director: remote interviews 거절 확정"
+       ],
+       "a": 0,
+       "e": "**may approve**와 **no decision ... yet**이므로 승인 여부는 미정이에요. 둘째는 승인으로, 셋째는 거절로 결정이 났다고 바꿨어요. 두 메모 모두 아직 결정되지 않았다는 말과 충돌해요."
+      }
+     ]
+    },
+    {
+     "t": "problem",
+     "title": "Part 4 · 운영 변경 안내를 메모로 줄이기",
+     "lead": "연습용 안내문이에요. 먼저 요지를 한 줄로 줄이고, 질문을 확인한 뒤 필요한 수치만 보충해 보세요.",
+     "lines": [
+      "Starting next month, the university print center will change how it handles large orders. At present, any order exceeding two hundred pages takes three working days to complete. We had planned to shorten that period to one day by installing a second printer. However, delivery of the new machine has been delayed, so the three-day schedule will remain in place for now. To reduce inconvenience, staff will offer free delivery to campus offices for these large orders. Smaller orders will still be ready the same day, but customers must collect them at the center. The free delivery service will operate on weekdays only. We will announce a faster production schedule once the additional printer has been installed and tested."
+     ],
+     "q": "Which service will be available next month for orders exceeding two hundred pages?",
+     "opts": [
+      "Completion within one working day",
+      "Free delivery to campus offices on weekdays",
+      "Free delivery to campus offices on weekends",
+      "Same-day completion with collection at the center"
+     ],
+     "a": 1,
+     "steps": [
+      {
+       "h": "첫 재생: 계획과 실제를 나눠 한 줄씩",
+       "x": "모범 메모: ① 대량 인쇄: 단축 계획 보류 ② 새 프린터 지연 → 기존 일정 유지 ③ 다음 달: 대량 주문 교내 배송 무료 / **However** 뒤에서 단축 계획이 보류돼요. 첫 계획과 실제 운영을 구분해 남겨요."
+      },
+      {
+       "h": "질문 확인 뒤 둘째 재생: 대상·기간·예외 보충",
+       "x": "질문 메모: >200p 서비스? / 보충 메모: ① >200p: 3 working days 유지 / 1 day × ② 배송: campus offices / $0 / weekdays only ③ 소량: same day / 직접 수령 / **exceeding two hundred pages**는 200쪽 초과예요. 배송 범위와 요일을 대량 주문 옆에 붙여요."
+      },
+      {
+       "h": "메모로 네 선택지 대조",
+       "x": "(a)는 보류된 **one day** 계획이에요. (b)는 **free delivery to campus offices**와 **weekdays only**가 모두 맞아요. (c)의 주말 배송은 평일 한정과 충돌해요. (d)의 당일 완성·직접 수령은 **Smaller orders**의 조건이에요."
+      }
+     ],
+     "e": "‘3일·무료·평일’만 따로 쓰면 대상이 섞일 수 있어요. **>200p** 아래에 묶어 두면 소량 주문의 조건을 빠르게 제외할 수 있어요."
+    },
+    {
+     "t": "hints",
+     "title": "Part 3 · 화자와 담당 업무를 두 칸으로",
+     "lead": "상황 안내와 6턴 대화예요. 한 번 읽으며 M/W 메모를 남기고, 질문을 풀어 보세요.",
+     "lines": [
+      "Situation: Two colleagues are discussing preparations for a community research forum.",
+      "M: The speaker list is final. Have you sent the invitations?",
+      "W: Not yet. I drafted them, but I still need the room number.",
+      "M: We're using Room 214. I can send the invitations this afternoon if you're busy.",
+      "W: Thanks, but I'll send them myself after lunch. Could you check the projector instead?",
+      "M: Sure. Do you also need me to print the handouts?",
+      "W: No, the print shop is handling those. Just let me know whether the projector works."
+     ],
+     "q": "Which is correct about the woman?",
+     "opts": [
+      "She has already sent the invitations.",
+      "She will print the handouts herself.",
+      "She will send the invitations after lunch.",
+      "She has agreed to test the projector."
+     ],
+     "a": 2,
+     "hints": [
+      "상황 메모: colleagues / forum 준비 / W: invitations 초안 완료 / 발송 아직 ×",
+      "중간 메모: M: 발송 제안? / W: 직접 발송 결정 / after lunch / 남자의 제안을 최종 담당으로 적지 마세요.",
+      "최종 두 칸 메모: ① M: projector 확인 ② W: invitations 발송 / after lunch ③ 별도: print shop → handouts"
+     ],
+     "solution": "**I'll send them myself after lunch**가 여자의 확정된 행동이므로 (c)가 맞아요. (a)는 **Not yet**과 충돌해요. (b)의 인쇄는 **the print shop**이 맡고, (d)의 프로젝터 점검은 여자의 요청에 **Sure**라고 답한 남자가 맡아요. 초안 작성 완료와 발송 완료도 구분해야 해요."
+    },
+    {
+     "t": "trap",
+     "title": "메모할 때 흔한 실수 3개",
+     "items": [
+      "**문장을 끝까지 받아쓰기**: 다음 말이 시작돼도 쓰고 있다면 손을 멈춰요. 대상·숫자·결정만 남기고 다시 들어요.",
+      "**숫자와 기호만 적기**: ‘30 → 20’에는 무엇이 줄었는지 없어요. 요금인지 인원인지 붙이고, 화자별 할 일도 섞지 않아요.",
+      "**처음 제안에 확정 표시하기**: 제안은 ?로 두고 뒤의 수락·거절을 확인해요. 결정이 바뀌면 이전 메모에 ×를 붙여 최종 상태가 보이게 해요."
+     ]
+    },
+    {
+     "t": "tip",
+     "title": "연습 뒤에는 메모만 보고 복원해요",
+     "x": "스크립트를 가리고 메모만 읽어 보세요. ‘누가, 무엇을, 언제, 어떤 조건으로’에 답할 수 있는지 확인해요. 빠진 조건은 보충하고, 답을 판단하는 데 쓰이지 않은 긴 문장은 다음 연습에서 줄여 보세요."
+    }
+   ],
+   "check": [
+    {
+     "q": "다음 대화에서 최종 담당만 남긴 메모는?\nW: I was going to translate the brochure, but I have another deadline.\nM: I'll take over the translation, then.\nW: Thanks. I'll leave it to you.\nM: Actually, the manager has just confirmed that an outside agency will handle all the translation. Neither of us needs to do it.",
+     "opts": [
+      "brochure 번역 → W",
+      "brochure 번역 → 외부 업체",
+      "brochure 번역 → M",
+      "brochure 번역 → M + 외부 업체"
+     ],
+     "a": 1,
+     "e": "처음에는 여자, 다음에는 남자가 맡기로 했지만, 마지막에 **an outside agency will handle all the translation**으로 담당자가 바뀌어요. **Neither of us needs to do it**이므로 여자나 남자를 최종 담당으로 남기거나 남자와 업체의 공동 업무로 적으면 틀려요."
+    },
+    {
+     "q": "Part 5 담화 뒤에 두 질문이 나왔어요.\nQ1: Why was the bridge closed?\nQ2: What will happen next month?\n둘째 재생에서 이 부분을 들었어요: “The bridge was closed after inspectors found cracks in two support beams. Repairs will begin next month and should take about six weeks.”\n질문별 메모로 가장 알맞은 것은?",
+     "opts": [
+      "Q1: 수리 6주 / Q2: 받침보 균열 점검",
+      "Q1: 점검 예정 / Q2: 수리 시작, 약 6주",
+      "Q1: 받침보 2곳 균열 / Q2: 수리 시작, 약 6주",
+      "Q1: 받침보 2곳 균열 / Q2: 다리 다시 개통"
+     ],
+     "a": 2,
+     "optsLang": "ko",
+     "e": "Q1의 근거는 **found cracks in two support beams**, Q2의 근거는 **Repairs will begin next month**예요. 첫째는 두 질문의 근거를 뒤섞었고, 둘째는 이미 끝난 점검을 앞으로의 일로 바꿨어요. 넷째의 재개통은 담화에 없어요. 다음 달에는 수리가 ‘시작’될 뿐이에요."
+    },
+    {
+     "q": "다음 안내에서 무료 배송의 조건을 정확히 남긴 메모는?\nOrders over twenty dollars qualify for free shipping, except for international orders.",
+     "opts": [
+      "주문 >$20 → 배송비 $0 / 해외 제외",
+      "주문 ≥$20 → 배송비 $0 / 해외 제외",
+      "주문 >$20 → 배송비 $0 / 해외 포함",
+      "주문 <$20 → 배송비 $0 / 해외 제외"
+     ],
+     "a": 0,
+     "e": "**over twenty dollars**는 20달러 초과이고, **except for international orders**는 해외 주문 제외예요. 둘째는 정확히 20달러인 주문까지 포함하고, 셋째는 해외 제외 조건을 뒤집었어요. 넷째는 초과를 미만으로 바꿨어요."
+    }
+   ],
+   "practice": [
+    {
+     "label": "제1회 청해 연습",
+     "href": "test.html?t=t1&mode=practice&sec=L",
+     "note": "Part 3에서 화자별 의견과 최종 할 일을 두 칸으로 남겨요."
+    },
+    {
+     "label": "제4회 청해 연습",
+     "href": "test.html?t=t4&mode=practice&sec=L",
+     "note": "Part 4–5에서 숫자·단위·조건을 같은 줄에 묶어 적어요."
+    },
+    {
+     "label": "맞춤 모의고사: 약점 유형 풀기",
+     "href": "../practice/",
+     "note": "청해 세부·주제·추론을 연습하고, 메모만으로 정답 근거를 복원할 수 있는지 확인해요."
+    }
+   ],
+   "sources": [
+    {
+     "title": "텝스 공부가 힘들다면, 청해 노트테이킹부터 차근차근 시작해보세요!",
+     "site": "YouTube · 텝스의 정석, 컨설텝스",
+     "url": "https://www.youtube.com/watch?v=bxlUEJzGYTU"
+    },
+    {
+     "title": "[100%실제] 텝스 청해 (Part1,2,3,4,5) 실제로 푸는 방법, 노트테이킹까지",
+     "site": "YouTube · 시원스쿨랩",
+     "url": "https://www.youtube.com/watch?v=zCuPHTFuzKk"
+    },
+    {
+     "title": "New TEPS 시험구성 및 유형설명",
+     "site": "TEPS관리위원회",
+     "url": "https://m.teps.or.kr/info/Teps2"
     }
    ]
   },
@@ -4118,6 +4764,394 @@
    ]
   },
   {
+   "id": "g-conj-prep",
+   "sec": "G",
+   "title": "문법 빈출 ④: 접속사·전치사·접속부사, 뒤를 보고 고르기",
+   "minutes": 8,
+   "summary": "뜻이 비슷한 연결 표현도 뒤에 오는 구조가 달라요. 절·명사구·독립절의 경계를 보고 고른 뒤, 접속부사를 쉼표만으로 연결한 오류까지 찾아봐요.",
+   "tags": [
+    "teps.G.relative"
+   ],
+   "body": [
+    {
+     "t": "problem",
+     "title": "먼저 풀기 · 빈칸 뒤에 무엇이 있나요?",
+     "lines": [
+      "____ a shortage of laboratory space, the research team completed the pilot study on schedule."
+     ],
+     "q": "빈칸에 들어갈 가장 알맞은 표현을 고르세요.",
+     "opts": [
+      "Although",
+      "Despite",
+      "However",
+      "Because of"
+     ],
+     "a": 1,
+     "steps": [
+      {
+       "h": "1. 뒤의 덩어리 확인",
+       "x": "a shortage of laboratory space는 ‘실험실 공간 부족’이라는 명사구예요. shortage를 주어로 삼는 동사가 뒤에 없어요."
+      },
+      {
+       "h": "2. 붙일 수 있는 표현 고르기",
+       "x": "명사구 앞에는 전치사 despite와 전치사 표현 because of를 쓸 수 있어요. although는 이 자리에 주어·동사가 있는 절을 요구하고, however는 이 명사구를 이끄는 전치사가 아니에요."
+      },
+      {
+       "h": "3. 문장의 뜻 확인",
+       "x": "공간 부족이라는 장애가 있었는데도 연구를 일정대로 마쳤다는 양보의 뜻이므로 despite가 가장 알맞아요. because of는 공간 부족 때문에 일정대로 마쳤다는 인과관계를 만들어 이 문맥에 맞지 않아요."
+      }
+     ],
+     "e": "a shortage라는 명사구 앞에는 despite와 because of가 모두 구조상 가능해요. 공간 부족이라는 장애와 completed the pilot study on schedule이라는 성과를 연결하므로 양보를 나타내는 despite가 가장 알맞아요. because of는 공간 부족을 일정대로 마친 원인으로 제시해 문맥에 맞지 않아요."
+    },
+    {
+     "t": "p",
+     "x": "연결 표현은 **뒤 구조 → 문장 경계 → 뜻** 순서로 확인해요. 여기서 절은 주어와 시제가 있는 동사를 갖춘 덩어리를 말해요. 접속사 뒤에는 주어와 be동사가 생략된 while waiting, although tired 같은 축약형도 올 수 있지만, 이는 전치사 during이나 despite 뒤에 절을 바로 붙이는 것과는 달라요. 명사 뒤에 긴 수식어가 붙어 있어도 그 덩어리를 절로 단정하지 마세요."
+    },
+    {
+     "t": "table",
+     "head": [
+      "뜻",
+      "접속사 + 절",
+      "전치사 + 명사구·동명사",
+      "접속부사: 독립절 사이의 관계 표시"
+     ],
+     "rows": [
+      [
+       "양보",
+       "although / even though",
+       "despite / in spite of",
+       "however / nevertheless"
+      ],
+      [
+       "이유 → 결과",
+       "because / since / as + 이유절",
+       "because of / owing to / due to + 원인",
+       "therefore / consequently: 뒤 문장에 결과"
+      ],
+      [
+       "기간·동시",
+       "while + 진행 중인 상황을 나타내는 절",
+       "during + 기간·행사 명사구",
+       "meanwhile: 그동안 일어나는 일"
+      ],
+      [
+       "부정 조건",
+       "unless + 절: ~하지 않으면",
+       "without + 명사구·동명사: ~이 없으면, ~하지 않고",
+       "otherwise: 그렇지 않으면"
+      ],
+      [
+       "목적",
+       "so that / in order that + 절",
+       "직접 대응 없음. in order to / so as to + 동사원형은 별도 구조",
+       "직접 대응 없음"
+      ],
+      [
+       "대조",
+       "whereas / while + 절",
+       "unlike + 비교 대상 명사구",
+       "by contrast: 대조되는 내용"
+      ]
+     ]
+    },
+    {
+     "t": "tip",
+     "title": "표의 같은 행도 그대로 바꿔 끼우지는 않아요",
+     "items": [
+      "because는 뒤에 이유를 붙이고, therefore는 뒤 문장에 결과를 제시해요. 같은 인과관계라도 정보의 방향이 달라요.",
+      "unless는 부정 조건을 만들어요. without은 문맥에 따라 조건이나 ‘~없이’라는 상황을 나타내므로 뜻까지 확인해요.",
+      "목적 표현의 to 뒤에는 동사원형이 와요. in order to를 명사 앞에 붙이는 전치사 표현으로 외우지 마세요.",
+      "during 뒤에는 기간·행사를 나타내는 명사구가 와요. ‘기다리는 동안’은 during 뒤에 -ing를 붙인 during waiting ×가 아니라 while waiting처럼 써요."
+     ]
+    },
+    {
+     "t": "parse",
+     "title": "however 앞에서 두 독립절의 경계 찾기",
+     "ask": "J",
+     "askLabel": "연결어",
+     "chunks": [
+      [
+       "The revised estimate",
+       "S"
+      ],
+      [
+       "was",
+       "V"
+      ],
+      [
+       "lower than expected",
+       "C"
+      ],
+      [
+       ";",
+       "",
+       "세미콜론: 두 독립절의 경계"
+      ],
+      [
+       "however",
+       "J",
+       "대조를 나타내는 접속부사"
+      ],
+      [
+       ",",
+       ""
+      ],
+      [
+       "the committee",
+       "S"
+      ],
+      [
+       "requested",
+       "V"
+      ],
+      [
+       "another review",
+       "O"
+      ],
+      [
+       ".",
+       ""
+      ]
+     ],
+     "ko": "수정된 추산액은 예상보다 낮았지만, 위원회는 재검토를 요청했어요.",
+     "x": "The revised estimate was lower than expected와 the committee requested another review는 각각 독립절이에요. however는 대조 관계를 표시하지만 두 절을 쉼표만으로 연결해 주지는 못해요. 여기서는 however 앞의 세미콜론이 경계를 만들어요. 마침표로 나누고 However로 시작해도 돼요."
+    },
+    {
+     "t": "trap",
+     "title": "형태가 비슷해도 붙이는 방식은 달라요",
+     "items": [
+      "**despite of ×**: despite에는 of를 붙이지 않아요. of가 필요한 표현은 in spite of예요.",
+      "**because of + 주어·동사 ×**: 완전한 절을 바로 붙이려면 because를 써요.",
+      "**during + 주어·동사 ×**: during은 전치사예요. 두 일이 진행되는 동안이라는 뜻으로 절을 붙일 때는 while을 쓸 수 있어요.",
+      "**독립절, however 독립절 ×**: however 앞을 마침표나 세미콜론으로 나누거나, 두 절을 잇는 접속사 but을 써요.",
+      "**despite the fact that + 절 ○**: despite가 받는 명사는 fact예요. that절은 그 사실의 내용을 설명해요."
+     ]
+    },
+    {
+     "t": "drill",
+     "title": "뒤 구조로 고르기 · 12문항",
+     "goal": 5,
+     "rule": "빈칸 뒤의 명사구·주어와 동사·동사원형을 먼저 확인해요. since·as·while처럼 접속사와 전치사, 또는 여러 뜻으로 쓰이는 말은 이 문장에서의 쓰임을 확인해요.",
+     "items": [
+      {
+       "q": "____ repeated interruptions, the interpreter conveyed every instruction accurately.",
+       "opts": [
+        "Despite",
+        "Although"
+       ],
+       "a": 0,
+       "e": "repeated interruptions는 명사구라 despite가 맞아요. although 뒤에 필요한 주어·동사가 없어요."
+      },
+      {
+       "q": "____ the battery was almost empty, the sensor continued transmitting data.",
+       "opts": [
+        "In spite of",
+        "Even though"
+       ],
+       "a": 1,
+       "e": "the battery was almost empty는 주어·동사가 있는 절이에요. even though가 맞고, in spite of 뒤에 이 절을 바로 붙일 수는 없어요."
+      },
+      {
+       "q": "____ the generous funding, the project was completed ahead of schedule.",
+       "opts": [
+        "Because of",
+        "Despite"
+       ],
+       "a": 0,
+       "e": "the generous funding은 명사구여서 둘 다 구조는 맞고 뜻으로 골라요. 넉넉한 자금 지원이 ahead of schedule이라는 조기 완료의 원인이므로 Because of가 가장 알맞아요. Despite는 자금 지원을 조기 완료의 장애처럼 제시해 문맥에 맞지 않아요."
+      },
+      {
+       "q": "____ the replacement parts had not arrived, the technician postponed the repair.",
+       "opts": [
+        "Because",
+        "Owing to"
+       ],
+       "a": 0,
+       "e": "the replacement parts가 주어이고 had not arrived가 동사예요. 이 절 앞에는 because가 맞아요. owing to는 절을 바로 받지 못해요."
+      },
+      {
+       "q": "Visitors must keep their phones silent ____ the demonstration.",
+       "opts": [
+        "while",
+        "during"
+       ],
+       "a": 1,
+       "e": "the demonstration은 행사를 나타내는 명사구예요. during이 맞고, while을 이 명사구 앞에 전치사처럼 쓸 수는 없어요."
+      },
+      {
+       "q": "____ the curator was unpacking the sculpture, an assistant photographed each layer of wrapping.",
+       "opts": [
+        "While",
+        "During"
+       ],
+       "a": 0,
+       "e": "the curator was unpacking이라는 절이 이어져요. while이 맞고, during 뒤에 주어·동사를 바로 붙일 수 없어요."
+      },
+      {
+       "q": "The application cannot be processed ____ the applicant signs the consent form.",
+       "opts": [
+        "without",
+        "unless"
+       ],
+       "a": 1,
+       "e": "the applicant signs the consent form은 절이에요. unless를 쓰면 ‘신청자가 동의서에 서명하지 않으면 처리할 수 없다’가 돼요. without은 이 절을 바로 받지 못해요."
+      },
+      {
+       "q": "____ the forecast predicted sunshine, it rained all afternoon.",
+       "opts": [
+        "Because",
+        "Although"
+       ],
+       "a": 1,
+       "e": "the forecast predicted sunshine은 절이어서 둘 다 구조는 맞고 뜻으로 골라요. 맑을 것이라는 예보와 it rained all afternoon이라는 실제 날씨가 어긋나므로 Although가 가장 알맞아요. Because는 맑다는 예보를 비가 내린 원인으로 제시해 문맥에 맞지 않아요."
+      },
+      {
+       "q": "The analyst enlarged the chart ____ make the smaller differences visible.",
+       "opts": [
+        "so that",
+        "in order to"
+       ],
+       "a": 1,
+       "e": "빈칸 뒤가 동사원형 make예요. in order to make가 맞고, so that을 쓰려면 뒤에 주어·동사가 있는 절이 필요해요."
+      },
+      {
+       "q": "The coastal station has recorded wind speeds continuously ____ its opening in April.",
+       "opts": [
+        "since",
+        "because"
+       ],
+       "a": 0,
+       "e": "its opening in April은 시작 시점을 나타내는 명사구예요. 여기서 since는 전치사예요. because는 이 명사구를 바로 받을 수 없어요."
+      },
+      {
+       "q": "____ the backup server was unavailable, the team stored the files locally.",
+       "opts": [
+        "Due to",
+        "As"
+       ],
+       "a": 1,
+       "e": "the backup server was unavailable은 절이에요. 여기서 as는 이유를 나타내는 접속사예요. due to 뒤에 이 절을 바로 붙일 수는 없어요."
+      },
+      {
+       "q": "The first model requires manual calibration, ____ the newer version adjusts itself automatically.",
+       "opts": [
+        "while",
+        "during"
+       ],
+       "a": 0,
+       "e": "뒤에 the newer version adjusts라는 주어·동사가 있어 while이 맞아요. 여기서는 ‘~하는 반면’이라는 대조의 뜻이에요. during은 절을 연결하지 못해요."
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "**since**는 명사구 앞에서 시간의 시작점을 나타내기도 하고, 절 앞에서 시간이나 이유를 나타내기도 해요. **as**도 뒤 구조와 문맥에 따라 쓰임이 달라져요. 반면 접속사 **while**을 during처럼 명사구 앞에 붙일 수는 없어요. 모든 연결 표현을 한 가지 품사로 외우지 말고 지금 문장에서 하는 일을 확인해요."
+    },
+    {
+     "t": "traps",
+     "title": "Part 3 · 어색한 문장 하나 찾기",
+     "lines": [
+      "(a) Despite the fact that several display cases were still empty, the museum opened its new gallery on Friday.",
+      "(b) The first visitors arrived while the staff were adjusting the lights.",
+      "(c) The opening attracted a large crowd, however, the ticketing system remained stable.",
+      "(d) In spite of being short-staffed, the museum kept every room open until closing time."
+     ],
+     "q": "문법적으로 어색한 문장을 고르세요.",
+     "opts": [
+      "(a)",
+      "(b)",
+      "(c)",
+      "(d)"
+     ],
+     "a": 2,
+     "why": [
+      {
+       "k": "맞음 · despite the fact that + 절",
+       "x": "맞는 문장이에요. despite 바로 뒤에 명사 the fact가 있고, that절이 그 내용을 설명해요. despite 뒤에 절을 바로 붙인 경우와 구별해요."
+      },
+      {
+       "k": "맞음 · while + 절",
+       "x": "맞는 문장이에요. while 뒤에 the staff were adjusting the lights라는 절이 와요. staff를 구성원들로 보아 복수 동사 were를 쓰는 것도 가능해요."
+      },
+      {
+       "k": "정답 · 접속부사로 두 절 연결",
+       "x": "오류가 있어요. The opening attracted a large crowd와 the ticketing system remained stable는 각각 독립절이에요. however는 접속사가 아니므로 앞의 쉼표만으로 두 절을 이을 수 없어요. crowd 뒤의 쉼표를 세미콜론으로 바꾸면 맞아요."
+      },
+      {
+       "k": "맞음 · in spite of + 동명사",
+       "x": "맞는 문장이에요. in spite of 뒤에 being short-staffed라는 동명사구가 와요. 인력이 부족했던 곳도 주절의 주어인 the museum이에요."
+      }
+     ],
+     "e": "however 주변의 쉼표 개수보다 두 독립절 사이의 경계를 보세요. (c)는 The opening attracted a large crowd; however, the ticketing system remained stable.로 고칠 수 있어요."
+    },
+    {
+     "t": "tip",
+     "title": "마지막 확인 순서",
+     "items": [
+      "빈칸 뒤가 명사구인지, 주어·동사를 갖춘 절인지 확인해요.",
+      "양쪽이 독립절이면 접속사나 적절한 문장부호가 있는지 봐요.",
+      "구조가 맞는 후보를 남긴 뒤 양보·이유·시간·조건·목적·대조 중 뜻을 확인해요."
+     ]
+    }
+   ],
+   "check": [
+    {
+     "q": "The editor added a glossary ____ readers could follow the technical discussion.",
+     "opts": [
+      "in order to",
+      "so as to",
+      "so that",
+      "because of"
+     ],
+     "a": 2,
+     "e": "readers could follow라는 주어·동사가 있어 목적의 절을 이끄는 so that이 맞아요. in order to와 so as to 뒤에는 동사원형이 필요하고, because of는 이 절을 바로 받을 수 없어요."
+    },
+    {
+     "q": "문법적으로 옳은 문장을 고르세요.",
+     "opts": [
+      "The shipment was small, however, it required two customs inspections.",
+      "The shipment was small. It, however, required two customs inspections.",
+      "Although the shipment was small; it required two customs inspections.",
+      "Despite the shipment was small, it required two customs inspections."
+     ],
+     "a": 1,
+     "e": "두 번째는 두 독립절을 마침표로 나누고, however를 두 번째 절 안에 삽입했으므로 맞아요. It, however, required에서 however 양옆의 쉼표는 삽입된 접속부사를 구분해요. 첫 번째는 접속부사 however를 두고 쉼표만으로 두 독립절을 연결한 오류예요. 세 번째의 although절은 종속절이므로 주절과의 경계에 세미콜론을 쓸 수 없어요. 네 번째는 despite 뒤에 절을 바로 붙였어요."
+    }
+   ],
+   "practice": [
+    {
+     "label": "제2회 문법 연습",
+     "href": "test.html?t=t2&mode=practice&sec=G"
+    },
+    {
+     "label": "제4회 문법 연습",
+     "href": "test.html?t=t4&mode=practice&sec=G"
+    },
+    {
+     "label": "맞춤 모의고사: 약점 유형 풀기",
+     "href": "../practice/",
+     "note": "연결 표현 뒤의 구조와 절의 경계를 확인하며 풀어요."
+    }
+   ],
+   "sources": [
+    {
+     "title": "해커스 텝스 Reading (문법 6섹션: 문장 성분·동사·준동사·품사·절·어순/특수구문) 목차",
+     "site": "교보문고 eBook",
+     "url": "https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000007865901"
+    },
+    {
+     "title": "텝스 문법 이 영상 하나로 만점깔고 시작!",
+     "site": "YouTube · 해커스",
+     "url": "https://www.youtube.com/watch?v=NxzUTb28o_U"
+    },
+    {
+     "title": "Contrasting ideas: 'although', 'despite' and others",
+     "site": "British Council LearnEnglish",
+     "url": "https://learnenglish.britishcouncil.org/grammar/b1-b2-grammar/contrasting-ideas-although-despite-others"
+    }
+   ]
+  },
+  {
    "id": "g-mood-inv",
    "sec": "G",
    "title": "문법 빈출 ②: 가정법과 도치",
@@ -5583,6 +6617,331 @@
      "title": "TEPS/학습 조언",
      "site": "나무위키",
      "url": "https://namu.wiki/w/TEPS/%ED%95%99%EC%8A%B5%20%EC%A1%B0%EC%96%B8"
+    }
+   ]
+  },
+  {
+   "id": "r-paraphrase",
+   "sec": "R",
+   "title": "패러프레이징: 근거 문장이 정답에서 어떻게 바뀌나",
+   "minutes": 8,
+   "summary": "근거 문장을 찾았다면 정답에서 표현이 어떻게 바뀌었는지 연결해 봐요. 바꿔 쓰기 여섯 가지를 익히고, 독해와 청해에서 같은 뜻을 찾아요.",
+   "tags": [
+    "teps.R.detail",
+    "teps.R.main",
+    "teps.L.detail"
+   ],
+   "body": [
+    {
+     "t": "problem",
+     "title": "단어가 달라도 같은 내용 찾기",
+     "lines": [
+      "The Northfield Research Society has changed the registration process for its annual conference. Previously, participants had to mail a paper form to the society’s office. Participants can now sign up through the conference website without paying a registration fee. Paper forms are still accepted by mail, but the office no longer handles registration in person. The organizers are still revising the session schedule, so some presentation times may change."
+     ],
+     "q": "Which of the following is correct according to the passage?",
+     "opts": [
+      "Participants must pay a registration fee to sign up through the conference website.",
+      "Participants can still register in person at the society’s office.",
+      "People can reserve a place remotely at no cost.",
+      "All presentation times have been finalized."
+     ],
+     "a": 2,
+     "steps": [
+      {
+       "h": "1. 근거 문장 찾기",
+       "x": "Participants can now sign up through the conference website without paying a registration fee가 근거예요. ‘참가 신청을 / 웹사이트에서 / 등록비 없이 할 수 있다’는 세 덩어리를 잡아요."
+      },
+      {
+       "h": "2. 바꿔 쓴 방식 알아보기",
+       "x": "Participants는 People로, sign up은 reserve a place로, through the conference website는 remotely로, without paying a registration fee는 at no cost로 바뀌었어요. 신청 행동·이용 방식·비용이 모두 같아요."
+      },
+      {
+       "h": "3. 단어 겹침보다 뜻 대조하기",
+       "x": "첫 선택지는 registration fee와 sign up through the conference website를 반복하지만 without paying을 must pay로 뒤집어요. 둘째는 no longer handles registration in person에 어긋나고, 넷째는 some presentation times may change와 맞지 않아요. 익숙한 단어가 얼마나 많은지로 정답을 고르지 않아요."
+      }
+     ],
+     "e": "정답은 세 번째예요. 같은 내용을 찾을 때는 ‘누가 무엇을 하는지, 어떤 조건인지’가 유지되는지 확인해요."
+    },
+    {
+     "t": "p",
+     "x": "패러프레이징은 뜻을 유지하면서 표현을 바꾸는 일이에요. 독해 세부 문제에서는 근거와 선택지를 짝지어 보고, 주제 문제에서는 여러 내용을 묶은 표현을 찾아요. 청해 세부 문제에도 같은 원리를 적용할 수 있어요."
+    },
+    {
+     "t": "cards",
+     "title": "정답으로 이어지는 바꿔 쓰기 6가지",
+     "cards": [
+      {
+       "h": "① 동의어·유의 표현",
+       "x": "단어 하나나 표현 전체가 비슷한 뜻으로 바뀌어요. 사전 뜻만 보지 말고 그 문맥에서 같은 행동을 가리키는지 봐요.",
+       "ex": "지문: The clinic postponed the inspection. → 정답: The clinic put off the inspection.",
+       "ko": "의원이 점검을 연기했어요. postponed와 put off가 같은 행동을 나타내요.",
+       "tip": "동사뿐 아니라 대상도 확인해요. 여기서는 두 문장 모두 inspection을 연기했다는 뜻이에요."
+      },
+      {
+       "h": "② 품사 바꾸기",
+       "x": "동사가 명사로 바뀌면 문장 모양이 크게 달라져요. 행동을 나타내는 말과 그 행동의 주체를 함께 찾아요.",
+       "ex": "지문: The director approved the revised budget. → 정답: The revised budget received the director’s approval.",
+       "ko": "책임자가 수정 예산을 승인했어요. approved가 approval로 바뀌어도 승인한 사람과 대상은 같아요."
+      },
+      {
+       "h": "③ 능동·수동과 주어 바꾸기",
+       "x": "주어 자리가 달라져도 실제 행동을 한 사람과 행동의 대상이 같으면 내용은 유지돼요.",
+       "ex": "지문: An independent panel assessed the proposals. → 정답: The proposals were evaluated by an independent panel.",
+       "ko": "독립적인 심사단이 제안서를 평가했어요. 제안서가 주어가 되어도 평가 주체는 독립적인 심사단이에요."
+      },
+      {
+       "h": "④ 구체적인 항목을 포괄하는 말",
+       "x": "여러 항목을 상위어로 묶어 요약해요. 세부 항목은 줄어들지만, 선택지에 남은 내용은 모두 근거로 뒷받침되어야 해요.",
+       "ex": "지문: The grant paid for microscopes and laboratory freezers. → 정답: The funding covered purchases of laboratory equipment.",
+       "ko": "지원금으로 현미경과 실험실 냉동고를 샀어요. 두 품목을 실험실 장비로 묶었어요.",
+       "tip": "장비를 샀다는 요약은 가능해요. 모든 장비를 샀다거나 소모품까지 샀다는 내용은 추가할 수 없어요."
+      },
+      {
+       "h": "⑤ 부정 + 반의어 풀기",
+       "x": "부정어와 뒤 표현을 한 덩어리로 읽어요. not unlike는 ‘다르지 않은’, 즉 similar to처럼 비슷하다는 뜻으로 풀 수 있어요.",
+       "ex": "지문: The new design is not unlike the original. → 정답: The new design is similar to the original.",
+       "ko": "새 디자인이 원래 디자인과 비슷해요. not unlike와 similar to가 같은 관계를 나타내요.",
+       "tip": "비슷하다는 말이 완전히 같다는 뜻은 아니에요. similar to를 identical to로 바꾸면 의미가 강해져요."
+      },
+      {
+       "h": "⑥ 두 문장을 합쳐 요약하기",
+       "x": "두 문장의 정보를 한 문장에 담기도 해요. 공통 주체를 잡고, 두 내용 사이의 관계를 유지해요.",
+       "ex": "지문: The redesign reduced packaging waste. It left production costs unchanged. → 정답: The redesign cut packaging waste without altering production costs.",
+       "ko": "재설계로 포장 폐기물이 줄었고 생산비는 그대로였어요. 두 결과를 without으로 연결했어요.",
+       "tip": "요약에서 두 번째 정보가 사라지거나 비용까지 줄었다는 말이 붙지 않았는지 봐요."
+      }
+     ],
+     "check": {
+      "q": "지문: The committee rejected the proposal.\n선택지: The proposal met with rejection from the committee.\n가장 두드러진 바꿔 쓰기 방식은 무엇일까요?",
+      "opts": [
+       "구체적인 항목을 상위어로 묶기",
+       "동사를 명사로 바꾸기",
+       "두 문장을 하나로 합치기",
+       "부정어와 반의어로 바꾸기"
+      ],
+      "a": 1,
+      "optsLang": "ko",
+      "e": "rejected라는 동사가 rejection이라는 명사로 바뀌었어요. 거절한 주체는 committee, 대상은 proposal로 같아요. 항목 나열·두 문장·부정어와 반의어의 조합은 없어요."
+     }
+    },
+    {
+     "t": "tip",
+     "title": "바뀐 표현 옆에 남겨 둘 것",
+     "x": "선택지에 남긴 정보는 근거와 일치해야 해요. 요약에서는 세부를 생략할 수 있지만 범위나 조건을 바꾸면 안 돼요."
+    },
+    {
+     "t": "drill",
+     "title": "같은 뜻인가? 표현과 의미 대조",
+     "goal": 5,
+     "rule": "선택지가 지문과 같은 내용을 말하는지 판단해요. 요약하면서 세부를 줄인 것은 괜찮지만, 주체·범위·시점·확실성·조건이 바뀌면 다른 뜻이에요.",
+     "optsLang": "ko",
+     "items": [
+      {
+       "q": "지문: Admission to the exhibition costs nothing.\n선택지: Visitors can enter the exhibition free of charge.",
+       "opts": [
+        "같은 뜻",
+        "다른 뜻"
+       ],
+       "a": 0,
+       "e": "costs nothing과 free of charge가 연결돼요. 전시 입장에 돈이 들지 않는다는 내용이 같아요."
+      },
+      {
+       "q": "지문: Some of the surveyed tenants requested longer leases.\n선택지: Most renters who answered the questionnaire wanted extended rental agreements.",
+       "opts": [
+        "같은 뜻",
+        "다른 뜻"
+       ],
+       "a": 1,
+       "e": "tenants와 renters, longer leases와 extended rental agreements는 연결돼요. 하지만 some은 과반수를 뜻하는 most를 보장하지 않아요."
+      },
+      {
+       "q": "지문: The updated coating may prevent corrosion.\n선택지: The new protective layer will stop the metal from corroding.",
+       "opts": [
+        "같은 뜻",
+        "다른 뜻"
+       ],
+       "a": 1,
+       "e": "coating과 protective layer는 연결되지만, may라는 가능성이 will이라는 확정적 전망으로 바뀌었어요."
+      },
+      {
+       "q": "지문: The board authorized the expansion.\n선택지: Approval for the expansion was granted by the board.",
+       "opts": [
+        "같은 뜻",
+        "다른 뜻"
+       ],
+       "a": 0,
+       "e": "authorized가 Approval ... was granted로 바뀌었어요. 승인한 주체는 board, 승인 대상은 expansion으로 같아요."
+      },
+      {
+       "q": "지문: The manufacturer reimbursed the retailer for the damaged shipment.\n선택지: The retailer compensated the manufacturer for the goods damaged in transit.",
+       "opts": [
+        "같은 뜻",
+        "다른 뜻"
+       ],
+       "a": 1,
+       "e": "reimbursed와 compensated는 여기서 보상 행위를 가리켜요. 하지만 돈을 준 쪽이 manufacturer에서 retailer로 바뀌었어요."
+      },
+      {
+       "q": "지문: The witness saw someone take the bag but could not say who it was.\n선택지: The person who watched the bag being taken was unable to tell who had taken it.",
+       "opts": [
+        "같은 뜻",
+        "다른 뜻"
+       ],
+       "a": 0,
+       "e": "witness saw someone take the bag을 watched the bag being taken으로, could not say who it was를 was unable to tell who had taken it으로 바꿨어요. 장면을 봤지만 누구인지 말하지 못했다는 내용이 같아요."
+      },
+      {
+       "q": "지문: The software is free only for students enrolled at this university.\n선택지: Anyone can use the program without paying.",
+       "opts": [
+        "같은 뜻",
+        "다른 뜻"
+       ],
+       "a": 1,
+       "e": "free와 without paying은 같지만, only for students enrolled at this university라는 대상 제한이 사라졌어요."
+      },
+      {
+       "q": "지문: The firm relocated its headquarters to a neighboring city.\n선택지: The company moved its main office to an adjacent municipality.",
+       "opts": [
+        "같은 뜻",
+        "다른 뜻"
+       ],
+       "a": 0,
+       "e": "relocated와 moved, headquarters와 main office, neighboring과 adjacent가 각각 연결돼요. 본사를 인접한 도시로 옮겼다는 내용이에요."
+      },
+      {
+       "q": "지문: The repair work has already been completed.\n선택지: The maintenance team expects to finish the job next week.",
+       "opts": [
+        "같은 뜻",
+        "다른 뜻"
+       ],
+       "a": 1,
+       "e": "has already been completed는 이미 끝난 상태예요. expects to finish ... next week는 앞으로 끝낼 예정이므로 시점이 달라요."
+      },
+      {
+       "q": "지문: The revised process shortened assembly time. It did not affect product quality.\n선택지: The modified procedure made assembly quicker while leaving product quality unchanged.",
+       "opts": [
+        "같은 뜻",
+        "다른 뜻"
+       ],
+       "a": 0,
+       "e": "shortened assembly time은 made assembly quicker로, did not affect는 leaving ... unchanged로 바뀌었어요. 두 결과를 while로 한 문장에 묶었어요."
+      },
+      {
+       "q": "지문: The newly installed ventilation system requires little maintenance.\n선택지: Little upkeep is needed for the recently fitted air circulation equipment.",
+       "opts": [
+        "같은 뜻",
+        "다른 뜻"
+       ],
+       "a": 0,
+       "e": "ventilation system과 air circulation equipment, maintenance와 upkeep이 연결돼요. 관리가 거의 필요 없다는 정도도 유지됐어요."
+      },
+      {
+       "q": "지문: The fund paid for new desks and chairs.\n선택지: The fund covered the cost of new furniture.",
+       "opts": [
+        "같은 뜻",
+        "다른 뜻"
+       ],
+       "a": 0,
+       "e": "paid for와 covered the cost of가 연결돼요. desks and chairs를 상위어인 furniture로 묶어 새 가구 구입 비용을 기금이 부담했다는 내용을 요약했어요."
+      },
+      {
+       "q": "지문: The new logo is not unlike the old one.\n선택지: The new logo is identical to the old one.",
+       "opts": [
+        "같은 뜻",
+        "다른 뜻"
+       ],
+       "a": 1,
+       "e": "not unlike는 비슷하다는 뜻이에요. identical to는 완전히 같다는 뜻이므로 지문보다 의미가 강해졌어요."
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "x": "청해에서는 들은 내용을 짧은 뜻 덩어리로 기억해 두면 바꿔 쓴 선택지를 연결하기 좋아요. 아래는 Part 3 스타일 대화를 글로 연습하는 활동이에요. 실제 청해 선택지는 시험지에 인쇄되지 않고 소리로만 제시돼요."
+    },
+    {
+     "t": "traps",
+     "title": "청해 연결 연습 · 행사 장소 결정",
+     "lead": "상황: 두 동료가 공개 강연 장소를 논의해요.",
+     "lines": [
+      "W: Have you chosen a venue for the public lecture?",
+      "M: Yes. I booked the civic center instead of the hotel.",
+      "W: Was that because the hotel’s main hall was unavailable?",
+      "M: No, both places had rooms available on our date.",
+      "W: Then was the civic center less expensive?",
+      "M: Actually, it costs a little more. But the hotel entrance has several steps and no ramp. Everyone can get into the civic center without using stairs.",
+      "W: That matters. Several guests use wheelchairs.",
+      "M: Exactly. I wanted a venue that all our guests could enter."
+     ],
+     "q": "Why did the man choose the civic center?",
+     "opts": [
+      "It offered a lower rental rate.",
+      "It could accommodate a larger audience.",
+      "It was the only venue available on the scheduled date.",
+      "It provided step-free access for every attendee."
+     ],
+     "a": 3,
+     "why": [
+      {
+       "k": "사실과 반대 · 비용",
+       "x": "less expensive를 lower rental rate로 바꿀 수는 있어요. 하지만 남자는 시민회관이 costs a little more라고 답했어요. 더 저렴해서 고른 게 아니에요."
+      },
+      {
+       "k": "언급 없음",
+       "x": "all our guests could enter는 모든 손님이 계단 없이 입장할 수 있다는 뜻이에요. 이를 larger audience라는 수용 인원 비교로 바꿀 근거는 없어요."
+      },
+      {
+       "k": "사실과 반대 · 장소 수",
+       "x": "on our date와 on the scheduled date는 연결돼요. 하지만 both places had rooms available이므로 only venue와 맞지 않아요."
+      },
+      {
+       "k": "정답 · 표현 압축",
+       "x": "without using stairs가 step-free access로 압축됐어요. Everyone과 all our guests는 every attendee로 바뀌었어요. 모든 참석자가 계단 없이 들어갈 수 있다는 선택 이유가 그대로예요."
+      }
+     ],
+     "e": "이 대화에서는 ‘모든 손님 / 계단 없이 입장’이라는 뜻 덩어리를 남기면 돼요. 선택지의 access처럼 지문에 없던 단어도 같은 내용을 나타낼 수 있어요."
+    },
+    {
+     "t": "tip",
+     "title": "채점 후, 근거와 정답을 한 쌍으로",
+     "items": [
+      "정답 선택지와 그 근거 문장을 나란히 적어요. 두 문장을 합친 정답이면 근거도 둘 다 적어요.",
+      "바뀐 표현끼리 선을 연결하고 ‘유의 표현’, ‘품사 변화’, ‘주어 변화’, ‘포괄’, ‘부정 풀기’, ‘문장 합치기’ 중 이름을 붙여요. 한 문장에 여러 방식이 겹쳐도 괜찮아요.",
+      "수량·시점·가능성·조건은 따로 표시해요. 표현이 달라진 부분과 의미가 유지되어야 하는 부분을 구분해요.",
+      "다음 복습 때 정답을 가리고 근거를 직접 한 문장으로 바꿔 써요. 새 정보를 보태지 않았는지 원문과 대조해요."
+     ]
+    }
+   ],
+   "check": [],
+   "practice": [
+    {
+     "label": "제1회 독해 연습",
+     "href": "test.html?t=t1&mode=practice&sec=R"
+    },
+    {
+     "label": "제3회 독해 연습",
+     "href": "test.html?t=t3&mode=practice&sec=R"
+    },
+    {
+     "label": "제2회 청해 연습",
+     "href": "test.html?t=t2&mode=practice&sec=L"
+    },
+    {
+     "label": "맞춤 모의고사: 약점 유형 풀기",
+     "href": "../practice/",
+     "note": "독해·청해 세부 유형에서 근거와 정답의 바꿔 쓴 표현을 짝지어 봐요."
+    }
+   ],
+   "sources": [
+    {
+     "title": "[텝스19 강의 공개] 텝스 독해 대비 \"패러프레이징\" 훈련",
+     "site": "YouTube · 텝스의 모든 것, 텝스19",
+     "url": "https://www.youtube.com/watch?v=Ta8sKule-tg"
+    },
+    {
+     "title": "텝스 청해 필수 패러프레이징 방법 완벽 총정리",
+     "site": "YouTube · 시원스쿨랩",
+     "url": "https://www.youtube.com/watch?v=lmoiQOzc2hc"
     }
    ]
   },
