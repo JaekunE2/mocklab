@@ -231,15 +231,30 @@
   C.__jlpt = 1;
   const esc = C.esc;
 
-  /* ---------- 표시 규칙: [[밑줄]] · {{번호}} ---------- */
+  /* ---------- 표시 규칙: [[밑줄]] · {{번호}} · {漢字|かんじ} 후리가나 ----------
+     [furigana] {한자|히라가나} → <ruby>. 한자·히라가나만 받으므로(꺾쇠·따옴표·& 불가) 이스케이프한 HTML에 덧씌워도 안전.
+     JLPT 문제지에서만 그린다(EJU·맞춤 일본어 문제지는 그대로). 근거: tmp/jlpt_real/FURIGANA_N2.md */
+  const RUBY = /\{([㐀-鿿豈-﫿々〆ヶ]{1,12})\|([ぁ-ゖー]{1,24})\}/g;
+  const unruby = (s) => String(s == null ? "" : s).replace(RUBY, "$1");
   const mark = (html) => String(html)
+    .replace(RUBY, '<ruby class="jl-rb">$1<rp>(</rp><rt>$2</rt><rp>)</rp></ruby>')
     .replace(/\[\[(.+?)\]\]/g, '<u class="jl-u">$1</u>')
     .replace(/\{\{(\d{1,3})\}\}/g, '<span class="jl-box" aria-label="빈칸 $1">$1</span>');
   const markText = (s) => mark(esc(s || ""));
-  function decorate(root) {
-    (root || document).querySelectorAll("#app .tp-stem, #app .tp-doc, #app .tp-opt span, #app .tp-passage, #app .tp-script, #app .ex-src-text").forEach((el) => {
-      if (el.dataset.jl || !/\[\[|\{\{\d/.test(el.innerHTML)) return;
-      el.innerHTML = mark(el.innerHTML); el.dataset.jl = "1";
+  const HAS = /\[\[|\{\{\d|\{[㐀-鿿豈-﫿々〆ヶ]{1,12}\|[ぁ-ゖー]{1,24}\}/;
+  function decorate(root, jl) {
+    const sel = "#app .tp-stem, #app .tp-doc, #app .tp-opt span, #app .tp-passage, #app .tp-script, #app .ex-src-text"
+      + (jl ? ", #app .tp-dir, #app .ex-src-table td, #app .tp-exp" : "");   // [furigana] 聴解 지시문·情報検索 표·해설
+    (root || document).querySelectorAll(sel).forEach((el) => {
+      if (el.dataset.jl || !HAS.test(el.innerHTML)) return;
+      if (el.closest("[data-jl]") && el.closest("[data-jl]") !== el) return;   // 바깥 칸(.tp-exp 등)에서 이미 그림
+      el.innerHTML = mark(jl ? el.innerHTML : unruby(el.innerHTML)); el.dataset.jl = "1";
+      // [furigana] .tp-dir는 flex(라벨 b + 글) — 루비마다 flex 칸이 되지 않게 라벨 뒤 글을 한 칸으로 묶는다
+      if (el.classList.contains("tp-dir") && !el.querySelector(":scope > .jl-dirt")) {
+        const span = document.createElement("span"); span.className = "jl-dirt";
+        [...el.childNodes].filter((n) => !(n.nodeType === 1 && n.tagName === "B")).forEach((n) => span.appendChild(n));
+        el.appendChild(span);
+      }
     });
   }
 
@@ -248,7 +263,7 @@
   function starLine(it, fill) {
     const slots = [0, 1, 2, 3].map((i) => {
       const star = i === it.star;
-      const txt = fill ? `<span class="jl-fill">${esc(it.options[it.order[i]])}</span>` : SLOT;
+      const txt = fill ? `<span class="jl-fill">${markText(it.options[it.order[i]])}</span>` : SLOT;
       return `<span class="jl-blank${star ? " star" : ""}">${txt}${star ? '<b class="jl-star" aria-label="별표 자리">★</b>' : ""}</span>`;
     }).join("");
     return `${markText(it.before)}${slots}${markText(it.after)}`;
@@ -346,8 +361,9 @@
   window.addEventListener("mocklab:exam-render", (ev) => {
     const d = ev.detail || {};
     if (!d.X || d.X.lang !== "ja") return;   // 일본어 문제지(JLPT·EJU·맞춤)만 — 표시 규칙이 없는 글은 그대로
-    document.documentElement.classList.toggle("ex-jlpt", /^jlpt/.test(d.X.exam || "") || (d.X.sections || []).some((s) => (s.parts || []).some((p) => (p.items || []).concat(...(p.sets || []).map((x) => x.items || [])).some((it) => /^jlpt/.test(it.src || "")))));   // 좁은 화면 탭·자료 표 보정(jlpt.css)
-    decorate(d.app || document);
+    const jl = /^jlpt/.test(d.X.exam || "") || (d.X.sections || []).some((s) => (s.parts || []).some((p) => (p.items || []).concat(...(p.sets || []).map((x) => x.items || [])).some((it) => /^jlpt/.test(it.src || ""))));
+    document.documentElement.classList.toggle("ex-jlpt", jl);   // 좁은 화면 탭·자료 표 보정(jlpt.css)
+    decorate(d.app || document, jl);
     if (d.view === "result") resultPanel(d.res, d.X);
   });
 
@@ -372,5 +388,5 @@
   });
   /* [/review-tools] */
 
-  C.jlpt = { judge, mark, starLine, adjOf };   // judge: 점검(합격 경계)용
+  C.jlpt = { judge, mark, unruby, starLine, adjOf };   // judge: 점검(합격 경계)용
 })();

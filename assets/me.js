@@ -116,14 +116,14 @@
     const it = i.it;
     if (!it) return "";
     /* [jlpt-me] JLPT: ★ 배열은 앞뒤 글, 듣기는 질문(q), [[밑줄]]·{{번호}} 표시 규칙은 벗김 */
-    const unmark = (s) => String(s || "").replace(/\[\[(.+?)\]\]/g, "$1").replace(/\{\{(\d+)\}\}/g, "（$1）");
+    const unmark = (s) => String(s || "").replace(/\{([㐀-鿿豈-﫿々〆ヶ]{1,12})\|[ぁ-ゖー]{1,24}\}/g, "$1").replace(/\[\[(.+?)\]\]/g, "$1").replace(/\{\{(\d+)\}\}/g, "（$1）");   // [furigana] {漢字|かんじ}도 벗김
     if (it.type === "star") return clip(unmark(it.before + " ＿ ＿ ★ ＿ " + it.after), 90);
     if (it.q && !it.print) return clip(it.q, 90);
-    if (it.stem && /\[\[|\{\{/.test(it.stem)) return clip(unmark(it.stem), 90);
+    if (it.stem && /\[\[|\{/.test(it.stem)) return clip(unmark(it.stem), 90);
     /* [/jlpt-me] */
     if (it.print || it.body || it.themes) return clip(it.print || it.question || it.body || "", 90);   // [eju] 聴読解(인쇄된 질문)·数学 본문
     if (i.sec === "L") return clip(it.question || (it.prompt && it.prompt[0] && it.prompt[0].text) || "청해 문항", 90);
-    return clip(it.question || it.stem || (it.dialogue && it.dialogue.map((l) => l.text).join(" / ")) || it.passage || it.lead || it.instruction || (it.segments && it.segments.map((s) => (typeof s === "string" ? s : s.text)).join(" ")) || "", 90);
+    return clip(unmark(it.question || it.stem || (it.dialogue && it.dialogue.map((l) => l.text).join(" / ")) || it.passage || it.lead || it.instruction || (it.segments && it.segments.map((s) => (typeof s === "string" ? s : s.text)).join(" ")) || ""), 90);   // [furigana] unmark
   }
 
   /* ---------- 그리기 ---------- */

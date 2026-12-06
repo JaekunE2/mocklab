@@ -1,5 +1,9 @@
 /* JLPT 플러그인 스타일 — jlpt.js와 짝(eju.css의 일본어 조판 위에). 색은 사이트 토큰(--lab-*)만 써서 라이트/다크 모두 따라간다. */
 .jl-u{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}
+/* [furigana] 후리가나 {漢字|かんじ} → ruby.jl-rb — 시험지처럼 작게, 선택·복사·사전 팝업에는 끼지 않게 */
+ruby.jl-rb{ruby-position:over;ruby-align:center}
+ruby.jl-rb rt{font-size:.5em;line-height:1;font-weight:400;letter-spacing:0;color:inherit;opacity:.85;-webkit-user-select:none;user-select:none}
+ruby.jl-rb rp{display:none}
 .jl-box{display:inline-block;min-width:2.2em;margin:0 .2em;padding:0 .35em;border:1.5px solid var(--lab-ink);font:600 .85em/1.5 var(--lab-sans);text-align:center;vertical-align:baseline}
 /* ★ 文の組み立て */
 .jl-sline{flex:1;min-width:0;line-height:2.3;overflow-wrap:anywhere}
