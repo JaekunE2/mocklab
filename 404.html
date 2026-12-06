@@ -45,7 +45,7 @@
 <header class="lab-nav" data-subject="">
   <div class="lab-nav-in">
     <button class="lab-back" type="button" aria-label="뒤로" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-    <a class="lab-brand" href="/mocklab/index.html" aria-label="모의고사랩 홈"><span class="lab-brand-mark" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i></span><span class="lab-brand-t">모의고사랩</span></a>
+    <a class="lab-brand" href="/mocklab/index.html" aria-label="모의고사랩 홈"><span class="lab-brand-mark" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i></span><span class="lab-brand-t">모의고사랩</span></a><a class="lab-badge" href="/mocklab/about.html#beta" title="오픈 베타 — 기능과 문항을 계속 고치고 있어요">Open Beta</a>
     <!-- [ia-nav] 과목 전환(시트) · 주요 메뉴 3개 · 검색 — tools/subjects.py + assets/nav.js (docs/IA.md) -->
     <a class="lab-subj" href="/mocklab/subjects.html" data-subj-open aria-haspopup="dialog" title="과목 바꾸기"><i class="lab-dot c-none" aria-hidden="true"></i><span class="lab-subj-n">과목</span><svg class="lab-subj-c" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 6.5 8 10l3.5-3.5"/></svg></a>
     <nav class="lab-links" aria-label="주요 메뉴">
@@ -99,6 +99,7 @@
   </div>
 </footer>
 <script src="/mocklab/assets/account.js" data-root="/mocklab/" defer></script>
+<script src="/mocklab/assets/feedback.js" data-api="https://mocklab.pages.dev/api/feedback" defer></script>
 <nav class="lab-tabbar" aria-label="빠른 이동"><a href="/mocklab/index.html" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5 12 5l8 6.5V19a1 1 0 0 1-1 1h-4.5v-5h-5v5H5a1 1 0 0 1-1-1z"/></svg><span>홈</span></a><a href="/mocklab/exams.html" data-tab="exams"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2"/><circle cx="9.5" cy="9" r="1.6"/><circle cx="14.5" cy="9" r="1.6"/><circle cx="9.5" cy="14.5" r="1.6"/><path d="M13 14.5h3"/></svg><span>시험</span></a><a href="/mocklab/teps/learn.html" data-tab="learn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5C6.5 4.3 9.3 4.4 12 6c2.7-1.6 5.5-1.7 8-.5V19c-2.5-1.2-5.3-1.1-8 .5-2.7-1.6-5.5-1.7-8-.5z"/><path d="M12 6v13.5"/></svg><span>학습</span></a><a href="/mocklab/search.html" data-tab="search" data-search-open><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m15.5 15.5 4.5 4.5"/></svg><span>검색</span></a><a href="/mocklab/me.html" data-tab="me"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/></svg><span>내 학습</span></a></nav>
 
 </body>

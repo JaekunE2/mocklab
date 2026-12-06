@@ -45,7 +45,7 @@
 <header class="lab-nav" data-subject="">
   <div class="lab-nav-in">
     <button class="lab-back" type="button" aria-label="뒤로" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-    <a class="lab-brand" href="../index.html" aria-label="모의고사랩 홈"><span class="lab-brand-mark" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i></span><span class="lab-brand-t">모의고사랩</span></a>
+    <a class="lab-brand" href="../index.html" aria-label="모의고사랩 홈"><span class="lab-brand-mark" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i></span><span class="lab-brand-t">모의고사랩</span></a><a class="lab-badge" href="../about.html#beta" title="오픈 베타 — 기능과 문항을 계속 고치고 있어요">Open Beta</a>
     <!-- [ia-nav] 과목 전환(시트) · 주요 메뉴 3개 · 검색 — tools/subjects.py + assets/nav.js (docs/IA.md) -->
     <a class="lab-subj" href="../subjects.html" data-subj-open aria-haspopup="dialog" title="과목 바꾸기"><i class="lab-dot c-none" aria-hidden="true"></i><span class="lab-subj-n">과목</span><svg class="lab-subj-c" viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 6.5 8 10l3.5-3.5"/></svg></a>
     <nav class="lab-links" aria-label="주요 메뉴">
@@ -95,6 +95,7 @@
   </div>
 </footer>
 <script src="../assets/account.js" data-root="../" defer></script>
+<script src="../assets/feedback.js" data-api="https://mocklab.pages.dev/api/feedback" defer></script>
 
 
 <script src="../assets/result-extras.js"></script><!-- 결과 화면: 영역별 분석·결과 카드 -->

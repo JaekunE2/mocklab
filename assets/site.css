@@ -200,3 +200,10 @@ details.lab-fold:not([open]) > .lab-fold-b{display:none}
 .lab-cp .lab-cp-mobile{display:none}
 @media (max-width:760px){.lab-cp .lab-cp-pc{display:none}.lab-cp .lab-cp-mobile{display:inline-block}}
 .lab-cp-note{font-size:.72rem;color:var(--lab-muted,#666);margin:6px 0 0;line-height:1.4}
+
+/* [open-beta] 머리줄 오픈 베타 배지 (config "site_badge") */
+.lab-badge{flex:none;white-space:nowrap;display:inline-block;margin-left:-2px;padding:3px 8px;border-radius:999px;background:var(--lab-omr,#B0435A);color:#fff;font:700 10.5px/1.1 var(--lab-sans,system-ui,sans-serif);letter-spacing:.04em;text-decoration:none;vertical-align:middle}
+.lab-badge:hover{filter:brightness(1.08)}
+.lab-badge:focus-visible{outline:2px solid var(--lab-accent,#1F3A68);outline-offset:2px}
+@media (max-width:760px){.lab-badge{padding:2px 6px;font-size:9.5px}}
+@media print{.lab-badge{display:none}}
