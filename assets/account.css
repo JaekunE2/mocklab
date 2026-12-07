@@ -44,7 +44,9 @@ html.acct-sheet-open{overflow:hidden}
 .acct-why b{color:var(--lab-ink)}
 .acct-reason{margin:0 0 6px;padding:10px 12px;border-radius:var(--lab-r);background:var(--lab-accent-soft);color:var(--lab-accent);font-size:14px}
 .acct-providers{display:flex;flex-direction:column;gap:10px;align-items:stretch}
-.acct-google{min-height:44px;display:flex;justify-content:center}
+.acct-google{min-height:44px;display:flex;justify-content:center;width:100%;max-width:320px;margin:0 auto;color-scheme:light}
+/* Google 단추는 밝은 색 체계의 iframe: 페이지가 어두운 색 체계면 브라우저가 iframe 바탕을 흰색으로 칠한다 → 단추 칸만 light로 맞춰 투명하게 */
+.acct-google iframe{color-scheme:light;background:transparent!important}
 .acct-loading,.acct-off{font-size:13px;color:var(--lab-muted);margin:0;text-align:center}
 /* 카카오 로그인 단추 — 카카오 디자인 가이드: 바탕 #FEE500, 심볼 #000000, 글자 rgba(0,0,0,.85), 모서리 12px, '카카오 로그인' */
 .acct-kakao{position:relative;display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;width:100%;max-width:320px;margin:0 auto;box-sizing:border-box;

@@ -270,8 +270,8 @@
       await loadGIS();
       window.google.accounts.id.initialize({ client_id: clientId, callback: onGoogle, ux_mode: "popup", auto_select: false, itp_support: true, use_fedcm_for_prompt: true });
       box.innerHTML = "";
-      const dark = matchMedia("(prefers-color-scheme: dark)").matches;
-      window.google.accounts.id.renderButton(box, { type: "standard", theme: dark ? "filled_black" : "outline", size: "large", text: "continue_with", shape: "pill", locale: "ko", width: Math.min(320, box.clientWidth || 300) });
+      const th = document.documentElement.dataset.theme, dark = th ? th === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;   // 사이트 테마 선택을 따른다
+      window.google.accounts.id.renderButton(box, { type: "standard", theme: dark ? "filled_black" : "outline", size: "large", text: "continue_with", shape: "pill", locale: "ko", width: Math.min(320, Math.max(200, box.clientWidth || 300)) });
     } catch (e) { box.innerHTML = `<p class="acct-off">${esc(e.message)}</p>`; }
   }
   async function onGoogle(resp) {
