@@ -58,7 +58,9 @@
             <label class="ag-opt"><span>유형</span><select id="ago-type"><option value="">자동</option>${Object.entries(TYPES).map(([k, v]) => `<option value="${k}">${v}</option>`).join("")}</select></label>
             <label class="ag-opt"><span>난이도</span><select id="ago-diff"><option value="">자동</option><option>쉬움</option><option>보통</option><option>어려움</option></select></label>
             <label class="ag-opt"><span>시간</span><select id="ago-min"><option value="">자동</option><option value="0">제한 없음</option><option value="10">10분</option><option value="20">20분</option><option value="30">30분</option><option value="60">60분</option></select></label>
+            <label class="ag-opt"><span>과목</span><select id="ago-subject"><option value="">자동</option></select></label>
           </div>
+          <p class="ag-fine ago-exm" id="ago-subj-note" hidden></p>
           <div class="ag-box"><div class="ag-atts" id="ago-atts" aria-label="첨부한 자료"></div>
             <label class="lab-sr" for="ago-input">요청</label>
             <textarea id="ago-input" rows="2" maxlength="4000" placeholder="예: 첨부한 한국사 노트로 10문항, 5지선다, 보통 난이도로 만들어 줘"></textarea>
@@ -73,6 +75,16 @@
         </form>
       </section>`;
     const log = $("#ago-log"), input = $("#ago-input"), file = $("#ago-file");
+    // 과목 목록은 모두의 모의고사와 같은 서버 목록. 토익처럼 안내가 있는 과목은 고르는 즉시 보여 준다
+    let SUBJ = [];
+    api("community/subjects").then((d) => {
+      SUBJ = d.subjects || [];
+      $("#ago-subject").insertAdjacentHTML("beforeend", SUBJ.map((x) => `<option value="${esc(x.id)}">${esc(x.label)}</option>`).join(""));
+    }).catch(() => {});
+    $("#ago-subject").addEventListener("change", () => {
+      const x = SUBJ.find((y) => y.id === $("#ago-subject").value), n = $("#ago-subj-note");
+      n.hidden = !(x && x.note); n.textContent = x && x.note ? x.note : "";
+    });
     const side = $("#ago-side"), scrim = $(".ag-scrim", root);
     const sideOpen = (on) => { root.classList.toggle("side-open", on); scrim.hidden = !on; if (on) { const n = $(".ag-new", side); if (n) n.focus(); } };
     const scroll = () => { log.scrollTop = log.scrollHeight; };
@@ -119,6 +131,7 @@
       if ($("#ago-type").value) o.types = [$("#ago-type").value];
       if ($("#ago-diff").value) o.difficulty = $("#ago-diff").value;
       if ($("#ago-min").value !== "") o.minutes = +$("#ago-min").value;
+      if ($("#ago-subject").value) o.subject = $("#ago-subject").value;
       return o;
     }
 

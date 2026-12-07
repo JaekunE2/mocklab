@@ -18,6 +18,14 @@
   const CAT = { lang: "어학", history: "한국사", cert: "자격증", etc: "기타" };
   const DIFF = { 1: "쉬움", 2: "보통", 3: "어려움" };
   const VIS = { public: "공개", unlisted: "링크 공개", private: "비공개" };
+  /* 과목 목록은 서버(community/subjects)가 준다 — 올리기·게시 폼·Agent 창·목록 거르기가 같은 목록을 쓴다 */
+  let SUBJ = [];
+  let SUBJC = null;   // 필요한 화면(허브·올리기·게시 폼)에서만 부른다 — 서버 없는 정적 배포·다른 쪽 페이지에서 쓸데없는 요청이 없게
+  const loadSubjects = () => SUBJC || (SUBJC = Promise.resolve().then(() => A.api("community/subjects")).then((d) => { SUBJ = d.subjects || []; }).catch(() => {}));
+  const subjectOptions = (val, all) => (all ? `<option value="">모든 과목</option>` : `<option value="">(고르지 않음)</option>`) +
+    SUBJ.map((x) => `<option value="${esc(x.id)}"${val && (val === x.id || val === x.label) ? " selected" : ""}>${esc(x.label)}</option>`).join("");
+  const subjectNote = (id) => { const x = SUBJ.find((y) => y.id === id || y.label === id); return x && x.note ? x.note : ""; };
+  const subjectCategory = (id) => { const x = SUBJ.find((y) => y.id === id || y.label === id); return x ? x.category : ""; };
   const day = (t) => (t ? new Date(t * 1000).toLocaleDateString("ko-KR", { year: "numeric", month: "short", day: "numeric" }) : "");
   const ago = (t) => { const s = Date.now() / 1000 - t; return s < 60 ? "방금" : s < 3600 ? Math.floor(s / 60) + "분 전" : s < 86400 ? Math.floor(s / 3600) + "시간 전" : day(t); };
   const av = (o, cls) => `<span class="cm-av${cls ? " " + cls : ""}" style="--av:${A.color(o.color)}" aria-hidden="true">${esc((o.initial || o.nickname || "?").slice(0, 1))}</span>`;
@@ -59,7 +67,7 @@
     const nick = (e.creator && e.creator.nickname) || "알 수 없음";
     const tags = (e.tags || []).slice(0, 3).map((x) => `<span>#${esc(x)}</span>`).join("");
     return `<a class="lb-card is-community" href="${examUrl(e.id)}" data-src="community" data-id="${esc(e.id)}">
-      <div class="lb-chips"><span class="lb-chip c">모의고사</span><span class="lb-chip">${esc(CAT[e.category] || "기타")}</span><span class="lb-chip lv${+e.difficulty || 2}">${esc(DIFF[e.difficulty] || "보통")}</span>${e.visibility === "unlisted" ? `<span class="lb-chip gray">링크 공개</span>` : ""}</div>
+      <div class="lb-chips"><span class="lb-chip c">모의고사</span><span class="lb-chip">${esc(CAT[e.category] || "기타")}</span>${e.subject ? `<span class="lb-chip">${esc(e.subject)}</span>` : ""}<span class="lb-chip lv${+e.difficulty || 2}">${esc(DIFF[e.difficulty] || "보통")}</span>${e.visibility === "unlisted" ? `<span class="lb-chip gray">링크 공개</span>` : ""}</div>
       <h3>${esc(e.title)}</h3>
       ${e.description ? `<p class="lb-desc">${esc(e.description)}</p>` : `<p class="lb-desc lb-desc-none">소개가 아직 없어요.</p>`}
       <div class="lb-meta"><span><b>${+e.item_count || 0}</b>문항</span>${e.minutes ? `<span><b>${e.minutes}</b>분</span>` : "<span>시간 제한 없음</span>"}${tags}</div>
@@ -68,7 +76,8 @@
   }
   async function hub() {
     const st = { tab: ["exam", "lecture", "mine"].includes(qs.get("tab")) ? qs.get("tab") : "exam", q: qs.get("q") || "", cat: qs.get("cat") || qs.get("category") || "",
-      sort: ["popular", "new", "top"].includes(qs.get("sort")) ? qs.get("sort") : "popular", tag: qs.get("tag") || "", page: 1 };
+      sort: ["popular", "new", "top"].includes(qs.get("sort")) ? qs.get("sort") : "popular", tag: qs.get("tag") || "", subject: qs.get("subject") || "", page: 1 };
+    await loadSubjects();
     app.innerHTML = `<div class="cm-hub-head"><div><div class="cm-eyebrow">이용자가 만든 모의고사·강의</div><h1 class="cm-h1">모두의 모의고사</h1>
         <p class="cm-lede">이용자가 포인트로 직접 만들어 공개한 <b>나만의 모의고사</b>와 <b>강의</b>를 모았어요. 운영자가 만든 <a href="${ROOT}exams.html">공식 모의고사</a>와는 따로 보여요.
         내가 만든 것을 다른 사람이 끝까지 풀거나 좋아요를 누르면 포인트가 쌓여요.</p></div>
@@ -76,6 +85,7 @@
       <div class="cm-tabs" role="tablist" aria-label="보기">${[["exam", "모의고사"], ["lecture", "강의"], ["mine", "내 것"]].map(([k, v]) => `<button type="button" role="tab" data-tab="${k}" aria-selected="${st.tab === k}">${v}</button>`).join("")}</div>
       <form class="cm-hub-tools" id="cm-hub-f" role="search"><input type="search" name="q" value="${esc(st.q)}" placeholder="제목·태그·만든 사람" aria-label="검색" enterkeyhint="search">
         <select name="cat" aria-label="분류"><option value="">모든 분류</option>${Object.entries(CAT).map(([k, v]) => `<option value="${k}"${st.cat === k ? " selected" : ""}>${v}</option>`).join("")}</select>
+        <select name="subject" aria-label="과목">${subjectOptions(st.subject, true)}</select>
         <select name="sort" aria-label="정렬"><option value="popular">인기</option><option value="new">최신</option><option value="top">평점</option></select></form>
       <div class="cm-hub-tags" id="cm-hub-tags"></div>
       <div class="lb-grid" id="cm-hub-grid" aria-live="polite"></div><div id="cm-hub-more"></div>
@@ -86,11 +96,11 @@
     const sync = () => {
       $$("[data-tab]").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.tab === st.tab)));
       f.hidden = st.tab === "mine"; $("#cm-hub-tags").hidden = st.tab === "mine";
-      $('option[value="top"]', f).hidden = st.tab === "lecture";
+      $('option[value="top"]', f).hidden = st.tab === "lecture"; f.subject.hidden = st.tab === "lecture";
       if (st.tab === "lecture" && st.sort === "top") { st.sort = "popular"; f.sort.value = "popular"; }
       const p = new URLSearchParams();
       if (st.tab !== "exam") p.set("tab", st.tab);
-      for (const k of ["q", "cat", "tag"]) if (st[k]) p.set(k, st[k]);
+      for (const k of ["q", "cat", "tag", "subject"]) if (st[k]) p.set(k, st[k]);
       if (st.sort !== "popular") p.set("sort", st.sort);
       history.replaceState(null, "", location.pathname + (p.toString() ? "?" + p : ""));
     };
@@ -100,13 +110,13 @@
       if (!append) { st.page = 1; grid.innerHTML = `<p class="cm-hint">불러오는 중…</p>`; more.innerHTML = ""; }
       if (st.tab === "mine") return mine(my);
       const p = new URLSearchParams({ sort: st.sort, page: String(st.page), limit: "24" });
-      if (st.q) p.set("q", st.q); if (st.cat) p.set("category", st.cat); if (st.tag) p.set("tag", st.tag);
+      if (st.q) p.set("q", st.q); if (st.cat) p.set("category", st.cat); if (st.tag) p.set("tag", st.tag); if (st.subject) p.set("subject", st.subject);
       try {
         const d = await api((st.tab === "lecture" ? "community/lectures?" : "community/exams?") + p);
         if (my !== seq) return;
         const html = (d.exams || []).map(st.tab === "lecture" ? lectureCard : examCard).join("");
-        if (append) grid.insertAdjacentHTML("beforeend", html); else grid.innerHTML = html || `<div class="cm-empty-big"><b>${st.q || st.cat || st.tag ? "맞는 것이 없어요." : st.tab === "lecture" ? "아직 공개된 강의가 없어요." : "아직 공개된 모의고사가 없어요."}</b>
-          <span>${st.q || st.cat || st.tag ? "검색어나 분류를 바꿔 보세요. " : ""}포인트로 직접 만들어 첫 번째로 공개해 보세요.</span><a class="cm-btn primary sm" href="${ROOT}agent.html${st.tab === "lecture" ? "#lecture" : ""}">${st.tab === "lecture" ? "강의 만들기" : "모의고사 만들기"}</a></div>`;
+        if (append) grid.insertAdjacentHTML("beforeend", html); else grid.innerHTML = html || `<div class="cm-empty-big"><b>${st.q || st.cat || st.tag || st.subject ? "맞는 것이 없어요." : st.tab === "lecture" ? "아직 공개된 강의가 없어요." : "아직 공개된 모의고사가 없어요."}</b>
+          <span>${st.q || st.cat || st.tag || st.subject ? "검색어나 분류를 바꿔 보세요. " : ""}포인트로 직접 만들어 첫 번째로 공개해 보세요.</span><a class="cm-btn primary sm" href="${ROOT}agent.html${st.tab === "lecture" ? "#lecture" : ""}">${st.tab === "lecture" ? "강의 만들기" : "모의고사 만들기"}</a></div>`;
         more.innerHTML = d.more ? `<button type="button" class="cm-btn" data-hub-more>더 보기</button>` : "";
         if (!append) $("#cm-hub-tags").innerHTML = (d.tags || []).slice(0, 14).map((x) => `<button type="button" class="lb-tag" data-tag="${esc(x.tag)}" aria-pressed="${st.tag === x.tag}">#${esc(x.tag)}<small>${x.n}</small></button>`).join("");
       } catch (e) { if (my === seq) grid.innerHTML = `<p class="cm-err">${esc(e.message)}</p>`; }
@@ -174,7 +184,7 @@
           <div class="cm-panel"><h3>순위표 <small class="cm-hint">최고 정답률 · 닉네임만</small></h3><div id="cm-board"><p class="cm-hint">불러오는 중…</p></div></div>
         </aside>
       </div>`;
-    if (draft && d.mine) publishForm(d);
+    if (draft && d.mine) { await loadSubjects(); publishForm(d); }
     if (d.mine && !draft) ownerTools(d);
     board(id); comments(id);
     const like = $("#cm-like");
@@ -305,7 +315,9 @@
         <label class="cm-field"><span>소개 <small>(무엇을 다루는지, 누구에게 맞는지)</small></span><textarea class="prose" name="description" maxlength="1000">${esc(d.description || "")}</textarea></label>
         <div class="cm-two"><label class="cm-field"><span>분류</span><select name="category">${Object.entries(CAT).map(([k, v]) => `<option value="${k}"${d.category === k ? " selected" : ""}>${v}</option>`).join("")}</select></label>
           <label class="cm-field"><span>${lec ? "수준" : "난이도"}</span><select name="difficulty">${[1, 2, 3].map((n) => `<option value="${n}"${d.difficulty === n ? " selected" : ""}>${lec ? ["", "기초", "중급", "심화"][n] : DIFF[n]}</option>`).join("")}</select></label></div>
+        ${lec ? "" : `<label class="cm-field"><span>과목 <small>(목록에서 과목별로 찾을 수 있어요)</small></span><select name="subject">${subjectOptions(d.subject)}</select></label><div class="cm-note warn" id="cm-pub-subj" hidden></div>`}
         <label class="cm-field"><span>태그 <small>(쉼표로, 8개까지)</small></span><input name="tags" maxlength="120" value="${esc(d.tags.join(", "))}" placeholder="예: 한국사, 조선후기, 근현대사"></label>
+        <p class="cm-hint" style="margin:0">제목·소개·태그에는 전화번호·이메일 같은 개인정보나 욕설을 쓸 수 없어요.</p>
         <div class="cm-radio" role="radiogroup" aria-label="공개 범위">
           <label><input type="radio" name="visibility" value="public" checked><div><b>공개 (기본)</b><span>모두의 모의고사 목록·검색에 나와요.</span></div></label>
           <label><input type="radio" name="visibility" value="unlisted"><div><b>링크 공개</b><span>목록에는 안 나오고 주소를 아는 사람만 ${lec ? "봐요" : "풀어요"}.</span></div></label>
@@ -316,19 +328,25 @@
         <div class="cm-errors" id="cm-pub-err" hidden></div>
         <div class="cm-row"><button class="cm-btn primary" type="submit">게시하기</button>${lec ? "" : `<a class="cm-btn" href="${runUrl(d.id)}">먼저 풀어 보기</a>`}</div>
       </form></div>`;
+    const pf = $("#cm-pub-f");
+    if (pf.subject) {
+      const sj = () => { const n = subjectNote(pf.subject.value); const box = $("#cm-pub-subj"); box.hidden = !n; box.textContent = n; const c = subjectCategory(pf.subject.value); if (c) pf.category.value = c; };
+      pf.subject.addEventListener("change", sj); if (pf.subject.value) sj();
+    }
     $("#cm-pub-f").addEventListener("submit", async (ev) => {
       ev.preventDefault();
       const f = ev.target, err = $("#cm-pub-err");
       err.hidden = true;
       try {
-        const r = await api(`community/exams/${d.id}/publish`, { json: { title: f.title.value, description: f.description.value, category: f.category.value, difficulty: +f.difficulty.value,
+        const r = await api(`community/exams/${d.id}/publish`, { json: { title: f.title.value, description: f.description.value, category: f.category.value, difficulty: +f.difficulty.value, subject: f.subject ? f.subject.value : undefined,
           tags: f.tags.value, visibility: f.visibility.value, own_writing: !!(f.own_writing && f.own_writing.checked), attest: f.attest.checked } });
         toast(r.visibility === "private" ? "비공개로 게시했어요." : "모두의 모의고사에 게시했어요!");
         setTimeout(() => location.reload(), 400);
       } catch (e) {
         err.hidden = false;
         const rep = e.data && e.data.report;
-        err.innerHTML = esc(e.message) + (rep ? overlapHTML(rep, "검사 결과") : "");
+        const list = e.data && e.data.errors;
+        err.innerHTML = esc(e.message) + (list ? `<ul>${list.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "") + (rep ? overlapHTML(rep, "검사 결과") : "");
       }
     });
   }
@@ -363,53 +381,184 @@
       { n: 2, tag: "자료 해석", type: "source-based", question: "자료의 밑줄 친 '이 기구'로 옳은 것은?", source: { kind: "text", text: "이 기구는 국경 지대의 군사 문제를 협의하기 위해 설치되었으나, 이후 국정 전반을 총괄하는 최고 기구가 되었다.", credit: "출제자 작성" },
         options: ["비변사", "의정부", "승정원", "홍문관", "사헌부"], a: 0, e: "비변사는 처음 국방 문제를 다루는 임시 기구였으나 임진왜란 뒤 최고 기구가 되었다." },
     ] }] }] };
+  /* ---- CSV(엑셀) → 범용 시험 JSON. 첫 줄은 머리글(번호·유형·지문·문제·보기1~5·정답·해설, 선택: 묶음·공통지문). 정답은 1부터 */
+  const CSV_HEAD = ["번호", "유형", "묶음", "공통지문", "지문", "문제", "보기1", "보기2", "보기3", "보기4", "보기5", "정답", "해설"];
+  const CSV_ALIAS = { n: "번호", no: "번호", tag: "유형", type: "유형", set: "묶음", group: "묶음", doc: "공통지문", passage: "지문", question: "문제", q: "문제",
+    answer: "정답", a: "정답", ans: "정답", explanation: "해설", e: "해설", "유형(tag)": "유형", "문제번호": "번호", "공통 지문": "공통지문", "묶음지문": "공통지문" };
+  function csvRows(text) {
+    const rows = []; let row = [], cur = "", q = false;
+    text = String(text).replace(/^\uFEFF/, "").replace(/\r\n?/g, "\n");
+    for (let i = 0; i < text.length; i++) {
+      const ch = text[i];
+      if (q) { if (ch === '"') { if (text[i + 1] === '"') { cur += '"'; i++; } else q = false; } else cur += ch; }
+      else if (ch === '"' && !cur) q = true;
+      else if (ch === "," || ch === "\t") { row.push(cur); cur = ""; }
+      else if (ch === "\n" || ch === "\r") { if (ch === "\r" && text[i + 1] === "\n") i++; row.push(cur); rows.push(row); row = []; cur = ""; }
+      else cur += ch;
+    }
+    if (q) throw new Error("따옴표(\")가 닫히지 않았어요. 칸 안에 큰따옴표를 쓰려면 \"\"처럼 두 번 써 주세요.");
+    if (cur || row.length) { row.push(cur); rows.push(row); }
+    return rows.filter((r) => r.some((x) => String(x).trim()));
+  }
+  function csvToExam(text, opt) {
+    opt = opt || {};
+    const rows = csvRows(text);
+    if (rows.length < 2) throw new Error("CSV에 문항이 없어요. 첫 줄은 머리글, 둘째 줄부터 문항이에요.");
+    const head = rows[0].map((h) => { const k = String(h).trim().replace(/\s+/g, ""); return CSV_ALIAS[k.toLowerCase()] || CSV_ALIAS[k] || k; });
+    for (const need of ["문제", "정답", "해설"]) if (!head.includes(need)) throw new Error(`머리글에 '${need}' 칸이 없어요. 양식 파일의 첫 줄을 그대로 쓰세요(받은 머리글: ${rows[0].join(" | ").slice(0, 120)}).`);
+    if (!head.includes("보기1") || !head.includes("보기2")) throw new Error("머리글에 '보기1', '보기2' …칸이 필요해요.");
+    const idx = (k) => head.indexOf(k);
+    const get = (r, k) => (idx(k) < 0 ? "" : String(r[idx(k)] == null ? "" : r[idx(k)]).trim());
+    const LET = { "①": 1, "②": 2, "③": 3, "④": 4, "⑤": 5, a: 1, b: 2, c: 3, d: 4, e: 5, A: 1, B: 2, C: 3, D: 4, E: 5 };
+    const items = []; let maxOpt = 0, prevSet = null; const parts = []; let curPart = null;
+    if (rows.length - 1 > 150) throw new Error(`문항이 너무 많아요(${rows.length - 1}개). 한 번에 150문항까지 올릴 수 있어요.`);
+    rows.slice(1).forEach((r, i) => {
+      const line = i + 2;
+      const opts = ["보기1", "보기2", "보기3", "보기4", "보기5"].map((k) => get(r, k)).filter(Boolean);
+      const q = get(r, "문제"), passage = get(r, "지문");
+      if (!q && !passage) throw new Error(`${line}행: '문제' 칸이 비었어요.`);
+      if (opts.length < 2) throw new Error(`${line}행: 보기가 2개 이상 있어야 해요(지금 ${opts.length}개). 보기는 '보기1'부터 빈칸 없이 채워 주세요.`);
+      const ra = get(r, "정답"); let a = LET[ra] || parseInt(ra, 10);
+      if (!(a >= 1 && a <= opts.length)) throw new Error(`${line}행: 정답이 '${ra}'인데 1~${opts.length} 중 하나여야 해요(보기 개수 ${opts.length}개, 정답은 1부터 세요).`);
+      const ex = get(r, "해설"); if (!ex) throw new Error(`${line}행: '해설'이 비었어요. 해설은 꼭 필요해요.`);
+      const nraw = get(r, "번호"), n = nraw ? parseInt(nraw, 10) : i + 1;
+      if (!Number.isInteger(n)) throw new Error(`${line}행: 번호가 숫자가 아니에요('${nraw}').`);
+      maxOpt = Math.max(maxOpt, opts.length);
+      const it = { n, tag: get(r, "유형") || "일반", options: opts, a: a - 1, e: ex };
+      if (passage) { it.passage = passage; }
+      if (q) it.question = q;
+      const set = get(r, "묶음");
+      if (set) {
+        if (!curPart || !curPart.sets) { curPart = { label: "묶음 문항", sets: [] }; parts.push(curPart); prevSet = null; }
+        if (!prevSet || prevSet.title !== set) { prevSet = { title: set, doc: get(r, "공통지문"), items: [] }; curPart.sets.push(prevSet); }
+        else if (!prevSet.doc) prevSet.doc = get(r, "공통지문");
+        prevSet.items.push(it);
+      } else {
+        if (!curPart || !curPart.items) { curPart = { label: "문항", items: [] }; parts.push(curPart); }
+        prevSet = null; curPart.items.push(it);
+      }
+    });
+    for (const p of parts) for (const st of p.sets || []) if (!st.doc) throw new Error(`묶음 '${st.title}'에 '공통지문'이 없어요. 묶음의 첫 문항 줄에 공통지문을 적어 주세요.`);
+    const four = maxOpt <= 4;
+    const mins = Math.max(0, Math.min(300, +opt.minutes || 0));
+    return { schema: "mocklab-exam/1", title: opt.title || "내 모의고사", lang: opt.lang || "ko", letters: four ? "①②③④" : "①②③④⑤", omr_letters: four ? "1234" : "12345",
+      timing: mins ? { mode: "total", minutes: mins } : { mode: "none" }, scoring: { type: "per-item", default_pts: 1 },
+      sections: [{ id: "A", name: "문항", color: "g", parts }] };
+  }
+  const csvEsc = (v) => { v = String(v == null ? "" : v); return /[",\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+  const CSV_SAMPLE = [CSV_HEAD,
+    [1, "어휘", "", "", "", "다음 빈칸에 들어갈 가장 알맞은 것은? The manager asked the staff to ____ the report by Friday.", "submit", "submitting", "submission", "submitted", "", 1, "to 뒤에는 동사원형이 온다. 'submit'이 정답이다."],
+    [2, "독해", "", "", "공지: 도서관은 8월 한 달 동안 오후 6시에 문을 닫습니다.", "공지에 따르면 8월에 도서관은 몇 시에 닫는가?", "오후 5시", "오후 6시", "오후 7시", "오후 8시", "", 2, "공지의 '오후 6시에 문을 닫습니다'에 근거한다."],
+    [3, "독해(묶음)", "묶음1", "To: 전 직원\n제목: 주차장 공사 안내\n다음 주 월요일부터 3일간 본관 주차장을 사용할 수 없습니다. 별관 주차장을 이용해 주세요.", "", "이 글의 목적은?", "공사 일정 안내", "채용 공고", "행사 초대", "사과문", "", 1, "주차장 공사와 대체 주차장을 안내하는 글이다."],
+    [4, "독해(묶음)", "묶음1", "", "", "직원들이 이용해야 하는 곳은?", "본관 앞", "지하 2층", "별관 주차장", "정문 앞길", "", 3, "'별관 주차장을 이용해 주세요'라고 했다."]];
+  const csvSampleText = () => "﻿" + CSV_SAMPLE.map((r) => r.map(csvEsc).join(",")).join("\r\n") + "\r\n";
+  function download(name, text, type) {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([text], { type: type || "text/plain;charset=utf-8" }));
+    a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  }
+  async function readFileText(file) {
+    const buf = await file.arrayBuffer();
+    try { return new TextDecoder("utf-8", { fatal: true }).decode(buf); }
+    catch (e) { return new TextDecoder("euc-kr").decode(buf); }      // 한국어 엑셀의 기본 CSV 저장은 UTF-8이 아니라 CP949
+  }
   async function upload() {
+    await loadSubjects();
     app.innerHTML = `<div class="cm-crumb"><a href="${LIB}">모두의 모의고사</a><span aria-hidden="true">/</span><span>올리기</span></div>
       <h1 class="cm-h1">모의고사 올리기</h1>
-      <p class="cm-lede">직접 만든 모의고사를 <a href="${ROOT}exams.html">공식 모의고사</a>와 같은 형식(JSON)으로 올리면 실전 모드·연습 모드·채점·해설이 바로 돼요. 대화로 만들고 싶으면 <a href="${ROOT}agent.html">Agent 창</a>을 쓰세요.</p>
+      <p class="cm-lede">직접 만든 모의고사를 올리면 실전 모드·연습 모드·채점·해설이 바로 돼요. 엑셀로 쓴 <b>CSV</b>나 <b>JSON</b> 파일(또는 붙여 넣기)을 받아요. 대화로 만들고 싶으면 <a href="${ROOT}agent.html">Agent 창</a>을 쓰세요.</p>
       <div id="cm-up-login"></div>
+      <details class="cm-note cm-guide" open><summary><b>올리는 방법 · 지원하는 문항</b></summary>
+        <ol class="cm-steps">
+          <li><b>양식 받기</b> — 엑셀(CSV) 양식 또는 JSON 예시를 내려받아요. <span class="cm-btnrow"><button type="button" class="cm-btn sm" id="cm-dl-csv">엑셀(CSV) 양식 받기</button><button type="button" class="cm-btn sm" id="cm-dl-json">JSON 예시 받기</button></span></li>
+          <li><b>채우기</b> — 한 줄이 한 문항이에요. <code>보기1</code>~<code>보기5</code>(2개 이상), <code>정답</code>은 <b>1부터</b> 센 번호, <code>해설</code>은 꼭 적어요. 같은 지문을 여러 문항이 같이 쓰면 <code>묶음</code>(이름)과 <code>공통지문</code>을 적어요.</li>
+          <li><b>올리기</b> — 파일을 고르거나 아래에 붙여 넣고 <b>형식 검사</b>로 먼저 확인한 뒤 올려요. 엑셀에서 저장할 때는 'CSV UTF-8(쉼표로 분리)'을 권해요(예전 'CSV' 형식도 읽어요).</li>
+        </ol>
+        <p><b>올릴 수 있는 것</b>: 객관식(4·5지선다), 지문(글·표)이 있는 문항과 지문 묶음, 자료 제시형(글·표 자료, 출처 필요), 틀린 곳 찾기. 한 번에 150문항·1MB까지.<br>
+        <b>아직 안 되는 것</b>: <b>듣기(음성) 문항</b>과 <b>그림·사진 자료</b>(파일 저장이 아직 열리지 않았어요). 그래서 <b>토익(TOEIC)은 읽기(RC) 유형 — Part 5·6·7</b>만 올릴 수 있어요.<br>
+        <b>쓰면 안 되는 것</b>: 기출·교재·남의 글을 그대로 옮긴 문항, 전화번호·이메일 같은 개인정보, 욕설·광고. 직접 만든 문항만 올려 주세요.</p>
+      </details>
       <form class="cm-form" id="cm-up">
-        <label class="cm-field"><span>시험 파일 <small>(.json, 1MB까지)</small></span><input type="file" name="file" accept=".json,application/json"></label>
-        <label class="cm-field"><span>또는 JSON 붙여 넣기 <small><button type="button" class="cm-linkbtn" id="cm-example">예시 넣기</button> · 형식 설명은 문항마다 n·tag·question·options·a(0부터)·e(해설)</small></span><textarea name="json" spellcheck="false" placeholder='{"schema":"mocklab-exam/1","title":"…","sections":[…]}'></textarea></label>
+        <label class="cm-field"><span>시험 파일 <small>(.csv · .json, 1MB까지)</small></span><input type="file" name="file" accept=".csv,.json,.txt,text/csv,application/json"></label>
+        <label class="cm-field"><span>또는 붙여 넣기 <small><button type="button" class="cm-linkbtn" id="cm-example">JSON 예시 넣기</button> · 엑셀에서 표를 복사해 붙여도 돼요(첫 줄은 머리글)</small></span><textarea name="json" spellcheck="false" placeholder='번호,유형,묶음,공통지문,지문,문제,보기1,보기2,보기3,보기4,보기5,정답,해설&#10;1,어휘,,,,"문제 글",가,나,다,라,,2,"해설 글"&#10;&#10;(JSON도 돼요: {"schema":"mocklab-exam/1","title":"…","sections":[…]})'></textarea></label>
+        <div class="cm-two"><label class="cm-field"><span>제목 <small>(CSV는 필수)</small></span><input name="title" maxlength="80" placeholder="예: 토익 RC Part 5 미니 모의고사"></label>
+          <label class="cm-field"><span>제한 시간 <small>(분, CSV만 · 비우면 없음)</small></span><input name="minutes" type="number" min="0" max="300" inputmode="numeric"></label></div>
         <div class="cm-row"><button type="button" class="cm-btn" id="cm-check">형식 검사</button><span class="cm-hint" id="cm-check-r" aria-live="polite"></span></div>
-        <div class="cm-errors" id="cm-up-err" hidden></div>
+        <div class="cm-errors" id="cm-up-err" hidden role="alert"></div>
+        <div class="cm-note warn" id="cm-up-warn" hidden></div>
         <label class="cm-field"><span>소개</span><textarea class="prose" name="description" maxlength="1000" placeholder="무엇을 다루는지, 누구에게 맞는지"></textarea></label>
-        <div class="cm-two"><label class="cm-field"><span>분류</span><select name="category">${Object.entries(CAT).map(([k, v]) => `<option value="${k}">${v}</option>`).join("")}</select></label>
-          <label class="cm-field"><span>난이도</span><select name="difficulty"><option value="1">쉬움</option><option value="2" selected>보통</option><option value="3">어려움</option></select></label></div>
-        <label class="cm-field"><span>태그 <small>(쉼표로, 8개까지)</small></span><input name="tags" maxlength="120"></label>
+        <div class="cm-two"><label class="cm-field"><span>과목</span><select name="subject">${subjectOptions("")}</select></label>
+          <label class="cm-field"><span>분류</span><select name="category">${Object.entries(CAT).map(([k, v]) => `<option value="${k}">${v}</option>`).join("")}</select></label></div>
+        <div class="cm-note warn" id="cm-up-subj" hidden></div>
+        <div class="cm-two"><label class="cm-field"><span>난이도</span><select name="difficulty"><option value="1">쉬움</option><option value="2" selected>보통</option><option value="3">어려움</option></select></label>
+          <label class="cm-field"><span>태그 <small>(쉼표로, 8개까지)</small></span><input name="tags" maxlength="120"></label></div>
         <div class="cm-radio" role="radiogroup" aria-label="공개 범위">
           <label><input type="radio" name="visibility" value="public" checked><div><b>공개 (기본)</b><span>모두의 모의고사 목록·검색에 나와요.</span></div></label>
           <label><input type="radio" name="visibility" value="unlisted"><div><b>링크 공개</b><span>주소를 아는 사람만 풀어요.</span></div></label>
           <label><input type="radio" name="visibility" value="private"><div><b>비공개</b><span>나만 풀어요. 포인트 50P.</span></div></label>
         </div>
-        <label class="cm-check"><input type="checkbox" name="attest"><span>이 모의고사는 <b>내가 직접 만들었거나 올릴 권리가 있어요.</b> 기출 문제·교재·다른 사람의 글을 그대로 옮기지 않았고, 다른 이용자가 이 사이트에서 풀 수 있게 하는 데 동의해요(<a href="${ROOT}terms.html">이용약관</a> 6조). 공식 모의고사(TEPS 등) 문항과 겹치면 자동으로 막혀요.</span></label>
+        <label class="cm-check"><input type="checkbox" name="attest"><span>이 모의고사는 <b>내가 직접 만들었거나 올릴 권리가 있어요.</b> 기출 문제·교재·다른 사람의 글을 그대로 옮기지 않았고, 다른 이용자가 이 사이트에서 풀 수 있게 하는 데 동의해요(<a href="${ROOT}terms.html">이용약관</a> 6조). 공식 모의고사(TEPS 등) 문항과 겹치면 자동으로 막혀요. 전화번호·이메일 같은 개인정보는 넣지 않았어요.</span></label>
         <div class="cm-row"><button class="cm-btn primary" type="submit">올리기</button></div>
       </form>`;
     if (!A.user) $("#cm-up-login").innerHTML = needLogin("모의고사를 올리려면 로그인해 주세요.");
-    const f = $("#cm-up"), err = $("#cm-up-err");
-    f.file.addEventListener("change", async () => { const file = f.file.files[0]; if (!file) return; if (file.size > 1024 * 1024) { toast("1MB보다 커요."); return; } f.json.value = await file.text(); });
+    const f = $("#cm-up"), err = $("#cm-up-err"), warn = $("#cm-up-warn");
+    let fileName = "";
+    const setText = (t, name) => { f.json.value = t; if (name && !f.title.value) f.title.value = name.replace(/\.[^.]+$/, "").slice(0, 80); };
+    f.file.addEventListener("change", async () => {
+      const file = f.file.files[0]; if (!file) return;
+      if (file.size > 1024 * 1024) { toast("파일이 1MB보다 커요. 문항을 나눠 올려 주세요."); f.file.value = ""; return; }
+      try { fileName = file.name; setText(await readFileText(file), file.name); } catch (e) { toast("파일을 읽지 못했어요: " + e.message); }
+    });
     $("#cm-example").addEventListener("click", () => { f.json.value = JSON.stringify(EXAMPLE, null, 1); });
-    const parse = () => { try { return JSON.parse(f.json.value); } catch (e) { throw new Error("JSON 형식이 아니에요: " + e.message); } };
+    $("#cm-dl-json").addEventListener("click", () => download("mocklab-exam-example.json", JSON.stringify(EXAMPLE, null, 2), "application/json;charset=utf-8"));
+    $("#cm-dl-csv").addEventListener("click", () => download("mocklab-exam-template.csv", csvSampleText(), "text/csv;charset=utf-8"));
+    const syncSubject = () => {
+      const n = subjectNote(f.subject.value), box = $("#cm-up-subj"); box.hidden = !n; box.textContent = n;
+      const c = subjectCategory(f.subject.value); if (c) f.category.value = c;
+    };
+    f.subject.addEventListener("change", syncSubject);
+    /** 입력 칸 → 시험 JSON. 'CSV'로 보이면 변환, 아니면 JSON으로 읽는다. 오류 글은 한국어로 위치까지 */
+    const parse = () => {
+      const t = f.json.value.trim();
+      if (!t) throw new Error("올릴 내용이 비었어요. 파일을 고르거나 붙여 넣어 주세요.");
+      if (t[0] === "{") {
+        try { return JSON.parse(t); }
+        catch (e) {
+          const m = /position (\d+)/.exec(e.message); let where = "";
+          if (m) { const pos = +m[1], line = t.slice(0, pos).split("\n").length; where = ` (약 ${line}번째 줄 근처 — 쉼표·따옴표·괄호가 빠지거나 남지 않았는지 보세요)`; }
+          throw new Error("JSON 형식이 아니에요" + where + ". 어렵다면 CSV 양식을 쓰면 더 쉬워요.");
+        }
+      }
+      if (t[0] === "[") throw new Error("JSON은 { 로 시작하는 시험 하나여야 해요(문항 목록 [ ]만으로는 안 돼요). 예시 파일을 참고하거나 CSV 양식을 쓰세요.");
+      const title = f.title.value.trim() || (fileName || "").replace(/\.[^.]+$/, "");
+      if (!title) throw new Error("CSV로 올릴 때는 위쪽 '제목' 칸을 채워 주세요.");
+      return csvToExam(t, { title, minutes: f.minutes.value });
+    };
     const showErr = (e) => {
       err.hidden = false;
       const list = e.data && e.data.errors;
       const rep = e.data && e.data.report;
-      err.innerHTML = `<b>${esc(e.message)}</b>${list ? `<ul>${list.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}${rep ? overlapHTML(rep, "공식 문항 겹침") : ""}`;
+      const hint = e.code === "invalid_exam" ? `<p class="cm-hint">번호는 문항마다 달라야 하고, 보기는 2개 이상(최대 5개), 정답(a)은 0부터 센 번호, 해설과 유형 이름은 꼭 있어야 해요. CSV 양식을 쓰면 이런 칸이 미리 나뉘어 있어요.</p>` : "";
+      err.innerHTML = `<b>${esc(e.message)}</b>${list ? `<ul>${list.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}${hint}${rep ? overlapHTML(rep, "공식 문항 겹침") : ""}`;
     };
+    const showWarn = (w) => { warn.hidden = !(w && w.length); warn.innerHTML = w && w.length ? `<b>확인해 주세요</b><ul>${w.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""; };
+    const payload = () => ({ exam: parse(), title: f.title.value.trim() || undefined, subject: f.subject.value || undefined, description: f.description.value, tags: f.tags.value });
     $("#cm-check").addEventListener("click", async () => {
-      err.hidden = true; $("#cm-check-r").textContent = "";
+      err.hidden = true; showWarn(null); $("#cm-check-r").textContent = "";
       if (!A.user) return A.openLogin("형식 검사도 로그인한 뒤에 할 수 있어요.");
-      try { const r = await api("community/exams?dry=1", { json: { exam: parse() } }); $("#cm-check-r").textContent = `통과 · ${r.items}문항 · 영역 ${r.sections.join(", ")} · 공식 문항 겹침 ${(r.official.ratio * 100).toFixed(1)}%`; }
-      catch (e) { showErr(e); }
+      try {
+        const r = await api("community/exams?dry=1", { json: { ...payload(), visibility: f.visibility.value } });
+        $("#cm-check-r").textContent = `통과 · ${r.items}문항 · 영역 ${r.sections.join(", ")} · 공식 문항 겹침 ${(r.official.ratio * 100).toFixed(1)}%`;
+        showWarn(r.warnings);
+      } catch (e) { showErr(e); }
     });
     f.addEventListener("submit", async (ev) => {
       ev.preventDefault();
       err.hidden = true;
       if (!A.user) return A.openLogin("모의고사를 올리려면 로그인해 주세요.");
-      if (!f.attest.checked) { showErr(new Error("권리 확인에 동의해 주세요.")); return; }
+      if (!f.attest.checked) { showErr(new Error("맨 아래 권리 확인 칸에 동의해 주세요.")); return; }
       try {
-        const r = await api("community/exams", { json: { exam: parse(), description: f.description.value, category: f.category.value, difficulty: +f.difficulty.value,
-          tags: f.tags.value, visibility: f.visibility.value, attest: true } });
+        const r = await api("community/exams", { json: { ...payload(), category: f.category.value, difficulty: +f.difficulty.value, visibility: f.visibility.value, attest: true } });
         toast("올렸어요!");
         location.href = examUrl(r.id);
       } catch (e) { showErr(e); }
@@ -675,7 +824,7 @@
     const s = document.createElement("script");
     s.src = ROOT + "assets/lecture-player.js"; s.defer = true;
     document.body.appendChild(s);
-    if (draft && d.mine) publishForm(d);
+    if (draft && d.mine) { await loadSubjects(); publishForm(d); }
     if (d.mine && !draft) ownerTools(d);
     comments(id);
     const like = $("#cm-like");

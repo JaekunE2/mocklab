@@ -19,7 +19,7 @@
   <url><loc>https://jaekune2.github.io/mocklab/kh/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/kh/lectures</loc><lastmod>2026-10-04</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/kh/lessons</loc><lastmod>2026-10-04</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/privacy</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/privacy</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/subjects</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/teps/dict</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/teps/dictation</loc><lastmod>2026-11-06</lastmod></url>
@@ -29,14 +29,16 @@
   <url><loc>https://jaekune2.github.io/mocklab/teps/plan</loc><lastmod>2026-11-06</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/teps/score</loc><lastmod>2026-11-06</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/teps/voca</loc><lastmod>2026-11-05</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/terms</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/toeic/</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/terms</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/toeic/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/toeic/lessons</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/exam/teps-t1</loc><lastmod>2026-10-01</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/exam/teps-t2</loc><lastmod>2026-10-02</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/exam/teps-t3</loc><lastmod>2026-10-03</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/exam/teps-t4</loc><lastmod>2026-11-05</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/exam/teps-t5</loc><lastmod>2026-11-05</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/exam/toeic-t1</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/exam/toeic-t2</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/exam/kh-k1</loc><lastmod>2026-10-03</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/exam/kh-k2</loc><lastmod>2026-10-04</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/exam/kh-k3</loc><lastmod>2026-10-21</lastmod></url>
@@ -157,7 +159,13 @@
   <url><loc>https://jaekune2.github.io/mocklab/kh/dict/colonial</loc><lastmod>2026-10-04</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/kh/dict/contemporary</loc><lastmod>2026-10-04</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/kh/credits</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://jaekune2.github.io/mocklab/toeic/credits</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/toeic/credits</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/toeic/lessons/toeic-overview</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/toeic/lessons/toeic-p1-p2</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/toeic/lessons/toeic-p3-p4</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/toeic/lessons/toeic-p5</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/toeic/lessons/toeic-p6</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://jaekune2.github.io/mocklab/toeic/lessons/toeic-p7</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-overview</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-reading</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/eju/lessons/eju-listening</loc><lastmod>2026-12-06</lastmod></url>
@@ -474,6 +482,7 @@
   <url><loc>https://jaekune2.github.io/mocklab/teps/voca/jlpt-grammar/day-9</loc><lastmod>2026-11-05</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/teps/voca/jlpt-grammar/day-10</loc><lastmod>2026-11-05</lastmod></url>
   <url><loc>https://jaekune2.github.io/mocklab/teps/learn</loc></url>
+  <url><loc>https://jaekune2.github.io/mocklab/toeic/learn</loc></url>
   <url><loc>https://jaekune2.github.io/mocklab/kh/learn</loc></url>
   <url><loc>https://jaekune2.github.io/mocklab/jlpt/learn</loc></url>
   <url><loc>https://jaekune2.github.io/mocklab/eju/learn</loc></url>

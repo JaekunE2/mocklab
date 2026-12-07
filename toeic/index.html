@@ -59,7 +59,7 @@
     <div class="lab-acct" id="lab-acct" hidden></div><!-- 계정 메뉴: assets/account.js가 백엔드(/api)가 있을 때만 채운다 -->
   </div>
 </header>
-<nav class="lab-subnav" aria-label="TOEIC 메뉴" data-subject="toeic"><div class="lab-subnav-in"><a class="lab-subnav-t" href="../toeic/index.html"><i class="lab-dot c-l" aria-hidden="true"></i>TOEIC</a><div class="lab-subnav-l"><a href="../toeic/index.html" data-sn="hub" aria-current="page">개요</a><a href="../exams.html?subject=toeic" data-sn="exams">모의고사<small>1</small></a></div></div></nav>
+<nav class="lab-subnav" aria-label="TOEIC 메뉴" data-subject="toeic"><div class="lab-subnav-in"><a class="lab-subnav-t" href="../toeic/index.html"><i class="lab-dot c-l" aria-hidden="true"></i>TOEIC</a><div class="lab-subnav-l"><a href="../toeic/index.html" data-sn="hub" aria-current="page">개요</a><a href="../exams.html?subject=toeic" data-sn="exams">모의고사<small>2</small></a><a href="../toeic/learn.html" data-sn="learn">학습</a></div></div></nav>
 
 <main class="tp-wrap to-in">
   <div class="tp-eyebrow">ETS 시험 대비 · 비공식 연습용</div>
@@ -86,6 +86,17 @@
       </div>
       <p class="tp-last" data-last="toeic:t1">아직 푼 기록이 없어요</p>
     </article>
+    <article class="tp-test" aria-labelledby="t2h">
+      <div class="tp-test-top"><div><div class="tp-test-no">TEST 02</div><h2 id="t2h">실전 모의고사 제2회</h2></div><span class="tp-chip">200문항 · 약 120분</span></div>
+      <div class="tp-mini" aria-hidden="true"><i class="l" style="flex:100"></i><i class="r" style="flex:100"></i></div>
+      <div class="tp-mini-legend" aria-label="구성"><span style="--c:var(--lab-sec-l)">Listening 100</span><span style="--c:var(--lab-sec-r)">Reading 100</span></div>
+      <p class="tp-hint">제1회보다 조금 더 어렵게(문장 완성·질문 응답·독해의 함정 보강) 새로 쓴 회차예요. 지문·대본·문항은 모두 새로 쓴 것이에요. 듣기는 AI 합성 음성(Kokoro, 미국·영국 발음)이고, Part 1 사진은 이용 조건이 분명한 실제 사진이에요(<a href="credits.html">사진 출처</a>).</p>
+      <div class="tp-test-actions">
+        <a class="tp-btn primary" href="../exam/run.html?e=toeic&amp;t=t2">실전 모드로 풀기</a>
+        <a class="tp-btn" href="../exam/run.html?e=toeic&amp;t=t2&amp;mode=practice">문항별 연습</a>
+      </div>
+      <p class="tp-last" data-last="toeic:t2">아직 푼 기록이 없어요</p>
+    </article>
     <section class="tp-flow" aria-labelledby="flowh">
       <h2 id="flowh">이렇게 진행돼요</h2>
       <ol>
@@ -95,6 +106,20 @@
       </ol>
     </section>
   </div>
+  <a class="tp-lsn" href="lessons.html" aria-labelledby="lsnh">
+    <div class="tp-lsn-b">
+      <div class="tp-test-no">LESSONS</div>
+      <h2 id="lsnh">TOEIC 파트별 전략 레슨</h2>
+      <p class="tp-hint">시험 구조·시간 배분부터 Part 1·2, Part 3·4, Part 5, Part 6, Part 7까지 레슨 6개. 카드·함정 해부·연속 정답 드릴로 연습하고, 제1·2회 모의고사 문항을 풀이 순서대로 따라가 봐요.</p>
+    </div>
+    <ul class="tp-lsn-secs" aria-label="레슨 단원">
+      <li style="--c:var(--lab-omr)"><b>시험 전략 1개</b><span>구조 · 120분 배분 · 점수</span></li>
+      <li style="--c:var(--lab-sec-l)"><b>Listening 2개</b><span>Part 1·2 · Part 3·4</span></li>
+      <li style="--c:var(--lab-sec-r)"><b>Reading 3개</b><span>Part 5 · Part 6 · Part 7</span></li>
+    </ul>
+    <div class="tp-voca-foot tp-lsn-foot"><span class="tp-voca-prog" data-lsn-prog>아직 읽은 레슨이 없어요</span><span class="tp-btn primary">레슨 보기<svg class="tp-ic" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></div>
+  </a>
+
   <p class="mreq-hub" data-mreq-hub="toeic" data-mreq><a href="../request.html?exam=toeic">TOEIC 모의고사 더 요청하기</a></p><!-- [mock-request] -->
 
   <details class="tp-sec lab-fold" data-fold="toeic-hub-1" data-fold-wide open>
@@ -177,6 +202,11 @@
         '<span class="badge" title="최근">최근 ' + (est(lt) == null ? (+lt.total) + "/" + (+lt.max) : est(lt) + "/990") + "</span>";
     } catch (e) {}
   }
+  try {
+    var ls = JSON.parse(localStorage.getItem("mocklab-lessons-v1")) || {};
+    var nd = Object.keys(ls.done || {}).filter(function(x){ return x.indexOf("toeic-") === 0; }).length, lp = document.querySelector("[data-lsn-prog]");
+    if (lp && nd) lp.innerHTML = "완료한 레슨 <b>" + nd + "</b>개";
+  } catch (e) {}
   document.querySelectorAll("[data-last]").forEach(function(el){
     var p = el.getAttribute("data-last").split(":");
     last(el, "mocklab-exam-" + p[0] + "-v1", p[1]);
